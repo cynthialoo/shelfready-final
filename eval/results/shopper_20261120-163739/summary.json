@@ -1,0 +1,51 @@
+{
+  "products": 1,
+  "target": "+15 percentage points top-3, no new unsupported statements",
+  "dev": {
+    "estimate": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 1,
+    "clusters": 1
+  },
+  "new_unsupported_total": 0,
+  "products_with_additions": 0,
+  "excluded": [],
+  "chance_top3": 0.3,
+  "top3_rate": {
+    "dev_before": 0.133,
+    "dev_after": 0.133,
+    "final_before": 0.5,
+    "final_after": 0.5
+  },
+  "final_by_model": {
+    "llama3.1:8b": {
+      "role": "development",
+      "before": 0.667,
+      "after": 0.667
+    },
+    "gemma3:4b": {
+      "role": "development",
+      "before": 0.0,
+      "after": 0.0
+    },
+    "mistral:7b": {
+      "role": "held-out",
+      "before": 0.667,
+      "after": 0.667
+    }
+  },
+  "final_heldout": {
+    "estimate": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "n": 1,
+    "clusters": 1
+  },
+  "final_sign_test": {
+    "better": 0,
+    "worse": 0,
+    "ties": 1,
+    "p": 1.0
+  }
+}

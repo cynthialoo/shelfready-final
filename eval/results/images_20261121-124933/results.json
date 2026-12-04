@@ -1,0 +1,52 @@
+[
+  {
+    "item": "B07B7B21QY",
+    "main": {
+      "amazon": {
+        "status": "green",
+        "width": 2000,
+        "height": 2000,
+        "file_mb": 0.44,
+        "background_match": 1.0,
+        "fill_ratio": 0.88,
+        "hard": []
+      }
+    },
+    "scene": {
+      "paste:0": {
+        "method": "paste",
+        "file": "B07B7B21QY_paste_0.png",
+        "passed": true,
+        "seconds": 53.0,
+        "similarity": 0.9998,
+        "sim_backend": "dinov2",
+        "delta_e": 0.22,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "controlnet:0": {
+        "method": "controlnet",
+        "file": "B07B7B21QY_controlnet_0.png",
+        "passed": false,
+        "seconds": 51.7,
+        "similarity": 0.9557,
+        "sim_backend": "dinov2",
+        "delta_e": 12.777,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "img2img:0": {
+        "method": "img2img",
+        "file": "B07B7B21QY_img2img_0.png",
+        "passed": false,
+        "seconds": 35.9,
+        "similarity": 0.6226,
+        "sim_backend": "dinov2",
+        "delta_e": 10.298,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      }
+    },
+    "prompt": "a bright kitchen with a wooden island, warm natural light, farmhouse style"
+  }
+]

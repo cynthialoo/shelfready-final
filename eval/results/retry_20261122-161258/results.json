@@ -1,0 +1,276 @@
+[
+  {
+    "item": "B07LC8L9V5",
+    "platform": "amazon",
+    "zero": {
+      "first_must_fix": 0,
+      "final_must_fix": 0,
+      "attempts": 0,
+      "status": "passed",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 0
+        }
+      ]
+    },
+    "max": {
+      "first_must_fix": 0,
+      "final_must_fix": 0,
+      "attempts": 0,
+      "status": "passed",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 0
+        }
+      ]
+    }
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "walmart",
+    "zero": {
+      "first_must_fix": 0,
+      "final_must_fix": 0,
+      "attempts": 0,
+      "status": "passed",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 0
+        }
+      ]
+    },
+    "max": {
+      "first_must_fix": 0,
+      "final_must_fix": 0,
+      "attempts": 0,
+      "status": "passed",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 0
+        }
+      ]
+    }
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "custom_shop",
+    "zero": {
+      "first_must_fix": 0,
+      "final_must_fix": 0,
+      "attempts": 0,
+      "status": "passed",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 0
+        }
+      ]
+    },
+    "max": {
+      "first_must_fix": 0,
+      "final_must_fix": 0,
+      "attempts": 0,
+      "status": "passed",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 0
+        }
+      ]
+    }
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "amazon",
+    "zero": {
+      "first_must_fix": 0,
+      "final_must_fix": 0,
+      "attempts": 0,
+      "status": "passed",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 0
+        }
+      ]
+    },
+    "max": {
+      "first_must_fix": 0,
+      "final_must_fix": 0,
+      "attempts": 0,
+      "status": "passed",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 0
+        }
+      ]
+    }
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "walmart",
+    "zero": {
+      "first_must_fix": 0,
+      "final_must_fix": 0,
+      "attempts": 0,
+      "status": "passed",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 0
+        }
+      ]
+    },
+    "max": {
+      "first_must_fix": 0,
+      "final_must_fix": 0,
+      "attempts": 0,
+      "status": "passed",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 0
+        }
+      ]
+    }
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "custom_shop",
+    "zero": {
+      "first_must_fix": 0,
+      "final_must_fix": 0,
+      "attempts": 0,
+      "status": "passed",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 0
+        }
+      ]
+    },
+    "max": {
+      "first_must_fix": 0,
+      "final_must_fix": 0,
+      "attempts": 0,
+      "status": "passed",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 0
+        }
+      ]
+    }
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "amazon",
+    "zero": {
+      "first_must_fix": 3,
+      "final_must_fix": 3,
+      "attempts": 0,
+      "status": "needs_review",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 3
+        }
+      ]
+    },
+    "max": {
+      "first_must_fix": 3,
+      "final_must_fix": 0,
+      "attempts": 1,
+      "status": "passed",
+      "seconds": 0.08,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 3
+        },
+        {
+          "attempt": 1,
+          "must_fix": 0
+        }
+      ]
+    }
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "walmart",
+    "zero": {
+      "first_must_fix": 0,
+      "final_must_fix": 0,
+      "attempts": 0,
+      "status": "passed",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 0
+        }
+      ]
+    },
+    "max": {
+      "first_must_fix": 0,
+      "final_must_fix": 0,
+      "attempts": 0,
+      "status": "passed",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 0
+        }
+      ]
+    }
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "custom_shop",
+    "zero": {
+      "first_must_fix": 0,
+      "final_must_fix": 0,
+      "attempts": 0,
+      "status": "passed",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 0
+        }
+      ]
+    },
+    "max": {
+      "first_must_fix": 0,
+      "final_must_fix": 0,
+      "attempts": 0,
+      "status": "passed",
+      "seconds": 0.0,
+      "rounds": [
+        {
+          "attempt": 0,
+          "must_fix": 0
+        }
+      ]
+    }
+  }
+]

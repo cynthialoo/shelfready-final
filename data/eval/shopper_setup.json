@@ -1,0 +1,189 @@
+{
+  "note": "AI shopper experiment setup, frozen 2026-11-20 before any run. Candidates are real Amazon Reviews 2023 Home_and_Kitchen products from the leaf category below (best rated 200 per leaf). The Amazon Q/A questions that map to these leaves are too few and mostly ask about accessories, so the shopper questions are generic needs written for each leaf category (not for our products) and split by a fixed hash into development and held-out questions. Products whose category has no matching leaf in the reference data are excluded and listed in the results.",
+  "leaf_by_item": {
+    "B07RQMRZH6": "Wall-Mounted Mirrors",
+    "B073P17SZZ": "Wall Art",
+    "B073P5124R": "Wall Art",
+    "B073P648NH": "Wall Art",
+    "B07B4MD55M": "Recliners",
+    "B07B3XXD3P": "Bedroom Armoires",
+    "B07HZ782JC": "Sofas & Couches",
+    "B07HPQ7HB5": "Sofas & Couches",
+    "B07B4GXZNW": "Sofas & Couches",
+    "B0744P71Y9": "Tea Lights",
+    "B07B4SC7VT": "Headboards",
+    "B07LC8L9V5": "Beds",
+    "B07B4WGHF2": "Area Rugs",
+    "B0719STLRW": "Area Rugs",
+    "B084T7TZDG": "Chairs",
+    "B08F2G7JMZ": "Chairs",
+    "B07DBB1NJ1": "End Tables",
+    "B08GL2HM1Z": "Wall Clocks",
+    "B07FFQMLK9": "Wastebaskets",
+    "B07SX8KYL3": "Flat Sheets",
+    "B07B7B21QY": "Barstools",
+    "B07BG61THW": "Skillets"
+  },
+  "questions_by_leaf": {
+    "Wall-Mounted Mirrors": [
+      "I need a large mirror to hang above my bathroom vanity. Which ones would work?",
+      "Looking for a wall mirror with a metal frame that suits a classic style entryway.",
+      "Which mirror can hang either horizontally or vertically?",
+      "I want a rectangular mirror around 2 by 3 feet for a hallway.",
+      "Which mirror would look good in a bedroom with warm gold accents?",
+      "I need a sturdy framed mirror that comes ready to hang.",
+      "What is a good mirror to make a small living room feel bigger?",
+      "Recommend a mirror with a simple, clean frame for a modern bathroom."
+    ],
+    "Wall Art": [
+      "I want a large canvas print for above my sofa. What do you suggest?",
+      "Looking for coastal or ocean-themed wall art for a beach house.",
+      "Which wall art comes ready to hang without a separate frame?",
+      "I need a multi-panel art set to fill a big empty wall.",
+      "Recommend wall art in blue tones for a calm bedroom.",
+      "Which pieces would suit a modern, minimalist living room?",
+      "Looking for art printed on wood rather than paper.",
+      "What is a good statement piece around 36 inches wide for an office?"
+    ],
+    "Recliners": [
+      "I want a leather recliner for my living room. Which ones do you recommend?",
+      "Looking for a recliner that fits in a small space, about 30 inches wide.",
+      "Which recliner has a traditional look with classic details?",
+      "I need a comfortable chair with a footrest for reading.",
+      "Recommend a recliner in a warm brown color.",
+      "Which recliner is easy to clean and holds up to daily use?",
+      "Looking for a manual recliner that does not need power.",
+      "What is a good recliner for a den or home theater?"
+    ],
+    "Bedroom Armoires": [
+      "I need a wardrobe with hanging space because my bedroom has no closet.",
+      "Looking for a solid wood armoire with a rustic finish.",
+      "Which wardrobe has shelves as well as a hanging rail?",
+      "Recommend a three-door wardrobe for a guest room.",
+      "I want a tall storage cabinet for clothes in a farmhouse-style bedroom.",
+      "Which armoire would fit a small apartment bedroom?",
+      "Looking for a wardrobe with drawers at the bottom.",
+      "What is a sturdy wardrobe for a child's room?"
+    ],
+    "Sofas & Couches": [
+      "I need a sofa that fits a small living room, under 85 inches wide.",
+      "Looking for a leather sofa that will age well.",
+      "Which sofa has removable, reversible cushions?",
+      "Recommend a comfortable couch for a family with kids and pets.",
+      "I want a sofa with a farmhouse or classic look.",
+      "Which sofa comes in a gray or blue fabric?",
+      "Looking for a sectional piece I can add to over time.",
+      "What is a good two-seater sofa for an apartment?"
+    ],
+    "Tea Lights": [
+      "I need a big pack of unscented tea lights for a wedding.",
+      "Looking for tea light candles that burn for several hours.",
+      "Which tea lights are good for lanterns and candle holders?",
+      "Recommend unscented candles for a restaurant table.",
+      "I want plain white tea lights in bulk for everyday use.",
+      "Which tea lights come in a metal cup?",
+      "Looking for candles for a relaxing bath.",
+      "What are good tea lights for a dinner party centerpiece?"
+    ],
+    "Headboards": [
+      "I need a queen headboard with a fabric that can be washed.",
+      "Looking for an upholstered headboard in a light neutral color.",
+      "Which headboard has a slipcover I can take off?",
+      "Recommend a headboard for a coastal or farmhouse bedroom.",
+      "I want a padded headboard to lean on while reading in bed.",
+      "Which headboard attaches to a standard queen bed frame?",
+      "Looking for a headboard around 66 inches wide.",
+      "What is a soft, simple headboard for a guest room?"
+    ],
+    "Beds": [
+      "I need a single bed for a child's room.",
+      "Looking for a wooden bed frame in a dark finish.",
+      "Which bed is easy to put together at home?",
+      "Recommend a sturdy bed for a guest room.",
+      "I want a simple, classic bed that does not take much space.",
+      "Which bed comes with a headboard?",
+      "Looking for a bed made of engineered wood that is affordable.",
+      "What is a good bed for a small apartment bedroom?"
+    ],
+    "Area Rugs": [
+      "I need an 8 by 10 rug for my living room.",
+      "Looking for a wool area rug that feels soft underfoot.",
+      "Which rug has a geometric or modern pattern?",
+      "Recommend a rug in red tones for a dining room.",
+      "I want a durable rug for a high-traffic area.",
+      "Which rug would suit a bohemian or tribal-style room?",
+      "Looking for a hand-tufted rug.",
+      "What is a good rug that is easy to clean with kids at home?"
+    ],
+    "Chairs": [
+      "I need dining chairs with a classic wishbone design.",
+      "Looking for an accent chair with arms for a reading corner.",
+      "Which chair has a mid-century modern style?",
+      "Recommend a sturdy wooden chair for a kitchen table.",
+      "I want a black dining chair that matches a modern table.",
+      "Which chair has an upholstered seat?",
+      "Looking for a chair that fits a small dining nook.",
+      "What is a comfortable chair for a home office or desk?"
+    ],
+    "End Tables": [
+      "I need an end table with storage for my living room.",
+      "Looking for a glass-top side table with a gold frame.",
+      "Which end table has a lower shelf?",
+      "Recommend a small side table next to a sofa.",
+      "I want a modern end table for a glam-style room.",
+      "Which side table is easy to keep clean?",
+      "Looking for an end table about 24 inches wide.",
+      "What is a good nightstand-style table for a bedroom?"
+    ],
+    "Wall Clocks": [
+      "I need a silent wall clock that does not tick for my bedroom.",
+      "Looking for a 12-inch wall clock with large, easy-to-read numbers.",
+      "Which clock runs on a regular AA battery?",
+      "Recommend a simple black wall clock for an office.",
+      "I want a modern clock for a kitchen wall.",
+      "Which wall clock is lightweight and easy to hang?",
+      "Looking for a clock for a classroom.",
+      "What is a good minimalist wall clock?"
+    ],
+    "Wastebaskets": [
+      "I need a pack of small trash cans for an office.",
+      "Looking for a 7-gallon wastebasket for under a desk.",
+      "Which trash can is good for commercial use?",
+      "Recommend a durable plastic wastebasket.",
+      "I want trash cans that fit standard trash bags.",
+      "Which wastebasket is easy to clean?",
+      "Looking for black waste baskets in bulk.",
+      "What is a good trash can for a bathroom?"
+    ],
+    "Flat Sheets": [
+      "I need a twin XL flat sheet for a college dorm bed.",
+      "Looking for a soft flat sheet that is easy to wash.",
+      "Which flat sheet is breathable for hot sleepers?",
+      "Recommend a gray flat sheet.",
+      "I want an affordable flat sheet for a guest bed.",
+      "Which sheet fits both twin and twin XL beds?",
+      "Looking for a microfiber sheet that does not wrinkle much.",
+      "What is a good flat sheet for a kid's bed?"
+    ],
+    "Barstools": [
+      "I need counter-height stools for my kitchen island.",
+      "Looking for wooden stools with a farmhouse look.",
+      "Which stools come as a set of two?",
+      "Recommend sturdy bar stools for everyday use.",
+      "I want stools without a back that tuck under the counter.",
+      "Which stools have a footrest?",
+      "Looking for stools around 24 inches high.",
+      "What are good stools for a small breakfast bar?"
+    ],
+    "Skillets": [
+      "I need a non-stick frying pan set with two sizes.",
+      "Looking for a hard-anodized pan that heats evenly.",
+      "Which skillet is good for eggs and pancakes?",
+      "Recommend a 12-inch frying pan for family meals.",
+      "I want pans that are easy to clean after cooking.",
+      "Which frying pan has a comfortable handle?",
+      "Looking for an aluminum skillet that is lightweight.",
+      "What is a good everyday frying pan for a beginner cook?"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "experiment": "uniqueness",
+  "started": "2026-11-21T16:37:48",
+  "commit": "bc97beb7e90fe99e4a503d99058f756a518404c9",
+  "mode": "local",
+  "image_backend": "demo",
+  "models": {
+    "vision": "qwen2.5vl:7b",
+    "text": "qwen2.5:7b",
+    "judge": "llama3.1:8b",
+    "shopper_dev": [
+      "llama3.1:8b",
+      "gemma3:4b"
+    ],
+    "shopper_holdout": "mistral:7b",
+    "embed": "nomic-embed-text"
+  },
+  "max_repairs": 3,
+  "reference_data": "reference data (data/processed/reference)",
+  "demo_or_synthetic": false,
+  "settings": {
+    "eval_set": null,
+    "split": "all",
+    "items": "B07RQMRZH6,B073P17SZZ,B073P5124R,B073P648NH,B07B4MD55M,B07B3XXD3P,B07HZ782JC,B07HPQ7HB5,B07B4GXZNW,B0744P71Y9,B07B4SC7VT,B07LC8L9V5,B07B4WGHF2,B0719STLRW,B084T7TZDG,B08F2G7JMZ,B07DBB1NJ1,B08GL2HM1Z,B07FFQMLK9,B07SX8KYL3,B07B7B21QY,B07BG61THW",
+    "limit": null,
+    "platforms": "amazon,walmart,custom_shop",
+    "platform": "amazon",
+    "no_shopper": true
+  },
+  "python": "3.13.7"
+}

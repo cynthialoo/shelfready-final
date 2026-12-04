@@ -1,0 +1,32 @@
+{
+  "experiment": "images",
+  "started": "2026-11-21T12:44:26",
+  "commit": "bc97beb7e90fe99e4a503d99058f756a518404c9",
+  "mode": "local",
+  "image_backend": "diffusers",
+  "models": {
+    "vision": "qwen2.5vl:7b",
+    "text": "qwen2.5:7b",
+    "judge": "llama3.1:8b",
+    "shopper_dev": [
+      "llama3.1:8b",
+      "gemma3:4b"
+    ],
+    "shopper_holdout": "mistral:7b",
+    "embed": "nomic-embed-text"
+  },
+  "max_repairs": 3,
+  "reference_data": "reference data (data/processed/reference)",
+  "demo_or_synthetic": false,
+  "settings": {
+    "eval_set": null,
+    "split": "all",
+    "items": "B07BG61THW",
+    "limit": null,
+    "platforms": "amazon",
+    "methods": "paste,controlnet,img2img",
+    "prompt": "a clean modern kitchen counter with a stove in the background, natural window light",
+    "seeds": "0"
+  },
+  "python": "3.13.7"
+}

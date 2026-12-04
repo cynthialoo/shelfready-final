@@ -1,0 +1,74 @@
+Freeze manifest Mon Nov 30 21:10:36 EST 2026
+split=test limit=all judge_splits=holdout category_holdout shopper_variants=base,v0 setup=data/eval/abo100/freeze_setup_test.json
+
+## models
+NAME                       ID              SIZE      MODIFIED    
+nomic-embed-text:latest    0a109f422b47    274 MB    13 days ago    
+mistral:7b                 6577803aa9a0    4.4 GB    13 days ago    
+gemma3:4b                  68ceab7e468a    3.4 GB    13 days ago    
+llama3.1:8b                46e0c10c039e    4.9 GB    13 days ago    
+qwen2.5:7b                 845dbda0ea48    4.7 GB    2 weeks ago    
+qwen2.5vl:7b               5ced39dfa4ba    6.0 GB    2 weeks ago    
+
+## prompt and rule versions
+PROMPT_VERSION = "gen-v5.1"   # 2026-11-21: inches as "in" (an unescaped 81" cut answers); rule v4 claim types
+JUDGE_PROMPT_VERSION = "v4-2026-11-20"   # unified rule v4 (eval/judge_set/LABELING_GUIDE.md, "Rule v4")
+
+## code checksums
+d41d8cd98f00b204e9800998ecf8427e  backend/__init__.py
+d794e4f4d19c13f091a84b4449f5a579  backend/checks.py
+bbe7f88f77515642aadace5820e449ef  backend/claims.py
+5611e17b70c8626f78e4dc76835ac5b1  backend/config.py
+0c70e1ba11f51f0d1dd6f723aa155c3b  backend/conftest.py
+44018c5b4fa8b665cc33649dc5d8750c  backend/export.py
+68234b2e277327ec7abb3458b4a2fcbf  backend/factcheck.py
+cc1aa6207882a4ba68de00b06662b458  backend/facts.py
+0e41dbfaa64835c85e0afe8589f983f1  backend/fidelity.py
+e1ff89298c9c0bbe881e988f39b0fac5  backend/generate.py
+80e3cee021b96ed25edc075800a9407c  backend/images.py
+911b4b03bcb5be85edb774c10c95c8a0  backend/jobs.py
+95f4e8ca6431ce72c915fac48ea78972  backend/llm.py
+69a49dff041c74bb8a0850524b295e20  backend/main.py
+6a9304aba949d78c50acf132c5f79d08  backend/optimize.py
+d054d38a82741fd9bcc5665b2094c21c  backend/platforms.py
+115398c64039ed00cc971100d0f54edd  backend/reference.py
+982500e4d3edd44354b3fe700668d4ea  backend/repair.py
+b4ac3f85be7a82243fc59db08c83a2a9  backend/review.py
+ab9e674477c077ff658f8b9ff1868013  backend/scene.py
+660d295a6487aedefca9eeb3dea7c9f5  backend/shopper.py
+0ca049c620063c00c583a47311c7b8cd  backend/store.py
+854ba2f233a723309c1cf9390f9900d4  backend/test_axis_labels.py
+4f3fd0eab6dc955d92a3c9effa9e57a3  backend/test_bestsellers.py
+0b4928edc415e5d0fd438ae1c0acf431  backend/test_judge.py
+eb2fa0ff0788c2332ca9575ae82d24c9  backend/test_model_messages.py
+ca4d7d41d6aef17b05dcd4fa5e5037cc  backend/test_partial_regen.py
+ad72ad12bc140789947c7b014ba307d6  backend/test_week1.py
+9b67946806d1b6dd73da52f61c573a89  backend/test_week2_rules.py
+2cc9bf6e48a52137a2057ea3e66704fa  backend/test_week3.py
+621e5adaaf62d46030a0a025d654de1b  backend/textutil.py
+35386537fa17cf38ba19b6a17a25f4fe  backend/uniqueness.py
+d41d8cd98f00b204e9800998ecf8427e  eval/__init__.py
+759f6eed8abcb16a64e180534ff58ed0  eval/common.py
+29af75ba8e7ca7173b61ab6f81b83582  eval/compare_runs.py
+ef7d997a4689a9a809da1ff10cdb356f  eval/exp_checker.py
+7fddf3c7edd3e608d1ee76bb9d2b4222  eval/exp_copy.py
+0a6fc35af03bccab6a27f28a3eda77f2  eval/exp_extraction.py
+0c4d8758774c33a6551fa34042b3887d  eval/exp_facts_curve.py
+442c7994240f6dff194442b33e3d8a8f  eval/exp_homogeneity.py
+82b9b859e8c2651705a8462e24038de6  eval/exp_images.py
+82279fbb2cf3c785d7cb661eede0cd44  eval/exp_judge.py
+f6db67467d9513575616dc95ff0c55b4  eval/exp_retry.py
+49f1ab9a4a78e958ed474652d266103a  eval/exp_shopper_pointwise.py
+2c08a5b0b02a388b80b23440ab9d624d  eval/exp_shopper_v2.py
+a272502b734a622f946f8b5445974620  eval/exp_shopper.py
+39e5b4587f43a084018b77b3d2a12f93  eval/exp_uniqueness_v2.py
+ddf41077098a6cd772e20e3296e292d4  eval/exp_uniqueness.py
+7f0330cf6f05f1ca5509d37998017dae  eval/judge_agreement.py
+5d910c836bb57fda4076d00e55fafa17  eval/stats.py
+daec64749e3ae14db1cf0e306a428d19  eval/test_facts_curve.py
+ea4553eaebb98ea39fd2ae8443bb9136  eval/test_judge_set.py
+bdc824b3f80a272c8221b5ee1c4b0c02  eval/test_stats.py
+0ffaec790d338a85514fffcf15bae2e3  eval/test_supplementary.py
+6483a49ce4e8d924023321b7ed5d7d08  eval/ui_e2e_demo.py
+ba56d83100241525d4442acfafd368dd  data/eval/abo100/eval_set.json
+bb9edaff6d08736ef28f8aae72b85530  eval/judge_set/judge_set_v3.jsonl

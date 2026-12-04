@@ -1,0 +1,70 @@
+# Amazon platform rule profile
+# level: hard = a violation is shown in red; soft = a recommendation, shown in yellow
+id: amazon
+name: Amazon
+version: week3-rules-2026-11-16
+fields:
+  - key: title
+    label: Title
+    required: true
+    max_chars: 75
+    level: hard
+    max_word_repeats: 2
+    banned_chars: "!$?_{}^¬¦"
+    no_emoji: true
+    ranking_claims: true
+    rule_levels:
+      word_repeats: soft
+      banned_chars: hard
+    note: "Use the same word at most twice (prepositions, articles and conjunctions exempt). Characters ! $ ? _ { } ^ ¬ ¦ only when part of the brand name."
+    source: https://sellercentral.amazon.com/seller-forums/discussions/t/e590b18e-8710-4263-a0d8-4aeb66700ba0
+    verified_at: 2026-11-16
+    source_status: verified
+  - key: item_highlights
+    label: Item Highlights
+    required: false
+    note: "Suggested by ShelfReady; a universal mandatory requirement has not been verified."
+    max_chars: 125
+    level: hard
+    source: https://sellercentral.amazon.com/seller-forums/discussions/t/e590b18e-8710-4263-a0d8-4aeb66700ba0
+    verified_at: 2026-11-16
+    source_status: verified
+  - key: bullets
+    label: Bullet points
+    required: true
+    count: 5
+    max_chars_each: 200
+    level: soft
+    duplicate_items: true
+    no_emoji: true
+    ranking_claims: true
+    rule_levels:
+      emoji: hard
+      ranking_claim: hard
+    placeholder_values: ["N/A", "not applicable", "TBD", "COPY PENDING"]
+    source_status: project
+    note: "Five bullets and the 200-character cap are project targets. Category-specific limits and exact endpoints remain to be verified."
+  - key: description
+    label: Description
+    required: true
+    max_chars: 2000
+    level: soft
+    source_status: pending
+    note: "2000 characters is a conservative project target pending category verification, not a verified universal platform limit."
+  - key: search_terms
+    label: Search terms
+    required: false
+    max_bytes: 249
+    level: soft
+    source_status: pending
+    note: "Project budget of 249 UTF-8 bytes including spaces; marketplace-specific counting still needs verification."
+banned_words: ["best seller", "free shipping", "100% guaranteed", "#1 best", "#1 rated", "#1 brand", "#1 seller", "top rated"]
+main_image:
+  background: "#FFFFFF"
+  min_fill_ratio: 0.85
+  target_fill_ratio: 0.88
+  min_long_edge: 1000
+  output_size: 2000
+  allow_text: false
+  source: https://sellercentral.amazon.com/seller-forums/discussions/t/13af96ea-6b07-4bf9-8dbe-a13292c2e3b1
+tone: "Objective and specific. Start the title with the brand and the core product type, then the key attributes."

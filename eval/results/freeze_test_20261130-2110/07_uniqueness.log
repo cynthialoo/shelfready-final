@@ -1,0 +1,355 @@
+eval set: /Users/momo/Desktop/Columbia/Gen ai/Project/ShelfReady 2/shelfready-latest/data/eval/abo100/eval_set.json (78 items, split test)
+[uniqueness2] writing to /Users/momo/Desktop/Columbia/Gen ai/Project/ShelfReady 2/shelfready-latest/eval/results/uniqueness2_20261201-010336
+  1/47 B07B4XK5V3
+{
+  "partial": true,
+  "products_done": 1
+}
+  2/47 B075QDGZX9
+{
+  "partial": true,
+  "products_done": 2
+}
+  3/47 B086TGRSBG
+{
+  "partial": true,
+  "products_done": 3
+}
+  4/47 B073WRF565
+{
+  "partial": true,
+  "products_done": 4
+}
+  5/47 B07K6H8618
+{
+  "partial": true,
+  "products_done": 5
+}
+  6/47 B005T60DJ8
+{
+  "partial": true,
+  "products_done": 6
+}
+  7/47 B07QBQFBBV
+{
+  "partial": true,
+  "products_done": 7
+}
+  8/47 B075YP32LQ
+{
+  "partial": true,
+  "products_done": 8
+}
+  9/47 B076VCNL49
+{
+  "partial": true,
+  "products_done": 9
+}
+  10/47 B07GFG6JMM
+{
+  "partial": true,
+  "products_done": 10
+}
+  11/47 B07B7DL32P
+{
+  "partial": true,
+  "products_done": 11
+}
+  12/47 B079VNKB6Z
+{
+  "partial": true,
+  "products_done": 12
+}
+  13/47 B07PYKLXGB
+{
+  "partial": true,
+  "products_done": 13
+}
+  14/47 B07RFWLC72
+{
+  "partial": true,
+  "products_done": 14
+}
+  15/47 B07CFR3TLC
+{
+  "partial": true,
+  "products_done": 15
+}
+  16/47 B00Q88Q6A6
+{
+  "partial": true,
+  "products_done": 16
+}
+  17/47 B085Z6C2J4
+{
+  "partial": true,
+  "products_done": 17
+}
+  18/47 B07KSSMXP9
+{
+  "partial": true,
+  "products_done": 18
+}
+  19/47 B07B519FDQ
+{
+  "partial": true,
+  "products_done": 19
+}
+  20/47 B0835FBN3J
+{
+  "partial": true,
+  "products_done": 20
+}
+  21/47 B00Q7OAPM6
+{
+  "partial": true,
+  "products_done": 21
+}
+  22/47 B00MHV20ZI
+{
+  "partial": true,
+  "products_done": 22
+}
+  23/47 B076VLCB22
+{
+  "partial": true,
+  "products_done": 23
+}
+  24/47 B08GKZ4FVZ
+{
+  "partial": true,
+  "products_done": 24
+}
+  25/47 B073WH17GT
+{
+  "partial": true,
+  "products_done": 25
+}
+  26/47 B076HS68WW
+{
+  "partial": true,
+  "products_done": 26
+}
+  27/47 B082QD6R9M
+{
+  "partial": true,
+  "products_done": 27
+}
+  28/47 B07QCMB7LV
+{
+  "partial": true,
+  "products_done": 28
+}
+  29/47 B0714QGLVP
+{
+  "partial": true,
+  "products_done": 29
+}
+  30/47 B07JQX8S3L
+{
+  "partial": true,
+  "products_done": 30
+}
+  31/47 B074VLRP5T
+{
+  "partial": true,
+  "products_done": 31
+}
+  32/47 B075HX7JHS
+{
+  "partial": true,
+  "products_done": 32
+}
+  33/47 B075ZBJL11
+{
+  "partial": true,
+  "products_done": 33
+}
+  34/47 B0723DD7YV
+{
+  "partial": true,
+  "products_done": 34
+}
+  35/47 B0732HV63Q
+{
+  "partial": true,
+  "products_done": 35
+}
+  36/47 B07BG6Q98H
+{
+  "partial": true,
+  "products_done": 36
+}
+  37/47 B072M1W877
+{
+  "partial": true,
+  "products_done": 37
+}
+  38/47 B072635HS4
+{
+  "partial": true,
+  "products_done": 38
+}
+  39/47 B07P7NVGFL
+{
+  "partial": true,
+  "products_done": 39
+}
+  40/47 B07MR6W8ZW
+{
+  "partial": true,
+  "products_done": 40
+}
+  41/47 B07L6BMW6Q
+{
+  "partial": true,
+  "products_done": 41
+}
+  42/47 B07GG34GWD
+{
+  "partial": true,
+  "products_done": 42
+}
+  43/47 B07DB9638P
+{
+  "partial": true,
+  "products_done": 43
+}
+  44/47 B07L1DH1PX
+{
+  "partial": true,
+  "products_done": 44
+}
+  45/47 B073P1BVJY
+{
+  "partial": true,
+  "products_done": 45
+}
+  46/47 B073NZT56C
+{
+  "partial": true,
+  "products_done": 46
+}
+  47/47 B073P14BGK
+{
+  "partial": true,
+  "products_done": 47
+}
+{
+  "products": 47,
+  "backend": "embeddings (nomic-embed-text)",
+  "decision_rule": "adopt u1 if centered_sim and generic_share drop (CI below 0), retention >= 95%, 0 new must-fix",
+  "base": {
+    "mean_sim": {
+      "estimate": 0.7321382978723404,
+      "low": 0.7144636702127659,
+      "high": 0.7485149468085106,
+      "n": 47,
+      "clusters": 47
+    },
+    "centered_sim": {
+      "estimate": -0.0018999999999999998,
+      "low": -0.0033510638297872333,
+      "high": -0.0005765957446808512,
+      "n": 47,
+      "clusters": 47
+    },
+    "jaccard3_mean": {
+      "estimate": 0.0021255319148936174,
+      "low": 0.0013595212765957446,
+      "high": 0.00301287234042553,
+      "n": 47,
+      "clusters": 47
+    },
+    "jaccard3_max": {
+      "estimate": 0.009419148936170213,
+      "low": 0.007185053191489361,
+      "high": 0.01185744680851064,
+      "n": 47,
+      "clusters": 47
+    },
+    "shared_3gram_share": {
+      "estimate": 0.03719787234042553,
+      "low": 0.027453085106382974,
+      "high": 0.047440851063829774,
+      "n": 47,
+      "clusters": 47
+    },
+    "generic_share": {
+      "estimate": 0.1957446808510638,
+      "low": 0.14042553191489363,
+      "high": 0.25531914893617014,
+      "n": 47,
+      "clusters": 47
+    },
+    "rare_visible_share": {
+      "estimate": 0.49638297872340414,
+      "low": 0.4111702127659573,
+      "high": 0.5832978723404255,
+      "n": 47,
+      "clusters": 47
+    },
+    "changed": 0,
+    "new_unsupported_total": 0,
+    "retention_mean": 1.0
+  },
+  "u0": {
+    "mean_sim": {
+      "estimate": 0.7311085106382978,
+      "low": 0.7139800531914895,
+      "high": 0.746889574468085,
+      "n": 47,
+      "clusters": 47
+    },
+    "centered_sim": {
+      "estimate": -0.002040425531914894,
+      "low": -0.0034595744680851062,
+      "high": -0.0007169148936170229,
+      "n": 47,
+      "clusters": 47
+    },
+    "jaccard3_mean": {
+      "estimate": 0.002253191489361702,
+      "low": 0.0014637765957446808,
+      "high": 0.003178936170212763,
+      "n": 47,
+      "clusters": 47
+    },
+    "jaccard3_max": {
+      "estimate": 0.009553191489361703,
+      "low": 0.007378563829787233,
+      "high": 0.011934095744680854,
+      "n": 47,
+      "clusters": 47
+    },
+    "shared_3gram_share": {
+      "estimate": 0.035889361702127656,
+      "low": 0.026889202127659575,
+      "high": 0.04514867021276593,
+      "n": 47,
+      "clusters": 47
+    },
+    "generic_share": {
+      "estimate": 0.19148936170212763,
+      "low": 0.14042553191489363,
+      "high": 0.2468085106382979,
+      "n": 47,
+      "clusters": 47
+    },
+    "rare_visible_share": {
+      "estimate": 0.741127659574468,
+      "low": 0.656,
+      "high": 0.820936170212766,
+      "n": 47,
+      "clusters": 47
+    },
+    "changed": 44,
+    "new_unsupported_total": 0,
+    "retention_mean": 1.0,
+    "change_vs_base": {
+      "mean_sim": {
+        "estimate": -0.0010297872340425532,
+        "low": -0.002710691489361708,
+        "high": 0.0006808510638297855,
+        "n": 47,
+       

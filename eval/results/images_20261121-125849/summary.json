@@ -1,0 +1,48 @@
+{
+  "products": 1,
+  "missing_images": 0,
+  "image_backend": "diffusers",
+  "main": {
+    "amazon": {
+      "pass_rate": [
+        0.20654329147389294,
+        1.0
+      ],
+      "passed": 1,
+      "fill_ratio": {
+        "estimate": 0.88,
+        "low": 0.88,
+        "high": 0.88,
+        "n": 1,
+        "clusters": 1
+      }
+    }
+  },
+  "scene": {
+    "paste": {
+      "images": 1,
+      "pass_rate": [
+        0.20654329147389294,
+        1.0
+      ],
+      "similarity": {
+        "estimate": 0.9998,
+        "low": 0.9998,
+        "high": 0.9998,
+        "n": 1,
+        "clusters": 1
+      },
+      "delta_e": {
+        "estimate": 0.097,
+        "low": 0.097,
+        "high": 0.097,
+        "n": 1,
+        "clusters": 1
+      },
+      "ocr_match": "not applicable / not checked",
+      "seconds_median_after_first": null,
+      "seconds_first": 50.2,
+      "note": "paste: product pixels are copied back; high similarity is by construction. Use the human preference test for edges, shadow and scene quality."
+    }
+  }
+}

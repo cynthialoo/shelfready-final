@@ -1,0 +1,129 @@
+eval set: /Users/momo/Desktop/Columbia/Gen ai/Project/ShelfReady 2/shelfready-latest/data/eval/abo100/eval_set.json (78 items, split test)
+[homogeneity] writing to /Users/momo/Desktop/Columbia/Gen ai/Project/ShelfReady 2/shelfready-latest/eval/results/homogeneity_20261130-232233
+{
+  "listings_per_arm": {
+    "facts_norag": 234,
+    "facts_rag": 234,
+    "full": 234,
+    "zero_shot": 234
+  },
+  "similarity_backend": "embeddings (nomic-embed-text)",
+  "examples_shown_mean": 1.85,
+  "facts_norag": {
+    "mean_sim": {
+      "estimate": 0.7325299145299146,
+      "low": 0.7207155128205128,
+      "high": 0.7435172329059828,
+      "n": 234,
+      "clusters": 78
+    },
+    "max_sim": {
+      "estimate": 0.7965910256410255,
+      "low": 0.7852427029914529,
+      "high": 0.8074940170940171,
+      "n": 234,
+      "clusters": 78
+    },
+    "copy_5gram": {
+      "estimate": 0.0007085470085470086,
+      "low": 0.00024145299145299145,
+      "high": 0.001301346153846153,
+      "n": 234,
+      "clusters": 78
+    },
+    "longest_run_max": 7,
+    "listings_with_run_ge_8": 0
+  },
+  "facts_rag": {
+    "mean_sim": {
+      "estimate": 0.7337555555555556,
+      "low": 0.7216324038461538,
+      "high": 0.7449822222222223,
+      "n": 234,
+      "clusters": 78
+    },
+    "max_sim": {
+      "estimate": 0.7980277777777778,
+      "low": 0.7865473717948719,
+      "high": 0.8090571047008547,
+      "n": 234,
+      "clusters": 78
+    },
+    "copy_5gram": {
+      "estimate": 0.0012405982905982905,
+      "low": 0.00040042735042735046,
+      "high": 0.002385598290598289,
+      "n": 234,
+      "clusters": 78
+    },
+    "longest_run_max": 7,
+    "listings_with_run_ge_8": 0
+  },
+  "full": {
+    "mean_sim": {
+      "estimate": 0.7334978632478634,
+      "low": 0.7213521153846153,
+      "high": 0.7446732478632477,
+      "n": 234,
+      "clusters": 78
+    },
+    "max_sim": {
+      "estimate": 0.7979119658119657,
+      "low": 0.7864363461538463,
+      "high": 0.8089475106837607,
+      "n": 234,
+      "clusters": 78
+    },
+    "copy_5gram": {
+      "estimate": 0.0012405982905982905,
+      "low": 0.00040042735042735046,
+      "high": 0.002385598290598289,
+      "n": 234,
+      "clusters": 78
+    },
+    "longest_run_max": 7,
+    "listings_with_run_ge_8": 0
+  },
+  "zero_shot": {
+    "mean_sim": {
+      "estimate": 0.7443346153846153,
+      "low": 0.7322327884615385,
+      "high": 0.7555904166666666,
+      "n": 234,
+      "clusters": 78
+    },
+    "max_sim": {
+      "estimate": 0.8105944444444445,
+      "low": 0.7989306517094016,
+      "high": 0.8218475534188034,
+      "n": 234,
+      "clusters": 78
+    },
+    "copy_5gram": {
+      "estimate": 0.0010247863247863248,
+      "low": 0.0004281837606837606,
+      "high": 0.0017816346153846153,
+      "n": 234,
+      "clusters": 78
+    },
+    "longest_run_max": 8,
+    "listings_with_run_ge_8": 1
+  },
+  "facts_rag_minus_facts_norag": {
+    "mean_sim": {
+      "estimate": 0.0012256410256410283,
+      "low": -0.00012136752136751659,
+      "high": 0.002599690170940174,
+      "n": 234,
+      "clusters": 78
+    },
+    "copy_5gram": {
+      "estimate": 0.0005320512820512821,
+      "low": -7.394230769230769e-05,
+      "high": 0.0013833653846153846,
+      "n": 234,
+      "clusters": 78
+    },
+    "pairs": 234
+  },
+  "full_minus_facts_nor

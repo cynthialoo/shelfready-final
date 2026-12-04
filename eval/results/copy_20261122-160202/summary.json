@@ -1,0 +1,108 @@
+{
+  "products": 3,
+  "failed_products": [],
+  "platforms": [
+    "amazon",
+    "walmart",
+    "custom_shop"
+  ],
+  "note": null,
+  "zero_shot": {
+    "listings": 9,
+    "rule_pass": {
+      "rate": 0.0,
+      "ci": [
+        0.0,
+        0.2991527535509594
+      ]
+    },
+    "must_fix_free": {
+      "rate": 0.0,
+      "ci": [
+        0.0,
+        0.2991527535509594
+      ]
+    },
+    "unsupported_rate": 0.4647887323943662,
+    "attribute_accuracy": 1.0,
+    "score": {
+      "estimate": 45.55555555555556,
+      "low": 40.0,
+      "high": 51.666666666666664,
+      "n": 9,
+      "clusters": 3
+    },
+    "per_platform_rule_pass": {
+      "amazon": 0.0,
+      "walmart": 0.0,
+      "custom_shop": 0.0
+    },
+    "cross_platform_consistent": 1.0
+  },
+  "facts_norag": {
+    "listings": 9,
+    "rule_pass": {
+      "rate": 1.0,
+      "ci": [
+        0.7008472464490407,
+        1.0
+      ]
+    },
+    "must_fix_free": {
+      "rate": 1.0,
+      "ci": [
+        0.7008472464490407,
+        1.0
+      ]
+    },
+    "unsupported_rate": 0.12280701754385964,
+    "attribute_accuracy": 1.0,
+    "score": {
+      "estimate": 97.77777777777777,
+      "low": 95.0,
+      "high": 100.0,
+      "n": 9,
+      "clusters": 3
+    },
+    "per_platform_rule_pass": {
+      "amazon": 1.0,
+      "walmart": 1.0,
+      "custom_shop": 1.0
+    },
+    "cross_platform_consistent": 1.0
+  },
+  "full": {
+    "listings": 9,
+    "rule_pass": {
+      "rate": 1.0,
+      "ci": [
+        0.7008472464490407,
+        1.0
+      ]
+    },
+    "must_fix_free": {
+      "rate": 1.0,
+      "ci": [
+        0.7008472464490407,
+        1.0
+      ]
+    },
+    "unsupported_rate": 0.12280701754385964,
+    "attribute_accuracy": 1.0,
+    "score": {
+      "estimate": 96.66666666666667,
+      "low": 93.33333333333333,
+      "high": 98.33333333333333,
+      "n": 9,
+      "clusters": 3
+    },
+    "per_platform_rule_pass": {
+      "amazon": 1.0,
+      "walmart": 1.0,
+      "custom_shop": 1.0
+    },
+    "cross_platform_consistent": 1.0,
+    "mean_repair_attempts": 0.1111111111111111,
+    "needs_manual_review": 0.0
+  }
+}

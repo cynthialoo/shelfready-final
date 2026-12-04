@@ -1,0 +1,52 @@
+{
+  "products": 3,
+  "models": [
+    "llama3.1:8b",
+    "gemma3:4b",
+    "mistral:7b"
+  ],
+  "chance_top3": 0.3,
+  "decision_rule": "adopt only if held-out change > 0, 95% CI lower bound > -1 pp, mistral not worse, 0 new must-fix",
+  "base": {
+    "top3_heldout": 0.3704,
+    "mistral": 0.3889,
+    "by_model": {
+      "llama3.1:8b": 0.2222,
+      "gemma3:4b": 0.5,
+      "mistral:7b": 0.3889
+    },
+    "new_unsupported_total": 0,
+    "visible_fact_share": 0.2667
+  },
+  "s1": {
+    "top3_heldout": 0.2593,
+    "mistral": 0.3333,
+    "by_model": {
+      "llama3.1:8b": 0.1111,
+      "gemma3:4b": 0.3333,
+      "mistral:7b": 0.3333
+    },
+    "new_unsupported_total": 0,
+    "visible_fact_share": 0.6667,
+    "change_vs_base": {
+      "estimate": -0.11110000000000002,
+      "low": -0.33330000000000004,
+      "high": 0.0,
+      "n": 3,
+      "clusters": 3
+    },
+    "mistral_change_vs_base": {
+      "estimate": -0.05556666666666665,
+      "low": -0.16669999999999996,
+      "high": 0.0,
+      "n": 3,
+      "clusters": 3
+    },
+    "sign_test": {
+      "better": 0,
+      "worse": 1,
+      "ties": 2,
+      "p": 1.0
+    }
+  }
+}

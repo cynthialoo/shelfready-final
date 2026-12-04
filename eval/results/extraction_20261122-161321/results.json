@@ -1,0 +1,348 @@
+[
+  {
+    "item": "B07LC8L9V5",
+    "result": {
+      "color": "unscorable",
+      "material": "right",
+      "product_type": "right"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Solimo Bed Frame",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Brown",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Wood",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Curved Headboard",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Striped Rug",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Furniture",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Homeowners",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Bedroom",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Amazon Brand - Solimo",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Curved headboard design",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Wooden material",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Striped rug under the bed",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B07B3XXD3P",
+    "result": {
+      "color": "unscorable",
+      "material": "right",
+      "product_type": "wrong"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Vida Designs Wardrobe",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Natural",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Wood",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Arched Top with Panel Doors and Metal Hardware",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Plain with Natural Wood Grain Texture",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Furniture",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Home Decorators",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Bedroom Storage",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Vida Designs",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Arched Top",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Panel Doors",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Metal Hardware",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Natural Wood Grain Texture",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B0744P71Y9",
+    "result": {
+      "color": "right",
+      "material": "unscorable",
+      "product_type": "wrong"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Tea Light Candles",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "White",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Candle wax",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Circular",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Stacked in a grid pattern",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Home Decor",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Homeowners and event planners",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Suitable for home decor, parties, and gatherings",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Amazon Brand - Solimo",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Stacked in a grid pattern",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Circular shape",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "White color",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Suitable for home decor",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  }
+]

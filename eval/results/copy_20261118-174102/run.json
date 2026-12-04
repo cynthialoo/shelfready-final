@@ -1,0 +1,29 @@
+{
+  "experiment": "copy",
+  "started": "2026-11-18T17:41:02",
+  "commit": "bc97beb7e90fe99e4a503d99058f756a518404c9",
+  "mode": "local",
+  "image_backend": "demo",
+  "models": {
+    "vision": "qwen2.5vl:7b",
+    "text": "qwen2.5:7b",
+    "judge": "llama3.1:8b",
+    "shopper_dev": [
+      "llama3.1:8b",
+      "gemma3:4b"
+    ],
+    "shopper_holdout": "mistral:7b",
+    "embed": "nomic-embed-text"
+  },
+  "max_repairs": 3,
+  "reference_data": "synthetic demo data (backend/demo_data/reference)",
+  "demo_or_synthetic": true,
+  "settings": {
+    "eval_set": null,
+    "split": "all",
+    "limit": 10,
+    "platforms": "walmart",
+    "arms": "full"
+  },
+  "python": "3.13.7"
+}

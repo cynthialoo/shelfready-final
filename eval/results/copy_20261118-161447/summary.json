@@ -1,0 +1,43 @@
+{
+  "products": 10,
+  "platforms": [
+    "amazon",
+    "walmart",
+    "custom_shop"
+  ],
+  "note": null,
+  "full": {
+    "listings": 30,
+    "rule_pass": {
+      "rate": 0.6666666666666666,
+      "ci": [
+        0.48779725813830266,
+        0.807697044731538
+      ]
+    },
+    "must_fix_free": {
+      "rate": 0.6,
+      "ci": [
+        0.42320052498273836,
+        0.7540960567391659
+      ]
+    },
+    "unsupported_rate": 0.19576719576719576,
+    "attribute_accuracy": 0.9827160493827161,
+    "score": {
+      "estimate": 86.83333333333333,
+      "low": 80.83333333333333,
+      "high": 91.66666666666667,
+      "n": 30,
+      "clusters": 10
+    },
+    "per_platform_rule_pass": {
+      "amazon": 1.0,
+      "walmart": 0.0,
+      "custom_shop": 1.0
+    },
+    "cross_platform_consistent": 1.0,
+    "mean_repair_attempts": 0.6666666666666666,
+    "needs_manual_review": 0.4
+  }
+}

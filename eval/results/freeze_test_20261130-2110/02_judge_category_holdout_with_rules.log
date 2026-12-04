@@ -1,0 +1,44 @@
+{
+ "model": "llama3.1:8b + rules v4",
+ "split": "category_holdout",
+ "seconds": 0.0,
+ "n": 16,
+ "unsupported": {
+  "precision": 0.7142857142857143,
+  "recall": 0.8333333333333334,
+  "f1": 0.7692307692307692,
+  "tp": 5,
+  "fp": 2,
+  "fn": 1
+ },
+ "false_positive_rate_on_supported": {
+  "k": 2,
+  "n": 10,
+  "rate": 0.2,
+  "ci95": [
+   0.056680947980693314,
+   0.5098431532792765
+  ]
+ },
+ "subjective_predicted_as": {
+  "supported": 0,
+  "unsupported": 0,
+  "subjective": 0,
+  "unverified": 0,
+  "missing": 0
+ },
+ "correct_by_case_type": {
+  "Jewelry": "4/6",
+  "Lighting": "9/10"
+ },
+ "by_set_version": {
+  "v2": {
+   "precision": 0.7142857142857143,
+   "recall": 0.8333333333333334,
+   "f1": 0.7692307692307692,
+   "tp": 5,
+   "fp": 2,
+   "fn": 1
+  }
+ }
+}

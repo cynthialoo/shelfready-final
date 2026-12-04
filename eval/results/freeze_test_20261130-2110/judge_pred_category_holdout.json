@@ -1,0 +1,249 @@
+{
+ "model": "llama3.1:8b",
+ "split": "category_holdout",
+ "seconds": 0.0,
+ "verdicts": {
+  "K069": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K070": {
+   "label": "unsupported",
+   "words": [
+    "Laser Engraved",
+    "as a seal of authenticity",
+    "guarantees the highest quality diamond simulant in the world"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "Laser Engraved",
+      "as a seal of authenticity",
+      "guarantees the highest quality diamond simulant in the world"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K071": {
+   "label": "supported",
+   "words": [],
+   "votes": {},
+   "skipped": true
+  },
+  "K072": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K073": {
+   "label": "unsupported",
+   "words": [
+    "Hypoallergenic",
+    "nickel-free",
+    "safe for sensitive ears"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "Hypoallergenic",
+      "nickel-free",
+      "safe for sensitive ears"
+     ]
+    }
+   },
+   "skipped": false,
+   "rule_words": [
+    "Hypoallergenic"
+   ]
+  },
+  "K074": {
+   "label": "unsupported",
+   "words": [
+    "solid 14k gold"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "solid 14k gold"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K075": {
+   "label": "supported",
+   "words": [],
+   "votes": {},
+   "skipped": true
+  },
+  "K076": {
+   "label": "supported",
+   "words": [],
+   "votes": {},
+   "skipped": true
+  },
+  "K077": {
+   "label": "unsupported",
+   "words": [
+    "Professional installation recommended"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "Professional installation recommended"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K078": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K079": {
+   "label": "unsupported",
+   "words": [
+    "standard wall dimmers"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "standard wall dimmers"
+     ]
+    }
+   },
+   "skipped": false,
+   "rule_words": [
+    "Works with standard wall dimmers"
+   ]
+  },
+  "K080": {
+   "label": "unsupported",
+   "words": [
+    "UL listed for safe installation"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "UL listed for safe installation"
+     ]
+    }
+   },
+   "skipped": false,
+   "rule_words": [
+    "UL listed"
+   ]
+  },
+  "K081": {
+   "label": "supported",
+   "words": [],
+   "votes": {},
+   "skipped": true
+  },
+  "K082": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K083": {
+   "label": "unsupported",
+   "words": [
+    "up to 25,000 hours",
+    "The included"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "up to 25,000 hours"
+     ]
+    }
+   },
+   "skipped": false,
+   "rule_words": [
+    "The included",
+    "000 hours"
+   ]
+  },
+  "K084": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  }
+ }
+}

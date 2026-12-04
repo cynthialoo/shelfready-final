@@ -1,0 +1,191 @@
+{
+  "products": 22,
+  "models": [
+    "llama3.1:8b",
+    "gemma3:4b",
+    "mistral:7b"
+  ],
+  "chance_top3": 0.3,
+  "decision_rule": "adopt only if held-out change > 0, 95% CI lower bound > -1 pp, mistral not worse, 0 new must-fix",
+  "base": {
+    "top3_heldout": 0.3511,
+    "mistral": 0.4205,
+    "by_model": {
+      "llama3.1:8b": 0.3296,
+      "gemma3:4b": 0.3038,
+      "mistral:7b": 0.4205
+    },
+    "new_unsupported_total": 0,
+    "visible_fact_share": 0.4159
+  },
+  "v0": {
+    "top3_heldout": 0.3645,
+    "mistral": 0.4773,
+    "by_model": {
+      "llama3.1:8b": 0.3485,
+      "gemma3:4b": 0.2667,
+      "mistral:7b": 0.4773
+    },
+    "new_unsupported_total": 2,
+    "visible_fact_share": 0.3545,
+    "change_vs_base": {
+      "estimate": 0.013436363636363637,
+      "low": -0.028227272727272726,
+      "high": 0.05933636363636364,
+      "n": 22,
+      "clusters": 22
+    },
+    "mistral_change_vs_base": {
+      "estimate": 0.05681363636363635,
+      "low": -4.5454545454553375e-06,
+      "high": 0.12120909090909092,
+      "n": 22,
+      "clusters": 22
+    },
+    "sign_test": {
+      "better": 6,
+      "worse": 5,
+      "ties": 11,
+      "p": 1.0
+    }
+  },
+  "s1": {
+    "top3_heldout": 0.2879,
+    "mistral": 0.4053,
+    "by_model": {
+      "llama3.1:8b": 0.2614,
+      "gemma3:4b": 0.197,
+      "mistral:7b": 0.4053
+    },
+    "new_unsupported_total": 0,
+    "visible_fact_share": 0.7667,
+    "change_vs_base": {
+      "estimate": -0.06320454545454547,
+      "low": -0.10858636363636363,
+      "high": -0.022804431818181817,
+      "n": 22,
+      "clusters": 22
+    },
+    "mistral_change_vs_base": {
+      "estimate": -0.01515454545454545,
+      "low": -0.053040909090909076,
+      "high": 0.022731818181818176,
+      "n": 22,
+      "clusters": 22
+    },
+    "sign_test": {
+      "better": 1,
+      "worse": 11,
+      "ties": 10,
+      "p": 0.00634765625
+    }
+  },
+  "s2": {
+    "top3_heldout": 0.3334,
+    "mistral": 0.3977,
+    "by_model": {
+      "llama3.1:8b": 0.3144,
+      "gemma3:4b": 0.2871,
+      "mistral:7b": 0.3977
+    },
+    "new_unsupported_total": 4,
+    "visible_fact_share": 0.4045,
+    "change_vs_base": {
+      "estimate": -0.017677272727272732,
+      "low": -0.0653593181818182,
+      "high": 0.025554545454545444,
+      "n": 22,
+      "clusters": 22
+    },
+    "mistral_change_vs_base": {
+      "estimate": -0.022736363636363634,
+      "low": -0.0909181818181818,
+      "high": 0.03786818181818182,
+      "n": 22,
+      "clusters": 22
+    },
+    "sign_test": {
+      "better": 6,
+      "worse": 7,
+      "ties": 9,
+      "p": 1.0
+    }
+  },
+  "s3": {
+    "top3_heldout": 0.3838,
+    "mistral": 0.4583,
+    "by_model": {
+      "llama3.1:8b": 0.394,
+      "gemma3:4b": 0.2985,
+      "mistral:7b": 0.4583
+    },
+    "new_unsupported_total": 9,
+    "visible_fact_share": 0.3955,
+    "change_vs_base": {
+      "estimate": 0.03268636363636363,
+      "low": -0.029112159090909098,
+      "high": 0.09374863636363634,
+      "n": 22,
+      "clusters": 22
+    },
+    "mistral_change_vs_base": {
+      "estimate": 0.03787272727272728,
+      "low": -0.04545920454545456,
+      "high": 0.12121363636363637,
+      "n": 22,
+      "clusters": 22
+    },
+    "sign_test": {
+      "better": 9,
+      "worse": 6,
+      "ties": 7,
+      "p": 0.60723876953125
+    }
+  },
+  "retest": {
+    "base_again_mean": 0.3292,
+    "difference": {
+      "estimate": -0.021904545454545458,
+      "low": -0.09226784090909092,
+      "high": 0.04042954545454535,
+      "n": 22,
+      "clusters": 22
+    },
+    "mean_abs_product_difference": 0.1119,
+    "note": "same listing, independent candidate orders: the measurement noise"
+  },
+  "meta": {
+    "train_items": [
+      "B073P5124R",
+      "B07B4MD55M",
+      "B07B7B21QY",
+      "B07FFQMLK9",
+      "B07HZ782JC",
+      "B07LC8L9V5",
+      "B07RQMRZH6",
+      "B07SX8KYL3"
+    ],
+    "base_dev_score": 0.4375,
+    "best": {
+      "instruction": "For each product, start with the title using the shoppers' exact words or key phrases from their questions. Follow with the first two bullets that directly address their needs, using facts from the seller's card. Avoid generic statements and focus on the most relevant and impactful features. Use concise, factual language and maintain a confident tone. Prioritize the most important information first to ensure it aligns with the customer's intent.",
+      "score": 0.6875
+    },
+    "models": [
+      "llama3.1:8b"
+    ],
+    "history": [
+      {
+        "score": 0.59375,
+        "instruction": "Rewrite for an AI shopping assistant that compares this product with similar ones and must pick the best 3 for a customer's need. What such assistants reward (E-GEO, 2025): copy aligned with the customer's intent, the product's own selling points stated plainly, concrete specifications with numbers and units, easy scanning (one need per bullet, most important first), and a confident, factual tone. Put the facts that answer the shoppers' needs in the title and the first two bullets. Use the shoppers' own words where the facts allow (for example 'counter height', 'small space', 'easy to clean' only if the card supports it). No urgency, no comparisons with other brands, no superlatives, no reviews or ratings."
+      },
+      {
+        "score": 0.6875,
+        "instruction": "For each product, start with the title using the shoppers' exact words or key phrases from their questions. Follow with the first two bullets that directly address their needs, using facts from the seller's card. Avoid generic statements and focus on the most relevant and impactful features. Use concise, factual language and maintain a confident tone. Prioritize the most important information first to ensure it aligns with the customer's intent."
+      },
+      {
+        "score": 0.578125,
+        "instruction": "For each product, begin with the title using the shoppers' exact words or key phrases from their questions. Follow with the most relevant and impactful features directly from the seller's fact card, ensuring each bullet addresses a specific customer need. Start each bullet with the feature's key benefit or result, supported by concrete specifications. Avoid generic statements and focus on the most important information first. Use concise, factual language and a confident tone to align with customer intent and maximize the product's appeal to the AI shopping assistants."
+      }
+    ]
+  }
+}

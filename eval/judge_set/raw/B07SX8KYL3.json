@@ -1,0 +1,35 @@
+{
+ "product_id": "B07SX8KYL3",
+ "model": "qwen2.5:7b",
+ "listings": {
+  "amazon": {
+   "title": "AmazonBasics Twin/Twin XL Flat Sheet, Dove Grey, Cotton Percale 300",
+   "item_highlights": "Fits Twin and Twin XL beds, machine washable.",
+   "bullets": [
+    "Dove Grey color with brushed cotton percale for added softness.",
+    "300 thread count ensures a smooth and comfortable sleep surface.",
+    "Fits both Twin and Twin XL beds perfectly, easy to match your bedding set.",
+    "Machine washable and tumble dry low for convenient care.",
+    "Solid design with no patterns for a clean and modern look."
+   ],
+   "description": "The AmazonBasics Twin/Twin XL Flat Sheet is crafted from 300 thread count cotton percale, providing a soft and comfortable sleeping experience. The Dove Grey color and brushed finish enhance the sheet's texture for added comfort. This flat sheet fits both Twin and Twin XL beds, making it a versatile addition to your bedding set. Easy care instructions include machine washing and tumble drying on low. The solid design ensures a clean and modern look in your bedroom.",
+   "search_terms": "amazonbasics flat sheet twin twin xl dove grey cotton percale brushed"
+  },
+  "walmart": {
+   "title": "AmazonBasics Twin/Twin XL Flat Sheet, Cotton Percale, Dove Grey, 300 Thread Count, Soft Brushed, Machine Washable, Tumble Dry",
+   "key_features": [
+    "Fits Twin and Twin XL",
+    "Cotton Percale Material",
+    "300 Thread Count",
+    "Dove Grey Color",
+    "Soft Brushed Finish"
+   ],
+   "description": "The AmazonBasics Twin/Twin XL Flat Sheet is crafted from 300 thread count cotton percale, ensuring a comfortable and soft sleeping experience. The Dove Grey color offers a subtle elegance to any bed. This flat sheet is designed to fit both Twin and Twin XL beds, making it versatile for your bedroom setup. It features a soft brushed finish for added comfort and is easy to care for, machine washable and suitable for tumble drying on low heat. Enjoy the convenience of a well-fitting, soft, and easy-care flat sheet from AmazonBasics."
+  },
+  "custom_shop": {
+   "title": "AmazonBasics Twin/Twin XL Flat Sheet",
+   "short_description": "Soft Dove Grey AmazonBasics Twin/Twin XL flat sheet, machine washable and brushed for comfort.",
+   "description": "Experience the comfort of AmazonBasics Dove Grey Cotton Percale flat sheets. These Twin and Twin XL sheets are designed with a soft, brushed finish for added warmth and a cozy feel. Made from 300 thread count cotton percale, these sheets are perfect for a restful night's sleep. Machine washable and easy to care for, they fit perfectly on your bed. Enjoy the softness and durability of these high-quality sheets from AmazonBasics."
+  }
+ }
+}

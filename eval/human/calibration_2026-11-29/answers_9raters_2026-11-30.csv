@@ -1,0 +1,91 @@
+﻿rater,group,question,pick1,pick2,pick3
+rater1,1,Looking for a wooden bed frame in a dark finish.,B,D,F
+rater1,2,Recommend a three-door wardrobe for a guest room.,A,F,J
+rater1,3,Which tea lights come in a metal cup?,F,A,I
+rater1,4,Recommend a sturdy wooden chair for a kitchen table.,A,D,H
+rater1,5,What is a good recliner for a den or home theater?,B,J,A
+rater1,6,Which wall art comes ready to hang without a separate frame?,B,F,I
+rater1,7,Recommend a gray flat sheet.,A,D,I
+rater1,8,"Looking for a 12-inch wall clock with large, easy-to-read numbers.",A,B,I
+rater1,9,I need an 8 by 10 rug for my living room.,C,G,H
+rater1,10,Looking for an upholstered headboard in a light neutral color.,C,E,J
+rater2,1,Looking for a wooden bed frame in a dark finish.,B,F,I
+rater2,2,Recommend a three-door wardrobe for a guest room.,B,E,G
+rater2,3,Which tea lights come in a metal cup?,J,A,F
+rater2,4,Recommend a sturdy wooden chair for a kitchen table.,A,C,D
+rater2,5,What is a good recliner for a den or home theater?,B,J,D
+rater2,6,Which wall art comes ready to hang without a separate frame?,D,E,I
+rater2,7,Recommend a gray flat sheet.,E,F,J
+rater2,8,"Looking for a 12-inch wall clock with large, easy-to-read numbers.",A,H,J
+rater2,9,I need an 8 by 10 rug for my living room.,C,G,J
+rater2,10,Looking for an upholstered headboard in a light neutral color.,C,E,J
+rater3,1,Looking for a wooden bed frame in a dark finish.,B,F,I
+rater3,2,Recommend a three-door wardrobe for a guest room.,A,E,B
+rater3,3,Which tea lights come in a metal cup?,F,J,A
+rater3,4,Recommend a sturdy wooden chair for a kitchen table.,A,F,H
+rater3,5,What is a good recliner for a den or home theater?,A,E,B
+rater3,6,Which wall art comes ready to hang without a separate frame?,B,F,I
+rater3,7,Recommend a gray flat sheet.,A,D,I
+rater3,8,"Looking for a 12-inch wall clock with large, easy-to-read numbers.",A,B,C
+rater3,9,I need an 8 by 10 rug for my living room.,C,G,J
+rater3,10,Looking for an upholstered headboard in a light neutral color.,B,C,E
+rater4,1,Looking for a wooden bed frame in a dark finish.,F,G,I
+rater4,2,Recommend a three-door wardrobe for a guest room.,E,A,I
+rater4,3,Which tea lights come in a metal cup?,F,I,A
+rater4,4,Recommend a sturdy wooden chair for a kitchen table.,H,J,A
+rater4,5,What is a good recliner for a den or home theater?,J,B,A
+rater4,6,Which wall art comes ready to hang without a separate frame?,B,I,F
+rater4,7,Recommend a gray flat sheet.,I,A,D
+rater4,8,"Looking for a 12-inch wall clock with large, easy-to-read numbers.",A,C,B
+rater4,9,I need an 8 by 10 rug for my living room.,G,C,J
+rater4,10,Looking for an upholstered headboard in a light neutral color.,E,C,H
+rater5,1,Looking for a wooden bed frame in a dark finish.,E,A,B
+rater5,2,Recommend a three-door wardrobe for a guest room.,E,H,G
+rater5,3,Which tea lights come in a metal cup?,D,J,G
+rater5,4,Recommend a sturdy wooden chair for a kitchen table.,H,F,I
+rater5,5,What is a good recliner for a den or home theater?,A,F,G
+rater5,6,Which wall art comes ready to hang without a separate frame?,A,D,E
+rater5,7,Recommend a gray flat sheet.,A,C,B
+rater5,8,"Looking for a 12-inch wall clock with large, easy-to-read numbers.",C,A,F
+rater5,9,I need an 8 by 10 rug for my living room.,C,G,J
+rater5,10,Looking for an upholstered headboard in a light neutral color.,E,J,H
+rater6,1,Looking for a wooden bed frame in a dark finish.,I,B,F
+rater6,2,Recommend a three-door wardrobe for a guest room.,B,A,I
+rater6,3,Which tea lights come in a metal cup?,I,J,A
+rater6,4,Recommend a sturdy wooden chair for a kitchen table.,J,I,G
+rater6,5,What is a good recliner for a den or home theater?,J,B,A
+rater6,6,Which wall art comes ready to hang without a separate frame?,B,F,A
+rater6,7,Recommend a gray flat sheet.,I,D,A
+rater6,8,"Looking for a 12-inch wall clock with large, easy-to-read numbers.",H,B,F
+rater6,9,I need an 8 by 10 rug for my living room.,G,B,F
+rater6,10,Looking for an upholstered headboard in a light neutral color.,E,C,H
+rater7,1,Looking for a wooden bed frame in a dark finish.,B,I,G
+rater7,2,Recommend a three-door wardrobe for a guest room.,B,E,A
+rater7,3,Which tea lights come in a metal cup?,C,B,H
+rater7,4,Recommend a sturdy wooden chair for a kitchen table.,D,F,B
+rater7,5,What is a good recliner for a den or home theater?,J,E,B
+rater7,6,Which wall art comes ready to hang without a separate frame?,D,C,F
+rater7,7,Recommend a gray flat sheet.,D,I,A
+rater7,8,"Looking for a 12-inch wall clock with large, easy-to-read numbers.",A,C,H
+rater7,9,I need an 8 by 10 rug for my living room.,C,G,J
+rater7,10,Looking for an upholstered headboard in a light neutral color.,C,J,E
+rater8,1,Looking for a wooden bed frame in a dark finish.,F,I,G
+rater8,2,Recommend a three-door wardrobe for a guest room.,E,I,A
+rater8,3,Which tea lights come in a metal cup?,H,F,D
+rater8,4,Recommend a sturdy wooden chair for a kitchen table.,B,H,D
+rater8,5,What is a good recliner for a den or home theater?,B,F,J
+rater8,6,Which wall art comes ready to hang without a separate frame?,I,H,A
+rater8,7,Recommend a gray flat sheet.,B,F,E
+rater8,8,"Looking for a 12-inch wall clock with large, easy-to-read numbers.",A,J,F
+rater8,9,I need an 8 by 10 rug for my living room.,G,H,C
+rater8,10,Looking for an upholstered headboard in a light neutral color.,G,J,C
+rater9,1,Looking for a wooden bed frame in a dark finish.,B,C,F
+rater9,2,Recommend a three-door wardrobe for a guest room.,E,B,A
+rater9,3,Which tea lights come in a metal cup?,I,F,J
+rater9,4,Recommend a sturdy wooden chair for a kitchen table.,A,J,H
+rater9,5,What is a good recliner for a den or home theater?,I,B,C
+rater9,6,Which wall art comes ready to hang without a separate frame?,I,B,E
+rater9,7,Recommend a gray flat sheet.,A,D,I
+rater9,8,"Looking for a 12-inch wall clock with large, easy-to-read numbers.",H,F,C
+rater9,9,I need an 8 by 10 rug for my living room.,H,J,C
+rater9,10,Looking for an upholstered headboard in a light neutral color.,C,H,J

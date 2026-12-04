@@ -1,0 +1,30 @@
+[
+  {
+    "item": "B08GL2HM1Z",
+    "main": {
+      "amazon": {
+        "status": "green",
+        "width": 2000,
+        "height": 2000,
+        "file_mb": 0.74,
+        "background_match": 1.0,
+        "fill_ratio": 0.88,
+        "hard": []
+      }
+    },
+    "scene": {
+      "paste:0": {
+        "method": "paste",
+        "file": "B08GL2HM1Z_paste_0.png",
+        "passed": true,
+        "seconds": 50.2,
+        "similarity": 0.9998,
+        "sim_backend": "dinov2",
+        "delta_e": 0.097,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      }
+    },
+    "prompt": "a calm living room wall above a sofa, soft daylight, minimalist decor"
+  }
+]

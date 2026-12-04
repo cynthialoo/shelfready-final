@@ -1,0 +1,164 @@
+{
+  "products": 22,
+  "backend": "embeddings (nomic-embed-text)",
+  "decision_rule": "adopt u1 if centered_sim and generic_share drop (CI below 0), retention >= 95%, 0 new must-fix",
+  "base": {
+    "mean_sim": {
+      "estimate": 0.7482,
+      "low": 0.7319619318181817,
+      "high": 0.7647090909090909,
+      "n": 22,
+      "clusters": 22
+    },
+    "centered_sim": {
+      "estimate": -0.0008818181818181816,
+      "low": -0.003991022727272727,
+      "high": 0.0024412499999999938,
+      "n": 22,
+      "clusters": 22
+    },
+    "jaccard3_mean": {
+      "estimate": 0.004054545454545455,
+      "low": 0.0014635227272727272,
+      "high": 0.008277272727272729,
+      "n": 22,
+      "clusters": 22
+    },
+    "jaccard3_max": {
+      "estimate": 0.013413636363636362,
+      "low": 0.006726931818181819,
+      "high": 0.023313636363636366,
+      "n": 22,
+      "clusters": 22
+    },
+    "shared_3gram_share": {
+      "estimate": 0.05085454545454546,
+      "low": 0.03302727272727273,
+      "high": 0.07069795454545451,
+      "n": 22,
+      "clusters": 22
+    },
+    "generic_share": {
+      "estimate": 0.15454545454545454,
+      "low": 0.08181818181818182,
+      "high": 0.23636363636363641,
+      "n": 22,
+      "clusters": 22
+    },
+    "rare_visible_share": {
+      "estimate": 0.12718181818181817,
+      "low": 0.07295113636363636,
+      "high": 0.1839579545454545,
+      "n": 22,
+      "clusters": 22
+    },
+    "changed": 0,
+    "new_unsupported_total": 0,
+    "retention_mean": 1.0
+  },
+  "u0": {
+    "mean_sim": {
+      "estimate": 0.7467136363636364,
+      "low": 0.7299817045454545,
+      "high": 0.7637059090909091,
+      "n": 22,
+      "clusters": 22
+    },
+    "centered_sim": {
+      "estimate": -0.0010454545454545456,
+      "low": -0.004104659090909092,
+      "high": 0.0022729545454545416,
+      "n": 22,
+      "clusters": 22
+    },
+    "jaccard3_mean": {
+      "estimate": 0.0034727272727272736,
+      "low": 0.0014544318181818183,
+      "high": 0.006541022727272726,
+      "n": 22,
+      "clusters": 22
+    },
+    "jaccard3_max": {
+      "estimate": 0.011359090909090909,
+      "low": 0.006031590909090908,
+      "high": 0.018859318181818182,
+      "n": 22,
+      "clusters": 22
+    },
+    "shared_3gram_share": {
+      "estimate": 0.044250000000000005,
+      "low": 0.02851227272727273,
+      "high": 0.06142329545454544,
+      "n": 22,
+      "clusters": 22
+    },
+    "generic_share": {
+      "estimate": 0.1272727272727273,
+      "low": 0.06363636363636364,
+      "high": 0.19090909090909094,
+      "n": 22,
+      "clusters": 22
+    },
+    "rare_visible_share": {
+      "estimate": 0.32877272727272727,
+      "low": 0.2436352272727273,
+      "high": 0.423046590909091,
+      "n": 22,
+      "clusters": 22
+    },
+    "changed": 21,
+    "new_unsupported_total": 0,
+    "retention_mean": 1.0,
+    "change_vs_base": {
+      "mean_sim": {
+        "estimate": -0.001486363636363619,
+        "low": -0.00339545454545454,
+        "high": 0.00046375000000002285,
+        "n": 22,
+        "clusters": 22
+      },
+      "centered_sim": {
+        "estimate": -0.00016363636363636377,
+        "low": -0.00037727272727272734,
+        "high": 4.556818181818019e-05,
+        "n": 22,
+        "clusters": 22
+      },
+      "jaccard3_mean": {
+        "estimate": -0.0005818181818181818,
+        "low": -0.001840909090909091,
+        "high": 0.00022727272727272725,
+        "n": 22,
+        "clusters": 22
+      },
+      "jaccard3_max": {
+        "estimate": -0.0020545454545454543,
+        "low": -0.004741136363636363,
+        "high": -0.0002500000000000003,
+        "n": 22,
+        "clusters": 22
+      },
+      "shared_3gram_share": {
+        "estimate": -0.006604545454545454,
+        "low": -0.013868181818181814,
+        "high": -2.2386363636366284e-05,
+        "n": 22,
+        "clusters": 22
+      },
+      "generic_share": {
+        "estimate": -0.02727272727272728,
+        "low": -0.08181818181818182,
+        "high": 0.018181818181818184,
+        "n": 22,
+        "clusters": 22
+      },
+      "rare_visible_share": {
+        "estimate": 0.20159090909090913,
+        "low": 0.12649204545454545,
+        "high": 0.2998249999999999,
+        "n": 22,
+        "clusters": 22
+      }
+    }
+  }
+}

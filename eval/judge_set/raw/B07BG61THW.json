@@ -1,0 +1,35 @@
+{
+ "product_id": "B07BG61THW",
+ "model": "qwen2.5:7b",
+ "listings": {
+  "amazon": {
+   "title": "Stone & Beam Fry Pan Set, 12 Inch & 10 Inch, Hard-anodized Aluminum",
+   "item_highlights": "Even heat distribution, round shape, hand wash only.",
+   "bullets": [
+    "Set includes 12-inch and 10-inch fry pans.",
+    "Made from hard-anodized aluminum for durability.",
+    "PTFE non-stick coating ensures easy cleaning and non-stick performance.",
+    "Round shape provides even heat distribution for perfect cooking every time.",
+    "Hand wash recommended; not dishwasher safe."
+   ],
+   "description": "Stone & Beam Fry Pan Set features two hard-anodized aluminum fry pans, 12-inch and 10-inch, with PTFE non-stick coating. Perfect for even heat distribution and easy cleaning. Round shape ensures consistent cooking results. Hand wash only, not dishwasher safe.",
+   "search_terms": "stone & beam fry pan, 12 inch fry pan, 10 inch fry pan, hard anodized aluminum, non stick coating"
+  },
+  "walmart": {
+   "title": "Stone & Beam Fry Pan Set, 12 Inch and 10 Inch, Hard-Anodized Aluminum, Non-Stick Coating, Even Heat Distribution",
+   "key_features": [
+    "Set of 2 Pans",
+    "10 Inch and 12 Inch",
+    "Even Heat Distribution",
+    "Hand Wash Only",
+    "Not Dishwasher Safe"
+   ],
+   "description": "Stone & Beam offers a Fry Pan Set featuring a 12-inch and 10-inch pan. Crafted from hard-anodized aluminum with a PTFE non-stick coating, these pans ensure even heat distribution for perfect cooking every time. The dark grey finish adds a modern touch to your kitchen. For best results, hand wash these pans to maintain their performance and longevity. Avoid the dishwasher to preserve the quality of your Stone & Beam fry pans."
+  },
+  "custom_shop": {
+   "title": "Stone & Beam Fry Pan Set, 10 & 12 Inch, Dark Grey",
+   "short_description": "Stone & Beam 10 & 12 Inch Fry Pan Set, Dark Grey, Hard-Anodized Aluminum.",
+   "description": "Experience the perfect blend of style and functionality with the Stone & Beam Fry Pan Set. This set includes a 10-inch and a 12-inch fry pan, both crafted from hard-anodized aluminum for even heat distribution. The dark grey finish adds a modern touch to your kitchen. Perfect for sautéing, frying, and cooking a variety of dishes. Hand wash only to maintain its quality. Ideal for even heat distribution and easy cleaning, these fry pans are a must-have for any cooking enthusiast."
+  }
+ }
+}

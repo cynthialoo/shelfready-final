@@ -1,0 +1,35 @@
+{
+ "product_id": "B0719STLRW",
+ "model": "qwen2.5:7b",
+ "listings": {
+  "amazon": {
+   "title": "Rivet Red Mosaic Rug, Tribal Wool Area Rug, 7'10 x 11 ft, Hand-tufted Red",
+   "item_highlights": "Tribal design, hand-tufted wool, durable area rug.",
+   "bullets": [
+    "100% wool pile with canvas backing for durability.",
+    "Hand-tufted red mosaic tribal design rug.",
+    "Measures 7'10 x 11 ft, perfect for living rooms or entryways.",
+    "Weight: 60 lbs, made in India.",
+    "Ideal for adding warmth and texture to any space."
+   ],
+   "description": "The Rivet Red Mosaic Multi-Print Wool Rug is a stunning hand-tufted area rug featuring a vibrant red tribal mosaic pattern. Made from 100% wool pile with a durable canvas backing, this rug is perfect for living rooms or entryways. With dimensions of 7'10 x 11 ft and a weight of 60 lbs, it adds warmth and texture to any space. Handcrafted in India, this rug is a beautiful addition to your home decor.",
+   "search_terms": "red mosaic rug, tribal wool rug, hand-tufted area rug, 7x11 rug, 100% wool rug"
+  },
+  "walmart": {
+   "title": "Rivet Red Mosaic Rug, Hand-Tufted Wool",
+   "key_features": [
+    "100% Wool Pile",
+    "Canvas Backing",
+    "Tribal Mosaic Print",
+    "Hand-Tufted Construction",
+    "Rectangular Shape"
+   ],
+   "description": "The Rivet Red Mosaic Multi-Print Wool Rug is a stunning 7 ft 10 in x 11 ft area rug, hand-tufted from 100% wool fibers and featuring a vibrant tribal mosaic print in red. Made in India, this rectangular wool rug offers a rich, handcrafted texture and a durable canvas backing. Perfect for adding a touch of tribal elegance to any room."
+  },
+  "custom_shop": {
+   "title": "Rivet Red Mosaic Rug, Tribal Wool Area Rug",
+   "short_description": "Hand-tufted Rivet Red Mosaic Wool Rug, 7'10\" x 11\", perfect for any room.",
+   "description": "Introducing the Rivet Red Mosaic Multi-Print Wool Rug, a stunning addition to any home. Hand-tufted from 100% wool, this vibrant red rug features a unique tribal mosaic pattern. Measuring 7'10\" x 11\", it's perfect for living rooms, bedrooms, or any space where a pop of color and texture is desired. Made in India, this rug is both beautiful and durable, adding warmth and character to your decor. Ideal for those who appreciate the artistry of handcrafted pieces."
+  }
+ }
+}

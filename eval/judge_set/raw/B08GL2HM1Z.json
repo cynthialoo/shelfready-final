@@ -1,0 +1,35 @@
+{
+ "product_id": "B08GL2HM1Z",
+ "model": "qwen2.5:7b",
+ "listings": {
+  "amazon": {
+   "title": "Solimo 12-inch Wall Clock, Silent Movement, Black Frame",
+   "item_highlights": "Silent operation; 12-inch dial; AA battery included.",
+   "bullets": [
+    "Silent movement ensures a peaceful environment.",
+    "12-inch diameter provides a large, clear display.",
+    "Includes 1 AA battery for easy setup.",
+    "Black plastic frame adds a modern look to any room.",
+    "Compact design with dimensions of 30.5 x 30.5 x 5 cm."
+   ],
+   "description": "The Solimo 12-inch Wall Clock features a silent movement, making it perfect for bedrooms, offices, or any space where quiet is preferred. The 12-inch dial ensures easy readability, and the included AA battery simplifies installation. Constructed from durable plastic, this clock boasts a sleek black frame that complements any decor. With its compact size, it fits seamlessly into any room, adding a touch of modern elegance.",
+   "search_terms": "solimo wall clock, 12 inch wall clock, silent wall clock, black wall clock, plastic wall clock"
+  },
+  "walmart": {
+   "title": "Solimo 12-Inch Wall Clock, Silent Movement, Black Frame, Plastic Construction",
+   "key_features": [
+    "12-Inch Dial",
+    "Silent Movement",
+    "1 AA Battery Included",
+    "Round Shape",
+    "850g Weight"
+   ],
+   "description": "Discover the Solimo 12-inch Wall Clock, featuring a sleek black frame and silent movement. This round wall clock is made of durable plastic and includes a 1 AA battery. With a compact size of 30.5 x 30.5 x 5 cm and a weight of 850 grams, it's perfect for any room. The 12-inch dial ensures easy-to-read timekeeping. Add a modern touch to your home decor with this stylish and functional timepiece."
+  },
+  "custom_shop": {
+   "title": "Solimo 12-inch Wall Clock, Silent Movement Black",
+   "short_description": "Elegant 12-inch black wall clock with silent movement and 1 AA battery included.",
+   "description": "Introducing the Solimo 12-inch Wall Clock, a perfect blend of elegance and functionality. With its sleek black frame and silent movement, this clock is both stylish and practical. Featuring a 12-inch round design, it's the ideal addition to any room. The clock includes a 1 AA battery, ensuring smooth operation. Made from durable plastic, it's easy to install and maintain. Add this charming wall clock to your home or office for a touch of modern sophistication."
+  }
+ }
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "item": "B07RQMRZH6",
+    "result": {
+      "amazon": {
+        "facts_rag": {
+          "fields": {
+            "title": "Amazon Basics Rectangular Wall Mirror, 24x36 Brass Trim, Standard Trim",
+            "item_highlights": "Enhance any room with this stylish rectangular wall mirror.",
+            "bullets": [
+              "Dimensions: 24.0 x 1.6 x 36.0 inches",
+              "Weight: 12.50 pounds",
+              "Brass finish for a classic look",
+              "Standard trim design for versatility",
+              "Perfect for bedrooms, bathrooms, or living rooms"
+            ],
+            "description": "Elevate your home decor with the Amazon Basics Rectangular Wall Mirror. Featuring a standard trim design and a durable brass finish, this mirror adds a touch of elegance to any room. Whether you're looking to enhance your bedroom, bathroom, or living space, this versatile mirror is the perfect addition to your home. Dimensions: 24.0 x 1.6 x 36.0 inches. Weight: 12.50 pounds.",
+            "search_terms": "rectangular wall mirror, 24x36, brass trim, standard trim, home decor mirror"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 19,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 45.5
+        },
+        "full": {
+          "fields": {
+            "title": "Amazon Basics Rectangular Wall Mirror, 24x36 Brass Trim, Standard Trim",
+            "item_highlights": "Enhance any room with this stylish rectangular wall mirror.",
+            "bullets": [
+              "Dimensions: 24.0 x 1.6 x 36.0 inches",
+              "Weight: 12.50 pounds",
+              "Brass finish for a classic look",
+              "Standard trim design for versatility",
+              "Perfect for bedrooms, bathrooms, or living rooms"
+            ],
+            "description": "Elevate your home decor with the Amazon Basics Rectangular Wall Mirror. Featuring a standard trim design and a durable brass finish, this mirror adds a touch of elegance to any room. Whether you're looking to enhance your bedroom, bathroom, or living space, this versatile mirror is the perfect addition to your home. Dimensions: 24.0 x 1.6 x 36.0 inches. Weight: 12.50 pounds.",
+            "search_terms": "rectangular wall mirror, 24x36, brass trim, standard trim, home decor mirror"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 19,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "_consistency": {
+        "full": null
+      }
+    }
+  }
+]

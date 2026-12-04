@@ -1,0 +1,34 @@
+{
+  "train_items": [
+    "B073P5124R",
+    "B07B4MD55M",
+    "B07B7B21QY",
+    "B07FFQMLK9",
+    "B07HZ782JC",
+    "B07LC8L9V5",
+    "B07RQMRZH6",
+    "B07SX8KYL3"
+  ],
+  "base_dev_score": 0.4375,
+  "history": [
+    {
+      "instruction": "Rewrite for an AI shopping assistant that compares this product with similar ones and must pick the best 3 for a customer's need. What such assistants reward (E-GEO, 2025): copy aligned with the customer's intent, the product's own selling points stated plainly, concrete specifications with numbers and units, easy scanning (one need per bullet, most important first), and a confident, factual tone. Put the facts that answer the shoppers' needs in the title and the first two bullets. Use the shoppers' own words where the facts allow (for example 'counter height', 'small space', 'easy to clean' only if the card supports it). No urgency, no comparisons with other brands, no superlatives, no reviews or ratings.",
+      "score": 0.59375
+    },
+    {
+      "instruction": "For each product, start with the title using the shoppers' exact words or key phrases from their questions. Follow with the first two bullets that directly address their needs, using facts from the seller's card. Avoid generic statements and focus on the most relevant and impactful features. Use concise, factual language and maintain a confident tone. Prioritize the most important information first to ensure it aligns with the customer's intent.",
+      "score": 0.6875
+    },
+    {
+      "instruction": "For each product, begin with the title using the shoppers' exact words or key phrases from their questions. Follow with the most relevant and impactful features directly from the seller's fact card, ensuring each bullet addresses a specific customer need. Start each bullet with the feature's key benefit or result, supported by concrete specifications. Avoid generic statements and focus on the most important information first. Use concise, factual language and a confident tone to align with customer intent and maximize the product's appeal to the AI shopping assistants.",
+      "score": 0.578125
+    }
+  ],
+  "best": {
+    "instruction": "For each product, start with the title using the shoppers' exact words or key phrases from their questions. Follow with the first two bullets that directly address their needs, using facts from the seller's card. Avoid generic statements and focus on the most relevant and impactful features. Use concise, factual language and maintain a confident tone. Prioritize the most important information first to ensure it aligns with the customer's intent.",
+    "score": 0.6875
+  },
+  "models": [
+    "llama3.1:8b"
+  ]
+}

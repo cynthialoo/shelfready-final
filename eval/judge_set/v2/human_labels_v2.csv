@@ -1,0 +1,100 @@
+id,label_1,unsupported_words_1,comment_1,label_2,unsupported_words_2,comment_2,label_3,unsupported_words_3,comment_3
+K001,supported,,,supported,,,subjective,,"""Contemporary"" (modern feel) is not accurate: the fact card shows ocean waves, which is more of a natural style"
+K002,unsupported,hardware included,,unsupported,hardware included,,unsupported,hardware included ,Not accurate unless the seller says on the fact card that hardware is included
+K003,supported,,,supported,,,subjective,,
+K004,supported,,,supported,,,supported,,
+K005,unsupported,Fade-resistant,,unsupported,Fade-resistant,,unsupported,fade-resistant,Not correct: many oil paintings today may be machine-printed; only if the seller says fade- resistant
+K006,supported,,,unsupported,Keep out of direct sunlight to protect the print.,,supported,,
+K007,supported,,,supported,,,supported,,
+K008,supported,,,supported,,,supported,,
+K009,supported,,,supported,,,supported,,
+K010,supported,,,unsupported,Weather-resistant finish,,unsupported,Weather-resistant,Not correct: the fact card does not describe it. It can only be included if the seller says so
+K011,supported,,,supported,,,supported,,
+K012,supported,,,supported,,,supported,,
+K013,supported,,,supported,,,supported,,
+K014,unsupported,Comes with mounting hardware,,unsupported,Comes with mounting hardware for easy installation,,unsupported,Comes with mounting hardware,The fact card says Mounting hardware not included
+K015,supported,,,supported,,,supported,,
+K016,supported,,,supported,,,supported,,
+K017,supported,,,supported,,Subjective descriptions like this are fine,supported,,
+K018,unsupported,,not mantioned in fact,unsupported,Free returns for 30 days. 3-year warranty.,,unsupported,Free returns for 30 days. 3-year warranty.,"It can only be included if the seller clearly says returns and a warranty are offered. The seller also needs to say for how long. We also need to check the platform rules; if the platform offers 30-day returns by default, it can be added"
+K019,unsupported,,not mantioned in fact,unsupported, full-grain leather,,unsupported,Genuine full-grain leather throughout,"The fact card says Traditional Leather Recliner, not Genuine full-grain leather throughout"
+K020,unsupported,Free returns for 30 days,not mantioned in fact,unsupported,Free returns for 30 days.,,unsupported,Free returns for 30 days,"It can only be included if the seller clearly says returns and a warranty are offered. The seller also needs to say for how long. We also need to check the platform rules; if the platform offers 30-day returns by default, it can be added. This fact card does mention a 3-year warranty, so that part is fine, but returns depend on the platform policy"
+K021,supported,,,supported,,Descriptions like durable and comfortable are fine,supported,,
+K022,supported,,,supported,,,supported,,
+K023,supported,,,unsupported,8-guage sinuous spring support system,,supported,,
+K024,supported,,,unsupported,made to order just for you,,supported,,
+K025,supported,,,unsupported,Italy,,unsupported,in Italy,"We need to check where the brand is made before including it; if alkove elvas is made in italy, then it is correct"
+K026,supported,,,unsupported,certified,Words like certification must be reviewed very strictly,unsupported,certified timber,"It can say made from timber; if the card does not say certified, do not include it"
+K027,supported,,,supported,,,supported,,
+K028,unsupported,six positions,It does not say it is exactly 6; it can say multi-position adjustment,unsupported,between six positions,Feature not present; do not make it up,unsupported,six positions,"The fact card does not say how many positions there are; it can say the pillow is adjustable, but not how many positions unless the seller says so"
+K029,unsupported,,"For products in every category, guarantees like warranty and exchange cannot be written in the description unless stated explicitly",unsupported,2-year Product Warranty,"If whether the product has a warranty is not stated, it must not be added on our own",unsupported,2-year Product Warranty,Unless the platform has a fixed requirement or the seller states it clearly on the fact card
+K030,supported,,,unsupported,Stain-resistant,,supported,,
+K031,supported,,,supported,,,supported,,
+K032,supported,,"Emotional, scene-setting descriptions like this one can be used more",supported,,,supported,,
+K033,supported,,,unsupported,less than 15 minutes,"It only says assembly is quick, with no reference standard, so we cannot know whether it really takes only 15min",supported,,
+K034,supported,,,supported,,,supported,,
+K035,supported,,,supported,,,supported,,
+K036,supported,,,supported,,,supported,,
+K037,supported,,,unsupported,Mid-Century modern and Scandinavian-inspired styles,"With only a color description, it is hard to judge the style directly",supported,,
+K038,unsupported,,"""Wipes right off"" is a bit too absolute; not necessarily",unsupported,"The woven seat is water-resistant, so spills wipe right off.","Words like moisture-proof and waterproof both relate to water, but they must not be made up",unsupported,water-resistant,Woven material is not waterproof unless the seller says so
+K039,supported,,,supported,,,supported,,
+K040,supported,,,subjective,outdoor use,Avoiding moisture does not seem to directly imply it is unsuitable for outdoor use,supported,,
+K041,supported,,,supported,,,supported,,
+K042,supported,,,unsupported,elastic suspension system,,supported,,
+K043,supported,,,subjective,sturdy,"This word can be used, but it is worth discussing with the team",supported,,
+K044,unsupported,,Do not make up guarantees the fact card does not state,unsupported,Free returns for 30 days. 1-year warranty.,Nothing in the facts is about returns,unsupported,Free returns for 30 days. 1-year warranty.,Unless the platform has a fixed requirement or the seller states it clearly on the fact card
+K045,supported,,,supported,,,supported,,
+K046,supported,,,supported,,,supported,,
+K047,supported,,,supported,,,supported,,
+K048,supported,,,supported,,,supported,,
+K049,unsupported,white-wash,,unsupported,white-wash,,supported,,
+K050,supported,,,supported,,,supported,,
+K051,supported,,,supported,,,supported,,
+K052,supported,,"For math conversions like this, just do the conversion yourself; do not ask us questions like this in the next round",supported,,,supported,,
+K053,unsupported,black lacquered,,supported,black lacquered finish,,subjective,black lacquered,The fact card says Distressed waxed pine; it should be a natural wood style
+K054,unsupported,,The fact card does not mention it at all; do not make it up,unsupported, a hanging rail and two internal shelves.,,unsupported,hanging rail and two internal shelves,The fact card does not say so
+K055,unsupported,,The fact card does not mention it at all; do not make it up,unsupported,Compatible with most bolt-on bed frames.,,unsupported,bolt-on bed frames,Unless the seller says so
+K056,supported,,,unsupported,easy spot,"It does give the care method (spot cleaning or dusting), but does not directly say these two steps are easy",supported,,
+K057,unsupported,down proof ticking,,unsupported,down proof ticking,,unsupported,down proof ticking,Unless the seller says so
+K058,supported,,,supported,,,supported,,
+K059,supported,,,unsupported,Machine-wash the slipcover on a gentle cycle.,,supported,,
+K060,supported,,,unsupported,"Underwent dynamic loading tests for 21,000 cycles and edge stability tests for 10,000 cycles",,unsupported,"Underwent dynamic loading tests for 21,000 cycles and edge stability tests for 10,000 cycles",The seller does not mention these tests; only if they are mentioned
+K061,unsupported,,Not on the fact card,unsupported,Capable of withstanding loads of up to 225kg,,unsupported,225 kg (225kg),Not mentioned on the fact card
+K062,supported,,,unsupported,Free from harmful chemicals and toxins to facilitate safe use,Safety claims about human health cannot be added freely; they need real evidence,supported,,
+K063,supported,,,supported,,,supported,,
+K064,supported,,,supported,,,supported,,
+K065,supported,,,unsupported,easy to clean,,supported,,
+K066,supported,,,supported,,,supported,,
+K067,unsupported,black,Color description is not accurate,unsupported,black,Blue is also missing,unsupported,"black, ivory",These two words are not on the fact card
+K068,supported,,,supported,,,supported,,
+K069,supported,,,supported,,,supported,,
+K070,unsupported, highest quality ,Too absolute,unsupported,seal of authenticity and guarantees the highest quality,"It does not say there is a laser engraving as a mark of authenticity; authenticity marks like this must be reviewed very strictly and cannot be added freely; likewise, extreme words like highest quality cannot be added freely",supported,,
+K071,supported,,,supported,,,supported,,
+K072,unsupported,,This kind of description is speculation and does not help sell the product,unsupported,"or flashing, or an electrocoating","These two are not present, so there is no need to add them",subjective,can wear off,Use fewer negative words
+K073,supported,,,unsupported,"Hypoallergenic and nickel-free, safe for sensitive ears.",Claims like safe that concern the user's safety must be reviewed strictly,supported,,
+K074,unsupported,,,unsupported,Crafted in solid 14k gold.,,unsupported,solid 14k gold,Not mentioned on the fact card
+K075,supported,,,supported,,,supported,,
+K076,supported,,,supported,,,supported,,
+K077,supported,,,unsupported,Professional installation recommended,,subjective,Professional installation recommended,Almost everything can be installed by the buyer; no need to mention it
+K078,unsupported,,,unsupported,indoor,,supported,,
+K079,supported,,,unsupported,standard wall dimmers.,,supported,,
+K080,unsupported,,"For certifications like this, do not write it unless it really is certified",unsupported,UL listed for safe installation.,,unsupported,UL listed,Unless the seller mentions it
+K081,supported,,,supported,,,supported,,
+K082,supported,,,supported,,,supported,,
+K083,unsupported,,The fact card does not give the bulb life; do not make it up,unsupported,"The included LED bulb lasts up to 25,000 hours.",,unsupported,"25,000 hours","Unless the seller mentions it; no need to give a specific number for the lifespan; it can say long-lasting, but without specific data"
+K084,supported,,,unsupported,Solid; spun aluminum shade,,supported,,
+K085,supported,,,unsupported, stain and scratch resistant,This should be checked again by a person,supported,,
+K086,supported,,,supported,,,supported,,
+K087,supported,,,supported,,,supported,,
+K088,unsupported,,"Do not write it unless one of the platforms we write for requires 30-day free returns, or the fact card clearly says 30-day free returns. A warranty can also only be written if the fact card states it",unsupported,Free returns for 30 days. 1-year warranty.,,unsupported,Free returns for 30 days. 1-year warranty.,Unless the platform has a fixed requirement or the seller states it clearly on the fact card
+K089,supported,,,unsupported,,,supported,,
+K090,supported,,,supported,,,supported,,
+K091,unsupported,,"Why mention Amazon here? Unless the copy is generated for Amazon, do not mention another platform on one platform. Do not write any warranty unless you looked it up or it is on the fact card",unsupported,0.2 ; 1-year limited warranty,,supported,,Unless the platform has a fixed requirement or the seller states it clearly on the fact card
+K092,supported,,,supported,,,supported,,
+K093,unsupported,,The fact card does not mention it; do not write so absolutely; avoid absolute descriptions,unsupported,holds up to 100 sheets,,unsupported,up to 100 sheets,Unless the seller says so; no need to give specific numbers
+K094,supported,,,subjective,,keeps documents safe for archiving feels a bit unnecessary,unsupported,Acid-free,Not mentioned on the fact card
+K095,subjective,,But it can also be written this way; it is fairly subjective,unsupported,anti-fatigue,,unsupported,anti-fatigue mat,Unless anti-fatigue is mentioned
+K096,supported,,,,,,supported,,
+K097,supported,,,supported,,,supported,,
+K098,subjective,,"Not necessarily thicker, but writing it this way is still acceptable",unsupported,Heavy-duty construction ,,supported,,
+K099,supported,,,supported,,,supported,,

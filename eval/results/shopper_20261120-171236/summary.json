@@ -1,0 +1,92 @@
+{
+  "products": 22,
+  "target": "+15 percentage points top-3, no new unsupported statements",
+  "dev": {
+    "estimate": 0.03781818181818183,
+    "low": -0.03095909090909089,
+    "high": 0.11500568181818174,
+    "n": 22,
+    "clusters": 22
+  },
+  "new_unsupported_total": 0,
+  "products_with_additions": 13,
+  "excluded": [
+    {
+      "item": "B07HGW1KMW",
+      "product_type": "DRINKING_CUP",
+      "reason": "no matching Home_and_Kitchen leaf category in the reference data"
+    },
+    {
+      "item": "B00NFSCYEE",
+      "product_type": "FINEEARRING",
+      "reason": "no matching Home_and_Kitchen leaf category in the reference data"
+    },
+    {
+      "item": "B07HK5WXQP",
+      "product_type": "LIGHT_FIXTURE",
+      "reason": "no matching Home_and_Kitchen leaf category in the reference data"
+    },
+    {
+      "item": "B07K91GV6N",
+      "product_type": "FILE_FOLDER",
+      "reason": "no matching Home_and_Kitchen leaf category in the reference data"
+    },
+    {
+      "item": "B07Q2GDZY8",
+      "product_type": "JANITORIAL_SUPPLY",
+      "reason": "no matching Home_and_Kitchen leaf category in the reference data"
+    },
+    {
+      "item": "B01I48LRIS",
+      "product_type": "CELLULAR_PHONE_CASE",
+      "reason": "no matching Home_and_Kitchen leaf category in the reference data"
+    },
+    {
+      "item": "B07HKCJQ4N",
+      "product_type": "LIGHT_FIXTURE",
+      "reason": "no matching Home_and_Kitchen leaf category in the reference data"
+    },
+    {
+      "item": "B07GDWYXG8",
+      "product_type": "HARDWARE_HANDLE",
+      "reason": "no matching Home_and_Kitchen leaf category in the reference data"
+    }
+  ],
+  "chance_top3": 0.3,
+  "top3_rate": {
+    "dev_before": 0.432,
+    "dev_after": 0.47,
+    "final_before": 0.429,
+    "final_after": 0.39
+  },
+  "final_by_model": {
+    "llama3.1:8b": {
+      "role": "development",
+      "before": 0.426,
+      "after": 0.383
+    },
+    "gemma3:4b": {
+      "role": "development",
+      "before": 0.511,
+      "after": 0.486
+    },
+    "mistral:7b": {
+      "role": "held-out",
+      "before": 0.367,
+      "after": 0.311
+    }
+  },
+  "final_heldout": {
+    "estimate": -0.03886363636363637,
+    "low": -0.06872727272727272,
+    "high": -0.011044318181818199,
+    "n": 22,
+    "clusters": 22
+  },
+  "final_sign_test": {
+    "better": 4,
+    "worse": 10,
+    "ties": 8,
+    "p": 0.1795654296875
+  }
+}

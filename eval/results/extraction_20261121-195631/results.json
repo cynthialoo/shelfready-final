@@ -1,0 +1,2526 @@
+[
+  {
+    "item": "B07LC8L9V5",
+    "result": {
+      "color": "unscorable",
+      "material": "right",
+      "product_type": "right"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Solimo Bed Frame",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Brown",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Wood",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Curved Headboard",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Striped Rug",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Furniture",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Homeowners",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Bedroom",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Amazon Brand - Solimo",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Curved headboard design",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Wooden material",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Striped rug under the bed",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B07B3XXD3P",
+    "result": {
+      "color": "unscorable",
+      "material": "right",
+      "product_type": "wrong"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Vida Designs Wardrobe",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Natural",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Wood",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Arched Top with Panel Doors and Metal Hardware",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Plain with Natural Wood Grain Texture",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Furniture",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Home Decorators",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Bedroom Storage",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Vida Designs",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Arched Top",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Panel Doors",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Metal Hardware",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Natural Wood Grain Texture",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B0744P71Y9",
+    "result": {
+      "color": "right",
+      "material": "unscorable",
+      "product_type": "wrong"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Tea Light Candles",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "White",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Candle wax",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Circular",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Stacked in a grid pattern",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Home Decor",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Homeowners and event planners",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Suitable for home decor, parties, and gatherings",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Amazon Brand - Solimo",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Stacked in a grid pattern",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Circular shape",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "White color",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Suitable for home decor",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B084T7TZDG",
+    "result": {
+      "color": "right",
+      "material": "unscorable",
+      "product_type": "right"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Stone & Beam Chair",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "black",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "wood and rope",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Y-shaped backrest and straight legs",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "simple and modern design",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "furniture",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "modern interior design enthusiasts",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "dining, living room, office",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Stone & Beam",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Y-shaped backrest",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "straight legs",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "wooden frame",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "rope seat",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B08F2G7JMZ",
+    "result": {
+      "color": "wrong",
+      "material": "right",
+      "product_type": "right"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Rivet Chair",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Beige",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Fabric",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Curved Arms",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Solid",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Furniture",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Home Decorators",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Living Room, Dining Room, Office",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Rivet",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Curved armrests",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Fabric upholstery",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Dark wooden legs",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B07B4MD55M",
+    "result": {
+      "color": "no_truth",
+      "material": "no_truth",
+      "product_type": "wrong"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Recliner",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Brown",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Leather",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Square with rounded edges",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Furniture",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Adults",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Relaxation",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Stone & Beam",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Leather upholstery",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Square shape",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Rounded edges",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Brown color",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B073P648NH",
+    "result": {
+      "color": "unscorable",
+      "material": "wrong",
+      "product_type": "wrong"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Stone & Beam Patterned Fabric",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Brown, Teal, Beige",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Textile",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Rectangular",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Geometric and Leaf Designs",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Home Decor",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Homeowners and Interior Designers",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Wall Hangings, Curtains, Upholstery",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Stone & Beam",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Geometric and Leaf Designs",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Rectangular Shape",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Brown, Teal, Beige Color Palette",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B07SX8KYL3",
+    "result": {
+      "color": "right",
+      "material": "empty",
+      "product_type": "empty"
+    },
+    "pred": {
+      "product_name": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "gray",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "folded",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "bedding",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "AmazonBasics",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "folded",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "gray",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "plain",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B08GL2HM1Z",
+    "result": {
+      "color": "unscorable",
+      "material": "wrong",
+      "product_type": "wrong"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Solimo Wall Clock",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Multicolored",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Wooden",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Circular",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Segmented design with various textures and colors",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Wall Clock",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Home Decor Enthusiasts",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Interior Decoration",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Amazon Brand - Solimo",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Segmented design with different textures and colors",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Wooden center",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Black frame",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Modern aesthetic",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B07B4WGHF2",
+    "result": {
+      "color": "right",
+      "material": "unscorable",
+      "product_type": "wrong"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Rivet Rug",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Blue, White, Beige, Pink",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Textured",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Rectangular",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Geometric",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Home Decor",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Modern Decorators",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Living Room, Bedroom, Office",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Rivet",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Textured surface",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Geometric pattern",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Rectangular shape",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Modern color scheme",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B07B4SC7VT",
+    "result": {
+      "color": "right",
+      "material": "no_truth",
+      "product_type": "wrong"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Stone & Beam Bed",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "White",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Fabric",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Rectangular",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Plain",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Bed Frame",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Home Decorators",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Sleeping",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Stone & Beam",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Rectangular shape",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "White color",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Fabric material",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Plain design",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B07RQMRZH6",
+    "result": {
+      "color": "right",
+      "material": "wrong",
+      "product_type": "empty"
+    },
+    "pred": {
+      "product_name": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "gold",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "wood",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "rectangular",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "mirror",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Amazon Basics",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "gold frame",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "rectangular shape",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "wooden material",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B07FFQMLK9",
+    "result": {
+      "color": "right",
+      "material": "right",
+      "product_type": "empty"
+    },
+    "pred": {
+      "product_name": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "black",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "plastic",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "rectangular",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "trash can",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "AmazonBasics",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "black",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "plastic",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "rectangular",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "trash can",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B0719STLRW",
+    "result": {
+      "color": "right",
+      "material": "unscorable",
+      "product_type": "right"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Rivet Rug",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Red",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Woven",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Rectangular",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Geometric and Floral",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Flooring",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Home Decor Enthusiasts",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Living Room, Dining Room",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Rivet",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Rich Red Color",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Geometric and Floral Patterns",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Woven Material",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Rectangular Shape",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B07BG61THW",
+    "result": {
+      "color": "no_truth",
+      "material": "unscorable",
+      "product_type": "wrong"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Stone & Beam Frying Pans",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Black",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Non-stick coating",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Round with flat bottom",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Smooth surface",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Kitchenware",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Home cooks",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Cooking",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Stone & Beam",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Non-stick coating",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Smooth surface",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Round with flat bottom",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B07HPQ7HB5",
+    "result": {
+      "color": "unscorable",
+      "material": "right",
+      "product_type": "right"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Sofa",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "taupe",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "leather",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "modern",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "solid",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "furniture",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "modern home decor",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "living room",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Alkove",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "taupe leather",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "modern design",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "solid color",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "metal legs",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B07HZ782JC",
+    "result": {
+      "color": "right",
+      "material": "wrong",
+      "product_type": "right"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Stone & Beam Sectional Sofa",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Dark Blue",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Fabric",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "L-shaped",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Solid Color",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Living Room Furniture",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Homeowners",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Sitting, Relaxing, Entertainment",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Stone & Beam",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Comfortable seating",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Modern design",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Versatile layout",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B07B4GXZNW",
+    "result": {
+      "color": "right",
+      "material": "no_truth",
+      "product_type": "right"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Stone & Beam Sofa",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Dark Gray",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Velvet",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Compact",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Solid",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Living Room Furniture",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Modern Home Decor",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Sitting, Relaxing",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Stone & Beam",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Comfortable cushions",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Wooden legs with casters",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Velvet upholstery",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B07B7B21QY",
+    "result": {
+      "color": "right",
+      "material": "right",
+      "product_type": "wrong"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Stone & Beam Counter Height Chairs",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Light Gray",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Wood",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Ladder Back Design",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Solid Seat with No Backrest",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Furniture",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Home Decorators",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Dining, Kitchen, Bar Area",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Stone & Beam",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Ladder Back Design",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Solid Seat",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Light Gray Color",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Wood Material",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B07DBB1NJ1",
+    "result": {
+      "color": "no_truth",
+      "material": "right",
+      "product_type": "right"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Ravenna Home Coffee Table",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Gold",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Glass",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Square",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Minimalist",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Furniture",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Modern Home Decor Enthusiasts",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Living Room, Dining Area",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Ravenna Home",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Square glass top",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Gold metal frame",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Minimalist design",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Double-layer structure",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B073P5124R",
+    "result": {
+      "color": "unscorable",
+      "material": "right",
+      "product_type": "right"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Golden Gate Bridge Wall Art",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Brown",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Wood",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Square",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Multiple panels",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Decorative Art",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Home Decor Enthusiasts",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Wall Decor",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Rivet",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "High-quality wood",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Artistic design",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Ready-to-hang",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  },
+  {
+    "item": "B073P17SZZ",
+    "result": {
+      "color": "unscorable",
+      "material": "unscorable",
+      "product_type": "wrong"
+    },
+    "pred": {
+      "product_name": {
+        "value": "Rivet Ocean Print Rug",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "color": {
+        "value": "Blue and White",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "material": {
+        "value": "Cotton",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "shape": {
+        "value": "Rectangular",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "pattern": {
+        "value": "Ocean Waves",
+        "source": "photo",
+        "confirmed": false,
+        "note": null
+      },
+      "category": {
+        "value": "Home Decor",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "target_audience": {
+        "value": "Homeowners",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "use_scenarios": {
+        "value": "Living Room, Bedroom, Dining Room",
+        "source": "inferred",
+        "confirmed": false,
+        "note": null
+      },
+      "brand": {
+        "value": "Rivet",
+        "source": "seller",
+        "confirmed": true,
+        "note": null
+      },
+      "model": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "dimensions": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "weight": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "capacity": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "origin": {
+        "value": null,
+        "source": null,
+        "confirmed": false,
+        "note": null
+      },
+      "key_features": [
+        {
+          "text": "Ocean waves design",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Rectangular shape",
+          "source": "photo",
+          "confirmed": false
+        },
+        {
+          "text": "Blue and white color scheme",
+          "source": "photo",
+          "confirmed": false
+        }
+      ]
+    },
+    "invented_seller_fields": []
+  }
+]

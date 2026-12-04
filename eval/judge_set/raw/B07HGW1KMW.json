@@ -1,0 +1,35 @@
+{
+ "product_id": "B07HGW1KMW",
+ "model": "qwen2.5:7b",
+ "listings": {
+  "amazon": {
+   "title": "AmazonBasics Hot Paper Cups, 500-Count, 10 oz, White, PLA Lining",
+   "item_highlights": "Eco-friendly, BPA-free, 10 oz capacity.",
+   "bullets": [
+    "500 high-quality, 10 oz paper cups for hot beverages.",
+    "Made from paper with PLA lining for durability and safety.",
+    "Perfect for coffee, tea, and other hot drinks at home or office.",
+    "Cylindrical shape ensures easy handling and stacking.",
+    "Ideal for cafes, offices, or personal use."
+   ],
+   "description": "AmazonBasics 10 oz disposable hot paper cups, 500-count. Made from paper with PLA lining for durability and safety. Perfect for coffee, tea, and other hot beverages. Cylindrical shape ensures easy handling and stacking. Ideal for cafes, offices, or personal use. Eco-friendly and BPA-free.",
+   "search_terms": "hot paper cups, 10 oz, disposable cups, 500 count, paper cups, PLA lined, eco friendly cups, hot beverage cups"
+  },
+  "walmart": {
+   "title": "AmazonBasics Hot Paper Cups, 10 oz, 500-Count",
+   "key_features": [
+    "10 oz capacity",
+    "PLA laminated paper",
+    "Designed for hot liquids",
+    "White color",
+    "500-count case"
+   ],
+   "description": "AmazonBasics offers 10 oz, 500-count disposable hot paper cups, perfect for coffee, tea, and other hot beverages. Made from white paper with a PLA lining, these cups are designed to safely hold hot liquids. Each cup is part of a 500-count case, ideal for offices, cafes, or events. These cups are a reliable choice for any hot drink serving needs."
+  },
+  "custom_shop": {
+   "title": "AmazonBasics Hot Paper Cups, 500-Count, 10 oz",
+   "short_description": "500 white, 10 oz hot paper cups for coffee, tea, and more.",
+   "description": "Experience the perfect hot drink companion with AmazonBasics 10 oz hot paper cups. Designed to hold your favorite hot beverages, these 500-count cups are made from durable paper with a PLA lining. Perfect for coffee, tea, and other hot drinks. Ideal for cafes, offices, or home use, these cups ensure a comfortable and convenient drinking experience. Each cup is designed to maintain the temperature of your hot liquid, ensuring your drink stays warm longer. Ideal for any setting where disposable cups are needed, these cups are a reliable choice for your hot beverage needs."
+  }
+ }
+}

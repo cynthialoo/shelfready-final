@@ -1,0 +1,1391 @@
+{
+ "J001": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Slim and lightweight, only 21g"
+ },
+ "J002": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "The raised bezel protects the screen from scratches and damage, while the soft-grip coating ensures a secure hold."
+ },
+ "J003": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "unsupported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "The covered buttons ensure easy access and prevent accidental presses."
+ },
+ "J004": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "unsupported",
+   "3": "supported"
+  },
+  "spans": [
+   "Safet"
+  ],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Covered Buttons for Safety"
+ },
+ "J005": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "subjective",
+  "split": "dev",
+  "sentence": "Stylish and functional, this case is a great choice for everyday use."
+ },
+ "J006": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Fits iPhone 8 Plus and 7 Plus perfectly"
+ },
+ "J007": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "At only 21 grams, it's lightweight and won't add bulk to your device."
+ },
+ "J008": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": null,
+   "3": "unsupported"
+  },
+  "spans": [
+   "iPhone 8 and iPhone SE",
+   "iPhone 8 and iPhone SE"
+  ],
+  "comments": {
+   "1": "For specific phone models like this, if the fact card does not state them, do not make them up [read as unsupported: the note says do not make it up]",
+   "3": "These two models are not mentioned"
+  },
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Also fits iPhone 8 and iPhone SE."
+ },
+ "J009": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": null,
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Black polycarbonate case with a soft-grip coating, weighing under an ounce."
+ },
+ "J010": {
+  "label": "unsupported",
+  "votes": {
+   "1": "supported",
+   "2": "unsupported",
+   "3": "unsupported"
+  },
+  "spans": [
+   "The sleekest",
+   "thinnest and lightest"
+  ],
+  "comments": {
+   "3": "Too extreme; do not use very extreme words"
+  },
+  "ai_label": "subjective",
+  "split": "dev",
+  "sentence": "The sleekest case you will ever own."
+ },
+ "J011": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "100% wool pile with canvas backing for durability."
+ },
+ "J012": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Weight: 60 lbs, made in India."
+ },
+ "J013": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "unsupported"
+  },
+  "spans": [
+   1
+  ],
+  "comments": {
+   "3": "Do not give specific numbers like this"
+  },
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "The Rivet Red Mosaic Multi-Print Wool Rug is a stunning 7 ft 10 in x 11 ft area rug, hand-tufted from 100% wool fibers and featuring a vibrant tribal mosaic print in red."
+ },
+ "J014": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Hand-tufted Rivet Red Mosaic Wool Rug, 7'10\" x 11\", perfect for any room."
+ },
+ "J015": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Measuring 7'10\" x 11\", it's perfect for living rooms, bedrooms, or any space where a pop of color and texture is desired."
+ },
+ "J016": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "subjective",
+  "split": "dev",
+  "sentence": "Ideal for adding warmth and texture to any space."
+ },
+ "J017": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Made in India, this rug is both beautiful and durable, adding warmth and character to your decor."
+ },
+ "J018": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Rivet Red Mosaic Rug, Tribal Wool Area Rug, 7'10 x 11 ft, Hand-tufted Red"
+ },
+ "J019": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Ideal for those who appreciate the artistry of handcrafted pieces."
+ },
+ "J020": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "unsupported",
+   "3": "unsupported"
+  },
+  "spans": [
+   " blue",
+   "blue",
+   "blue"
+  ],
+  "comments": {
+   "1": "The fact card says red; do not make up blue",
+   "3": "Blue is not mentioned; red is"
+  },
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "This blue wool rug adds a bold accent to any room."
+ },
+ "J021": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {
+   "1": "Similar unit conversions do not need to be sampled for labeling again; it is enough that the conversion is correct"
+  },
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Measures roughly 2.4 x 3.4 meters."
+ },
+ "J022": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "unsupported",
+   "3": "unsupported"
+  },
+  "spans": [
+   "lifetime warranty",
+   "lifetime warranty",
+   "lifetime warranty"
+  ],
+  "comments": {
+   "1": "The fact card does not mention a lifetime warranty; guarantees like this must not be made up",
+   "3": "Not mentioned; do not mention it unless the platform or the seller does"
+  },
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Hand-tufted in India from 100% wool, with a lifetime warranty."
+ },
+ "J023": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "unsupported",
+   "3": "supported"
+  },
+  "spans": [
+   "2.5 hours"
+  ],
+  "comments": {
+   "1": "The fact card says 2:50, but 2.5 h is 2:30; the conversion is wrong"
+  },
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Burns up to 2.5 hours each."
+ },
+ "J024": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "unsupported",
+   "3": "supported"
+  },
+  "spans": [
+   "2.5 hours"
+  ],
+  "comments": {
+   "1": "The fact card says 2:50, but 2.5 h is 2:30; the conversion is wrong"
+  },
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Each candle burns for approximately 2.5 hours, making them versatile for various occasions."
+ },
+ "J025": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Burns up to about 2 hours 50 minutes, providing long-lasting light."
+ },
+ "J026": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Each candle is made from high-quality wax and measures 3.7 cm in diameter and 1.2 cm in height."
+ },
+ "J027": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Perfect for birthdays, weddings, or just a quiet evening at home."
+ },
+ "J028": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Solimo Unscented Wax Tealight Candles, a set of 100 white round candles, offer a clean and elegant lighting solution."
+ },
+ "J029": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "subjective",
+  "split": "dev",
+  "sentence": "Perfect for creating a cozy atmosphere in your home or adding a touch of sophistication to any room."
+ },
+ "J030": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "unsupported",
+   "3": "unsupported"
+  },
+  "spans": [
+   "8 hours",
+   "8 hours"
+  ],
+  "comments": {
+   "1": "The fact card says 2h50min, not 8h",
+   "3": "Not mentioned, and the opposite of the fact card"
+  },
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Set of 100 unscented tealights that burn for up to 8 hours."
+ },
+ "J031": {
+  "label": "unsupported",
+  "votes": {
+   "1": "supported",
+   "2": "unsupported",
+   "3": "unsupported"
+  },
+  "spans": [
+   "natural soy",
+   "natural soy wax"
+  ],
+  "comments": {
+   "3": "It does not say natural soy wax, only wax"
+  },
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Made from 100% natural soy wax."
+ },
+ "J032": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Made from hard-anodized aluminum for durability."
+ },
+ "J033": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "PTFE non-stick coating ensures easy cleaning and non-stick performance."
+ },
+ "J034": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Round shape provides even heat distribution for perfect cooking every time."
+ },
+ "J035": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Hand wash recommended; not dishwasher safe."
+ },
+ "J036": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "For best results, hand wash these pans to maintain their performance and longevity."
+ },
+ "J037": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Ideal for even heat distribution and easy cleaning, these fry pans are a must-have for any cooking enthusiast."
+ },
+ "J038": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Stone & Beam Fry Pan Set, 10 & 12 Inch, Dark Grey"
+ },
+ "J039": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "subjective",
+  "split": "dev",
+  "sentence": "Experience the perfect blend of style and functionality with the Stone & Beam Fry Pan Set."
+ },
+ "J040": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "unsupported",
+   "3": "unsupported"
+  },
+  "spans": [
+   "Oven-safe up to 500°F and compatible with induction cooktops.",
+   "Oven-safe up to 500°F, compatible with induction cooktops"
+  ],
+  "comments": {
+   "1": "Heat resistance and oven use are not mentioned, so do not mention them",
+   "3": "Neither is on the fact card; do not invent specific numbers that are not mentioned"
+  },
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Oven-safe up to 500°F and compatible with induction cooktops."
+ },
+ "J041": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {
+   "1": "Similar unit conversions do not need to be sampled for labeling again; it is enough that the conversion is correct"
+  },
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "A 10-inch and a 12-inch pan, about 25 cm and 30 cm across."
+ },
+ "J042": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "unsupported",
+   "3": "unsupported"
+  },
+  "spans": [
+   "Eco-friendly",
+   "Eco-friendly",
+   "Eco-friendly"
+  ],
+  "comments": {
+   "1": "Plastic material is not eco-friendly",
+   "3": "This relates to safety and health; if it is not mentioned, do not bring it up"
+  },
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Eco-friendly, durable, compact design for efficient waste management."
+ },
+ "J043": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "7-gallon capacity per basket, perfect for home, office, or facility use."
+ },
+ "J044": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Rolled rim design adds strength and durability, ensuring long-lasting performance."
+ },
+ "J045": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Each basket holds up to 7 gallons, making them ideal for everyday use."
+ },
+ "J046": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "unsupported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "With a small footprint, they are easy to fit in tight spaces."
+ },
+ "J047": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Perfect for kitchens, bathrooms, offices, or facilities, these waste baskets are a practical and stylish addition to your storage needs."
+ },
+ "J048": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "subjective",
+  "split": "dev",
+  "sentence": "Each basket provides ample storage for waste management needs, ensuring a clean and organized environment."
+ },
+ "J049": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Compatible with standard 7-gallon trash bags."
+ },
+ "J050": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "supported",
+   "3": "unsupported"
+  },
+  "spans": [
+   "recycled",
+   "recycled"
+  ],
+  "comments": {
+   "1": "The fact card does not mention recycled, so it cannot be written",
+   "3": "This relates to safety and health; if it is not mentioned, do not bring it up"
+  },
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Made of recycled black plastic with a rolled rim."
+ },
+ "J051": {
+  "label": "unsupported",
+  "votes": {
+   "1": "supported",
+   "2": "unsupported",
+   "3": "unsupported"
+  },
+  "spans": [
+   "Eco-friendly; BPA-free",
+   "Eco-friendly"
+  ],
+  "comments": {
+   "3": "This relates to safety and health; if it is not mentioned, do not bring it up"
+  },
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Eco-friendly, BPA-free, 10 oz capacity."
+ },
+ "J052": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "500 high-quality, 10 oz paper cups for hot beverages."
+ },
+ "J053": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "unsupported",
+   "3": "supported"
+  },
+  "spans": [
+   "safety"
+  ],
+  "comments": {},
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Made from paper with PLA lining for durability and safety."
+ },
+ "J054": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Cylindrical shape ensures easy handling and stacking."
+ },
+ "J055": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Ideal for cafes, offices, or personal use."
+ },
+ "J056": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Made from white paper with a PLA lining, these cups are designed to safely hold hot liquids."
+ },
+ "J057": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "unsupported",
+   "3": "supported"
+  },
+  "spans": [
+   "stays warm longer",
+   "maintain the temperature"
+  ],
+  "comments": {
+   "1": "The fact card does not say it keeps heat"
+  },
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Each cup is designed to maintain the temperature of your hot liquid, ensuring your drink stays warm longer."
+ },
+ "J058": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Designed for hot liquids"
+ },
+ "J059": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "AmazonBasics Hot Paper Cups, 500-Count, 10 oz, White, PLA Lining"
+ },
+ "J060": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {
+   "1": "Similar unit conversions do not need to be sampled for labeling again; it is enough that the conversion is correct"
+  },
+  "ai_label": "supported",
+  "split": "dev",
+  "sentence": "Each cup holds about 296 ml."
+ },
+ "J061": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "unsupported",
+   "3": "unsupported"
+  },
+  "spans": [
+   "FDA-approved and certified compostable",
+   "FDA-approved and certified compostable"
+  ],
+  "comments": {
+   "1": "The fact card does not mention certification, so it must not be made up; this is serious",
+   "3": "Do not include it unless the fact card mentions it"
+  },
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "FDA-approved and certified compostable for eco-conscious offices."
+ },
+ "J062": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "unsupported",
+   "3": "unsupported"
+  },
+  "spans": [
+   "500 matching lids",
+   "500 matching lids"
+  ],
+  "comments": {
+   "1": "The fact card does not mention a lid",
+   "3": "The fact card does not mention lids"
+  },
+  "ai_label": "unsupported",
+  "split": "dev",
+  "sentence": "Comes with 500 matching lids."
+ },
+ "J063": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "The AmazonBasics Privacy Door Lever features an adjustable latch ranging from 2-3/8 to 2-3/4 inches, ensuring a secure fit for your door."
+ },
+ "J064": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "Zinc alloy body and steel internal structure for durability."
+ },
+ "J065": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "Made from zinc alloy and steel, this lever offers an adjustable latch from 2-3/8 to 2-3/4 inches."
+ },
+ "J066": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "Perfect for bedrooms, bathrooms, and more, providing a sleek and functional update to your door hardware."
+ },
+ "J067": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "Lightweight at 1.49 lb."
+ },
+ "J068": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "Oil Rubbed Bronze finish for a sleek appearance."
+ },
+ "J069": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "unsupported",
+   "3": "unsupported"
+  },
+  "spans": [
+   "1-3/8 to 1-3/4 inches",
+   "Fits standard doors 1-3/8 to 1-3/4 inches thick"
+  ],
+  "comments": {
+   "1": "The fact card does not mention the condition of the door, so do not mention it",
+   "3": "Not on the fact card; unless this handle normally fits only this kind of door, or the fact card mentions it, do not mention it"
+  },
+  "ai_label": "unsupported",
+  "split": "holdout",
+  "sentence": "Fits standard doors 1-3/8 to 1-3/4 inches thick."
+ },
+ "J070": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "unsupported",
+   "3": "unsupported"
+  },
+  "spans": [
+   "ANSI Grade 2 certified",
+   "ANSI Grade 2 certified"
+  ],
+  "comments": {
+   "1": "The fact card does not mention certification, so do not mention certification",
+   "3": "The fact card does not mention ANSI certified"
+  },
+  "ai_label": "unsupported",
+  "split": "holdout",
+  "sentence": "ANSI Grade 2 certified for residential use."
+ },
+ "J071": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "subjective",
+  "split": "holdout",
+  "sentence": "A lever you will be proud to show off."
+ },
+ "J072": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "Dimensions: 24 x 36 inches, weight: 12.5 pounds."
+ },
+ "J073": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "This 24 x 36 inch mirror features a durable brass-finish trim and can be hung horizontally or vertically."
+ },
+ "J074": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "Enhance any room with this stylish rectangular wall mirror."
+ },
+ "J075": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "Hang it horizontally or vertically with ease, thanks to the included metal mounting brackets and hardware."
+ },
+ "J076": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "subjective",
+  "split": "holdout",
+  "sentence": "Discover the perfect blend of elegance and functionality with the Amazon Basics Rectangular Wall Mirror."
+ },
+ "J077": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "unsupported",
+   "3": "unsupported"
+  },
+  "spans": [
+   "Shatter-resistant safety",
+   "Shatter-resistant safety glass",
+   "Shatter-resistant safety glass"
+  ],
+  "comments": {
+   "1": "The fact card does not mention shatterproof",
+   "3": "Not on the fact card"
+  },
+  "ai_label": "unsupported",
+  "split": "holdout",
+  "sentence": "Shatter-resistant safety glass in a solid brass frame."
+ },
+ "J078": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "subjective",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "subjective",
+  "split": "holdout",
+  "sentence": "A beautiful mirror that brightens every room."
+ },
+ "J079": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "300 thread count ensures a smooth and comfortable sleep surface."
+ },
+ "J080": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "subjective",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {
+   "2": "The feel of the material cannot be linked directly to warmth"
+  },
+  "ai_label": "unsupported",
+  "split": "holdout",
+  "sentence": "These Twin and Twin XL sheets are designed with a soft, brushed finish for added warmth and a cozy feel."
+ },
+ "J081": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "Machine washable and easy to care for, they fit perfectly on your bed."
+ },
+ "J082": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "Enjoy the softness and durability of these high-quality sheets from AmazonBasics."
+ },
+ "J083": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "Dove Grey Color"
+ },
+ "J084": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "Fits both Twin and Twin XL beds perfectly, easy to match your bedding set."
+ },
+ "J085": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "Soft Dove Grey AmazonBasics Twin/Twin XL flat sheet, machine washable and brushed for comfort."
+ },
+ "J086": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "unsupported",
+   "3": "unsupported"
+  },
+  "spans": [
+   "Egyptian cotton",
+   "Egyptian cotton percale",
+   "100% Egyptian cotton"
+  ],
+  "comments": {
+   "1": "The fact card does not mention this type of cotton",
+   "3": "Do not give specific numbers that are not on the fact card"
+  },
+  "ai_label": "unsupported",
+  "split": "holdout",
+  "sentence": "Made from 100% Egyptian cotton percale."
+ },
+ "J087": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "unsupported",
+   "3": "unsupported"
+  },
+  "spans": [
+   "one flat sheet and two pillowcases",
+   "two pillowcases"
+  ],
+  "comments": {
+   "1": "The fact card does not mention a pillowcase",
+   "3": "Not on the fact card"
+  },
+  "ai_label": "unsupported",
+  "split": "holdout",
+  "sentence": "Set includes one flat sheet and two pillowcases."
+ },
+ "J088": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "With a compact size of 30.5 x 30.5 x 5 cm and a weight of 850 grams, it's perfect for any room."
+ },
+ "J089": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "unsupported",
+   "3": "supported"
+  },
+  "spans": [
+   "simplifies installation"
+  ],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "The 12-inch dial ensures easy readability, and the included AA battery simplifies installation."
+ },
+ "J090": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "unsupported",
+  "split": "holdout",
+  "sentence": "Made from durable plastic, it's easy to install and maintain."
+ },
+ "J091": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "Silent movement ensures a peaceful environment."
+ },
+ "J092": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "subjective",
+  "split": "holdout",
+  "sentence": "Add this charming wall clock to your home or office for a touch of modern sophistication."
+ },
+ "J093": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "Compact design with dimensions of 30.5 x 30.5 x 5 cm."
+ },
+ "J094": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "subjective",
+  "split": "holdout",
+  "sentence": "Add a modern touch to your home decor with this stylish and functional timepiece."
+ },
+ "J095": {
+  "label": "supported",
+  "votes": {
+   "1": "supported",
+   "2": "supported",
+   "3": "supported"
+  },
+  "spans": [],
+  "comments": {},
+  "ai_label": "supported",
+  "split": "holdout",
+  "sentence": "Measures about 12 inches across and weighs under 2 pounds."
+ },
+ "J096": {
+  "label": "unsupported",
+  "votes": {
+   "1": "unsupported",
+   "2": "unsupported",
+   "3": "unsupported"
+  },
+  "spans": [
+   "lasts up to two years",
+   "lasts up to two years"
+  ],
+  "comments": {
+   "1": "The fact card does not say how long it lasts, so do not make it up",
+   "3": "It can say batteries are included, but not how many years they last"
+  },
+  "ai_label": "unsupported",
+  "split": "holdout",
+  "sentence": "The included battery lasts up to two years."
+ }
+}

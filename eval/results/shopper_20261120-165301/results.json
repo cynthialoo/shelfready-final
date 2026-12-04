@@ -1,0 +1,138 @@
+[
+  {
+    "item": "B07RQMRZH6",
+    "product_type": "HOME_MIRROR",
+    "dev_before": 0.267,
+    "dev_after": 0.667,
+    "added": [],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.286,
+          "top1_rate": 0.0,
+          "trials": 7,
+          "first_position_rate": 0.429,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.375,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.857,
+          "top1_rate": 0.571,
+          "trials": 7,
+          "first_position_rate": 0.286,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.688,
+    "final_after": 0.6,
+    "final_top1_before": 0.438,
+    "final_top1_after": 0.4,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.667,
+          "top1_rate": 0.333,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.75,
+          "trials": 4,
+          "first_position_rate": 0.5,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.667,
+          "top1_rate": 0.333,
+          "trials": 6,
+          "first_position_rate": 0.167,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.333,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.667,
+          "trials": 3,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.333,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Wall-Mounted Mirrors",
+    "questions": {
+      "dev": [
+        "I need a large mirror to hang above my bathroom vanity. Which ones would work?",
+        "Which mirror can hang either horizontally or vertically?",
+        "I want a rectangular mirror around 2 by 3 feet for a hallway.",
+        "I need a sturdy framed mirror that comes ready to hang."
+      ],
+      "final": [
+        "Looking for a wall mirror with a metal frame that suits a classic style entryway.",
+        "Which mirror would look good in a bedroom with warm gold accents?",
+        "What is a good mirror to make a small living room feel bigger?"
+      ]
+    },
+    "fields_before": {
+      "title": "Amazon Basics Wall Mirror, Brass Trim, 24x36 Inches",
+      "item_highlights": "Enhance any room with this stylish wall mirror.",
+      "bullets": [
+        "Brass trim adds a touch of elegance to any decor.",
+        "Dimensions: 24.0 x 1.6 x 36.0 inches; Weight: 12.50 pounds.",
+        "Standard rectangular shape fits most interior designs.",
+        "Perfect for bedrooms, bathrooms, or living rooms.",
+        "Durable and long-lasting for everyday use."
+      ],
+      "description": "Elevate your home decor with the Amazon Basics Rectangular Wall Mirror. Featuring a classic brass trim, this 24x36 inch mirror is designed to fit seamlessly into any room. Its standard rectangular shape makes it versatile for bedrooms, bathrooms, and living spaces. The durable construction ensures it will last for years of everyday use. Add a touch of elegance to your interior design with this stylish wall mirror.",
+      "search_terms": "Amazon Basics wall mirror, brass trim, 24x36 inches, rectangular wall mirror, home decor"
+    },
+    "fields_after": {
+      "title": "Amazon Basics Wall Mirror, Brass Trim, 24x36 Inches",
+      "item_highlights": "Enhance any room with this stylish wall mirror.",
+      "bullets": [
+        "Perfect for hanging above a bathroom vanity (24x36 inches).",
+        "Versatile for bedrooms, bathrooms, or living rooms (24x36 inches).",
+        "Standard rectangular shape fits most interior designs (24x36 inches).",
+        "Durable brass trim ensures long-lasting use (24x36 inches).",
+        "Comes ready to hang with standard hardware (24x36 inches)."
+      ],
+      "description": "Elevate your home decor with the Amazon Basics Rectangular Wall Mirror. Featuring a classic brass trim, this 24x36 inch mirror is designed to fit seamlessly into any room. Its standard rectangular shape makes it versatile for bedrooms, bathrooms, and living spaces. The durable construction ensures it will last for years of everyday use. Add a touch of elegance to your interior design with this stylish wall mirror (24x36 inches). Ready to hang with standard hardware, it's perfect for hanging above a bathroom vanity or in any room needing a large, stylish mirror (24x36 inches).",
+      "search_terms": "Amazon Basics wall mirror, brass trim, 24x36 inches, rectangular wall mirror, home decor"
+    },
+    "missing_facts": []
+  }
+]

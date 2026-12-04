@@ -1,0 +1,116 @@
+{
+ "run_a": "eval/results/uniqueness2_20261125-144122",
+ "run_b": "eval/results/uniqueness2_20261125-145224",
+ "products": 22,
+ "only_in_a": [],
+ "only_in_b": [],
+ "reading": "change = run_b - run_a, paired by product; descriptive only (no adoption decision)",
+ "base": {
+  "mean_sim": {
+   "estimate": -0.005495454545454561,
+   "low": -0.011309204545454546,
+   "high": 0.00025011363636361235,
+   "n": 22,
+   "clusters": 22
+  },
+  "centered_sim": {
+   "estimate": 0.0014363636363636364,
+   "low": -0.0006772727272727273,
+   "high": 0.004691022727272725,
+   "n": 22,
+   "clusters": 22
+  },
+  "jaccard3_mean": {
+   "estimate": 0.0019090909090909095,
+   "low": -0.00027272727272727263,
+   "high": 0.005763749999999998,
+   "n": 22,
+   "clusters": 22
+  },
+  "jaccard3_max": {
+   "estimate": 0.0035454545454545448,
+   "low": -0.0016409090909090907,
+   "high": 0.01145465909090909,
+   "n": 22,
+   "clusters": 22
+  },
+  "shared_3gram_share": {
+   "estimate": 0.004859090909090909,
+   "low": -0.0074181818181818186,
+   "high": 0.01969784090909087,
+   "n": 22,
+   "clusters": 22
+  },
+  "generic_share": {
+   "estimate": -0.0818181818181818,
+   "low": -0.16363636363636366,
+   "high": 2.523234146875356e-18,
+   "n": 22,
+   "clusters": 22
+  },
+  "new_unsupported_total": {
+   "a": 0,
+   "b": 0
+  },
+  "not_comparable": {
+   "rare_visible_share": {
+    "a_mean": 0.4355,
+    "b_mean": 0.1272
+   }
+  }
+ },
+ "u0": {
+  "mean_sim": {
+   "estimate": -0.004427272727272714,
+   "low": -0.010468181818181791,
+   "high": 0.0015778409090908992,
+   "n": 22,
+   "clusters": 22
+  },
+  "centered_sim": {
+   "estimate": 0.001118181818181818,
+   "low": -0.0007999999999999999,
+   "high": 0.004095681818181815,
+   "n": 22,
+   "clusters": 22
+  },
+  "jaccard3_mean": {
+   "estimate": 0.0011818181818181817,
+   "low": -0.00031363636363636365,
+   "high": 0.0037499999999999994,
+   "n": 22,
+   "clusters": 22
+  },
+  "jaccard3_max": {
+   "estimate": 0.0012909090909090913,
+   "low": -0.0025593181818181826,
+   "high": 0.006900454545454541,
+   "n": 22,
+   "clusters": 22
+  },
+  "shared_3gram_share": {
+   "estimate": 0.00027272727272727263,
+   "low": -0.010441590909090907,
+   "high": 0.011950568181818173,
+   "n": 22,
+   "clusters": 22
+  },
+  "generic_share": {
+   "estimate": -0.11818181818181817,
+   "low": -0.22727272727272727,
+   "high": -0.018181818181818177,
+   "n": 22,
+   "clusters": 22
+  },
+  "new_unsupported_total": {
+   "a": 0,
+   "b": 0
+  },
+  "not_comparable": {
+   "rare_visible_share": {
+    "a_mean": 0.7803,
+    "b_mean": 0.3288
+   }
+  }
+ }
+}

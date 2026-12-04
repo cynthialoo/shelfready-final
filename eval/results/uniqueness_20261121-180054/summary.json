@@ -1,0 +1,43 @@
+{
+  "products": 20,
+  "similarity_backend": "embeddings (nomic-embed-text)",
+  "target": "mean similarity -20%, >=60% judged more distinctive, fact consistency >=95%",
+  "generic": {
+    "mean_similarity": {
+      "estimate": 0.75275,
+      "low": 0.7347041249999999,
+      "high": 0.769595375,
+      "n": 20,
+      "clusters": 20
+    },
+    "relative_drop_vs_generic": {
+      "estimate": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "n": 20,
+      "clusters": 20
+    },
+    "fact_consistency": 0.95,
+    "retention": 1.0,
+    "top3_dev": null
+  },
+  "uniqueness": {
+    "mean_similarity": {
+      "estimate": 0.75194,
+      "low": 0.733629875,
+      "high": 0.76896,
+      "n": 20,
+      "clusters": 20
+    },
+    "relative_drop_vs_generic": {
+      "estimate": 0.0011216421873059541,
+      "low": -1.2644240209254937e-05,
+      "high": 0.002291086593377238,
+      "n": 20,
+      "clusters": 20
+    },
+    "fact_consistency": 1.0,
+    "retention": 1.0,
+    "top3_dev": null
+  }
+}

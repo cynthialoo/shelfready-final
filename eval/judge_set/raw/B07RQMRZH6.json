@@ -1,0 +1,35 @@
+{
+ "product_id": "B07RQMRZH6",
+ "model": "qwen2.5:7b",
+ "listings": {
+  "amazon": {
+   "title": "Amazon Basics Rectangular Wall Mirror, 24 x 36 inch, Brass Finish",
+   "item_highlights": "Enhance any room with this stylish rectangular wall mirror.",
+   "bullets": [
+    "Rectangular shape fits entryway, living room, bedroom, or bathroom.",
+    "Available in brass finish with glass mirror.",
+    "Hangs horizontally or vertically with included mounting brackets.",
+    "Dimensions: 24 x 36 inches, weight: 12.5 pounds.",
+    "Perfect for adding style and functionality to your space."
+   ],
+   "description": "The Amazon Basics Rectangular Wall Mirror is a stylish addition to any room. With its 24 x 36 inch dimensions and brass finish, this mirror enhances any space. It can be hung horizontally or vertically, and comes with metal mounting brackets for easy installation. Ideal for entryways, living rooms, bedrooms, or bathrooms, this mirror adds functionality and style to your home decor.",
+   "search_terms": "rectangular wall mirror, brass finish, 24x36 inch, glass mirror, home decor, entryway mirror, living room mirror, bedroom mirror, bathroom mirror"
+  },
+  "walmart": {
+   "title": "Amazon Basics Rectangular Wall Mirror, Hang Horizontally or Vertically",
+   "key_features": [
+    "Hangs Horizontally or Vertically",
+    "Metal Mounting Brackets Included",
+    "Brass-Finish Trim",
+    "24 x 36 Inch Size",
+    "Glass Mirror"
+   ],
+   "description": "Discover the Amazon Basics Rectangular Wall Mirror, a stylish addition to any room. This 24 x 36 inch mirror features a durable brass-finish trim and can be hung horizontally or vertically. Metal mounting brackets are included for easy installation. Perfect for entryways, living rooms, bedrooms, or bathrooms, this mirror enhances any space with its elegant design and practical functionality."
+  },
+  "custom_shop": {
+   "title": "Amazon Basics Rectangular Wall Mirror, Brass Finish, 24x36",
+   "short_description": "Elegant 24x36 inch brass finish rectangular wall mirror. Perfect for entryway, living room, or bathroom.",
+   "description": "Discover the perfect blend of elegance and functionality with the Amazon Basics Rectangular Wall Mirror. This 24x36 inch mirror features a beautiful brass finish, making it a stylish addition to any space. Ideal for your entryway, living room, bedroom, or bathroom, this mirror enhances any decor. Hang it horizontally or vertically with ease, thanks to the included metal mounting brackets and hardware. Add a touch of sophistication to your home with this versatile and durable wall mirror."
+  }
+ }
+}

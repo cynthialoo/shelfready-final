@@ -1,0 +1,100 @@
+id,product_id,category,split,source,sentence
+K001,B073P17SZZ,Wall Art,dev,abo,Printed on canvas that arrives ready to hang for a contemporary presentation.
+K002,B073P17SZZ,Wall Art,dev,abo,Hand-stretched canvas on wood. Ready to hang with hardware included.
+K003,B073P17SZZ,Wall Art,dev,abo,This artful close-up of one of nature's wonders will bring a soothing touch of nature to your room.
+K004,B073P17SZZ,Wall Art,dev,written,"Measures 36 x 24 inches, about 91 x 61 cm."
+K005,B073P17SZZ,Wall Art,dev,written,Fade-resistant inks keep the colors vivid for years.
+K006,B073P17SZZ,Wall Art,dev,written,Keep out of direct sunlight to protect the print.
+K007,B073P5124R,Wall Art,dev,abo,"This mural is actually in 9 separate pieces, each measuring 12"" x 12"", that mount together in a grid pattern."
+K008,B073P5124R,Wall Art,dev,abo,Printed on solid Baltic birch wood with keyholes on back for hanging; mounting hardware not included
+K009,B073P5124R,Wall Art,dev,abo,This view of the Golden Gate Bridge will make a handsome architectural-themed piece for a living room or bedroom.
+K010,B073P5124R,Wall Art,dev,written,"Weather-resistant finish, suitable for covered patios."
+K011,B073P648NH,Wall Art,holdout,abo,Impress friends and family with this modern geometric print.
+K012,B073P648NH,Wall Art,holdout,abo,"Printed on 9 pieces of solid Baltic birch wood, each 16"" x 16""."
+K013,B073P648NH,Wall Art,holdout,written,"The overall size is 48 x 48 inches, or about 1.2 x 1.2 meters."
+K014,B073P648NH,Wall Art,holdout,written,Comes with mounting hardware for easy installation.
+K015,B07B4MD55M,Chair / Recliner,dev,abo,Top-grain leather on seat and inside back arms and footrest; split leather on sides and back
+K016,B07B4MD55M,Chair / Recliner,dev,abo,Push back reclining mechanism
+K017,B07B4MD55M,Chair / Recliner,dev,abo,This piece will last through years of movies and afternoon naps.
+K018,B07B4MD55M,Chair / Recliner,dev,abo,Free returns for 30 days. 3-year warranty.
+K019,B07B4MD55M,Chair / Recliner,dev,written,Genuine full-grain leather throughout.
+K020,B07HZ782JC,Sofa,dev,abo,Free returns for 30 days. 3-year warranty.
+K021,B07HZ782JC,Sofa,dev,abo,Loose back and seat cushions are removable and reversible to ensure durability and comfort.
+K022,B07HZ782JC,Sofa,dev,abo,Its beautiful indigo hue brightens the room with color.
+K023,B07HZ782JC,Sofa,dev,abo,"Solid-wood frame with mortise-and-tenon construction and 8-guage sinuous spring support system, fully padded and upholstered with performance fabric"
+K024,B07HZ782JC,Sofa,dev,abo,This item is made to order just for you.
+K025,B07HPQ7HB5,Sofa,holdout,abo,"Hand-crafted in Italy by skilled artisans with high-quality, thick cowhide leather"
+K026,B07HPQ7HB5,Sofa,holdout,abo,Features a solid frame made from certified timber and steel bars
+K027,B07HPQ7HB5,Sofa,holdout,abo,Size: 102 x 193 x 93cm (L x W x H)
+K028,B07HPQ7HB5,Sofa,holdout,abo,"For additional comfort, it features wide arms and a headrest that adjusts between six positions, allowing you to sit back and relax in style"
+K029,B07HPQ7HB5,Sofa,holdout,abo,2-year Product Warranty
+K030,B07B4GXZNW,Sofa,dev,abo,Stain-resistant polyester fabric on hardwood pine frame
+K031,B07B4GXZNW,Sofa,dev,abo,"Sturdy frame, reversible cushions for durability; front-leg casters make it easy to move"
+K032,B07B4GXZNW,Sofa,dev,abo,"Sturdy construction, durable fabric and reversible cushions allow this piece to withstand years of fun with friends, family and pets."
+K033,B07B4GXZNW,Sofa,dev,abo,Easy assembly in less than 15 minutes; just screw in legs
+K034,B07B4GXZNW,Sofa,dev,written,Measures 43 x 81 x 38 inches.
+K035,B084T7TZDG,Chair / Dining,dev,abo,Solid beech wood frame with a woven paper rattan seat.
+K036,B084T7TZDG,Chair / Dining,dev,abo,"Avoid moisture. Wipe away dust and debris with a soft, dry cloth."
+K037,B084T7TZDG,Chair / Dining,dev,abo,"This dining chair combines Mid-Century modern and Scandinavian-inspired styles for beautiful form, function and comfort."
+K038,B084T7TZDG,Chair / Dining,dev,written,"The woven seat is water-resistant, so spills wipe right off."
+K039,B084T7TZDG,Chair / Dining,dev,written,The seat sits about 46 cm off the floor.
+K040,B084T7TZDG,Chair / Dining,dev,written,Not intended for outdoor use.
+K041,B08F2G7JMZ,Chair / Accent,holdout,abo,Fabric is 60% polyester/20% linen/20% rayon; hardwood legs with espresso finish
+K042,B08F2G7JMZ,Chair / Accent,holdout,abo,Foam padding and elastic suspension system keep back and seat firm and springy
+K043,B08F2G7JMZ,Chair / Accent,holdout,abo,Plenty of padding makes it sturdy and comfortable to use in the dining room or anywhere else extra seating is needed.
+K044,B08F2G7JMZ,Chair / Accent,holdout,abo,Free returns for 30 days. 1-year warranty.
+K045,B07B7B21QY,Stool,dev,abo,"This set of two stools match the Stone & Beam Grace kitchen island, or can be used anywhere you need extra counter-height seating."
+K046,B07B7B21QY,Stool,dev,abo,Hardwood and fiberboard with distressed grey finish and fabric seats
+K047,B07B7B21QY,Stool,dev,abo,Counter height stools are handy for any kitchen in need of extra seating at an island or task area
+K048,B07B7B21QY,Stool,dev,abo,Assemble in 30 minutes to an hour
+K049,B07B7B21QY,Stool,dev,abo,The distressed white-wash finish makes them ideal for a modern farmhouse kitchen.
+K050,B07B3XXD3P,Wardrobe,holdout,abo,Product Size: H 178 x W 150 x D 50 cm Approx.
+K051,B07B3XXD3P,Wardrobe,holdout,abo,Product Cleaning Instructions: Wipe With A Dry Cloth
+K052,B07B3XXD3P,Wardrobe,holdout,written,It stands about 70 inches tall and 59 inches wide.
+K053,B07B3XXD3P,Wardrobe,holdout,written,A black lacquered finish gives it a modern look.
+K054,B07B3XXD3P,Wardrobe,holdout,written,Includes a hanging rail and two internal shelves.
+K055,B07B4SC7VT,Headboard,dev,abo,Compatible with most bolt-on bed frames.
+K056,B07B4SC7VT,Headboard,dev,abo,The slipcover is removable for easy spot cleaning or dust removal.
+K057,B07B4SC7VT,Headboard,dev,abo,"Polyster/linen blend fabric, down proof ticking, plywood frame"
+K058,B07B4SC7VT,Headboard,dev,abo,A modern style with classic linen-blend fabric and simple lines to blend with any décor
+K059,B07B4SC7VT,Headboard,dev,written,Machine-wash the slipcover on a gentle cycle.
+K060,B07LC8L9V5,Bed,dev,abo,"Underwent dynamic loading tests for 21,000 cycles and edge stability tests for 10,000 cycles"
+K061,B07LC8L9V5,Bed,dev,abo,Capable of withstanding loads of up to 225kg
+K062,B07LC8L9V5,Bed,dev,abo,Free from harmful chemicals and toxins to facilitate safe use
+K063,B07LC8L9V5,Bed,dev,abo,Smooth edges for protection against accidental scrapes and cuts
+K064,B07LC8L9V5,Bed,dev,written,Weighs about 47 kg (104 lb).
+K065,B07B4WGHF2,Rug,holdout,abo,Medium pile is easy to clean
+K066,B07B4WGHF2,Rug,holdout,abo,Pair with rug pad (sold separately)
+K067,B07B4WGHF2,Rug,holdout,abo,"Geometric designs in black, grey, brown and ivory will look handsome in a modern or industrial décor."
+K068,B07B4WGHF2,Rug,holdout,written,"Measures 8 x 10 feet, about 2.4 x 3 meters."
+K069,B00NFSCYEE,Jewelry,category_holdout,abo,Delicate drop earrings adorned with prong set round brilliant cut Swarovski Zirconia (2 cttw)
+K070,B00NFSCYEE,Jewelry,category_holdout,abo,Each Swarovski Zirconia is Laser Engraved as a seal of authenticity and guarantees the highest quality diamond simulant in the world
+K071,B00NFSCYEE,Jewelry,category_holdout,abo,This set is made from high quality yellow gold plated sterling silver
+K072,B00NFSCYEE,Jewelry,category_holdout,abo,"This piece features a metal plating or flashing, or an electrocoating for a more lustrous appearance, but it can wear off with long-term or heavy use."
+K073,B00NFSCYEE,Jewelry,category_holdout,written,"Hypoallergenic and nickel-free, safe for sensitive ears."
+K074,B00NFSCYEE,Jewelry,category_holdout,written,Crafted in solid 14k gold.
+K075,B07HK5WXQP,Lighting,category_holdout,abo,"4.75""W x 4.75""D x 7.5""H, Hanging Length 51""."
+K076,B07HK5WXQP,Lighting,category_holdout,abo,Bulb included
+K077,B07HK5WXQP,Lighting,category_holdout,abo,Professional installation recommended
+K078,B07HK5WXQP,Lighting,category_holdout,abo,For indoor use only
+K079,B07HK5WXQP,Lighting,category_holdout,written,Works with standard wall dimmers.
+K080,B07HK5WXQP,Lighting,category_holdout,written,UL listed for safe installation.
+K081,B07HKCJQ4N,Lighting,category_holdout,abo,"7""W x 7""D x 10.5""H, Hanging Length: 80"" (Adjustable)"
+K082,B07HKCJQ4N,Lighting,category_holdout,abo,This modern Nordic design is minimalist in decoration allowing for broad application.
+K083,B07HKCJQ4N,Lighting,category_holdout,written,"The included LED bulb lasts up to 25,000 hours."
+K084,B07HKCJQ4N,Lighting,category_holdout,written,Solid walnut wood top with a spun aluminum shade.
+K085,B07DBB1NJ1,Table,dev,abo,A high-style top and lower shelf for display and storage space; stain and scratch resistant
+K086,B07DBB1NJ1,Table,dev,abo,Tempered glass; gold painted metal frame
+K087,B07DBB1NJ1,Table,dev,abo,15-30 minutes assembly required
+K088,B07DBB1NJ1,Table,dev,abo,Free returns for 30 days. 1-year warranty.
+K089,B07DBB1NJ1,Table,dev,written,The tempered glass is shatterproof and safe around kids.
+K090,B07K91GV6N,Office / Folders,dev,abo,"Made of heavy-duty PP plastic in an assortment of vibrant colors (red, orange, yellow, green, blue, and purple)"
+K091,B07K91GV6N,Office / Folders,dev,abo,Measures 9.4 by 0.2 by 11.4 inches; backed by an AmazonBasics 1-year limited warranty
+K092,B07K91GV6N,Office / Folders,dev,abo,Metal prongs allow for securely fastening pages into place
+K093,B07K91GV6N,Office / Folders,dev,written,Each pocket holds up to 100 sheets.
+K094,B07K91GV6N,Office / Folders,dev,written,Acid-free plastic keeps documents safe for archiving.
+K095,B07Q2GDZY8,Commercial Mat,holdout,abo,Can be used as an anti-fatigue mat for standing work environments
+K096,B07Q2GDZY8,Commercial Mat,holdout,abo,Non-slip backing keeps mat firmly in place on a variety of surfaces
+K097,B07Q2GDZY8,Commercial Mat,holdout,abo,Catches dirt and moisture from being tracked into any room
+K098,B07Q2GDZY8,Commercial Mat,holdout,abo,Heavy-duty construction withstands daily use and stands up to wear and tear
+K099,B07Q2GDZY8,Commercial Mat,holdout,written,Measures 4 x 8 feet.

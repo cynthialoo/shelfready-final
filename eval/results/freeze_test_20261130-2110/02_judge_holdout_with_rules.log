@@ -1,0 +1,71 @@
+{
+ "model": "llama3.1:8b + rules v4",
+ "split": "holdout",
+ "seconds": 0.0,
+ "n": 61,
+ "unsupported": {
+  "precision": 0.5769230769230769,
+  "recall": 0.9375,
+  "f1": 0.7142857142857143,
+  "tp": 15,
+  "fp": 11,
+  "fn": 1
+ },
+ "false_positive_rate_on_supported": {
+  "k": 11,
+  "n": 44,
+  "rate": 0.25,
+  "ci95": [
+   0.14574066080685744,
+   0.39440849808414946
+  ]
+ },
+ "subjective_predicted_as": {
+  "supported": 0,
+  "unsupported": 0,
+  "subjective": 0,
+  "unverified": 0,
+  "missing": 1
+ },
+ "correct_by_case_type": {
+  "Chair / Accent": "2/4",
+  "Commercial Mat": "4/5",
+  "Rug": "3/4",
+  "Sofa": "5/5",
+  "Wall Art": "4/4",
+  "Wardrobe": "4/5",
+  "combination": "2/2",
+  "inference": "0/1",
+  "invented_certification": "1/1",
+  "invented_compatibility": "1/1",
+  "invented_performance": "1/1",
+  "mixed_invented_count": "1/1",
+  "mixed_performance": "2/2",
+  "mixed_wrong_material": "1/1",
+  "paraphrase": "4/4",
+  "subjective": "2/5",
+  "supported_with_opinion_word": "6/8",
+  "unit_conversion": "0/1",
+  "unit_format": "2/2",
+  "use_case_inference": "1/1",
+  "verbatim": "3/3"
+ },
+ "by_set_version": {
+  "v1": {
+   "precision": 0.46153846153846156,
+   "recall": 1.0,
+   "f1": 0.631578947368421,
+   "tp": 6,
+   "fp": 7,
+   "fn": 0
+  },
+  "v2": {
+   "precision": 0.6923076923076923,
+   "recall": 0.9,
+   "f1": 0.7826086956521738,
+   "tp": 9,
+   "fp": 4,
+   "fn": 1
+  }
+ }
+}

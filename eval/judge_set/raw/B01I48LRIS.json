@@ -1,0 +1,35 @@
+{
+ "product_id": "B01I48LRIS",
+ "model": "qwen2.5:7b",
+ "listings": {
+  "amazon": {
+   "title": "AmazonBasics Slim Case, iPhone 8 Plus, Polycarbonate, Soft-grip coating",
+   "item_highlights": "Protective case for iPhone 8 Plus and 7 Plus",
+   "bullets": [
+    "Slim and lightweight, only 21g",
+    "Raised bezel protects screen",
+    "Soft-grip coating for easy handling",
+    "Fits iPhone 8 Plus and 7 Plus perfectly",
+    "Durable polycarbonate material"
+   ],
+   "description": "The AmazonBasics Slim Case is a protective cover for your iPhone 8 Plus and 7 Plus. Made from polycarbonate with a soft-grip coating, it offers a slim and lightweight design that is easy to carry. The raised bezel protects the screen from scratches and damage, while the soft-grip coating ensures a secure hold. This case fits your device perfectly, providing the necessary protection without adding bulk.",
+   "search_terms": "amazonbasics, slim case, iphones 8 plus, iphones 7 plus, polycarbonate, soft-grip, protective case"
+  },
+  "walmart": {
+   "title": "AmazonBasics Slim Case, iPhone 8 Plus / 7 Plus, Black Polycarbonate, Soft-Grip Coating",
+   "key_features": [
+    "Fits iPhone 8 Plus and 7 Plus",
+    "Raised Bezel for Protection",
+    "Soft-Grip Coating for Comfort",
+    "Covered Buttons for Safety",
+    "Lightweight at 21g"
+   ],
+   "description": "Protect your iPhone 8 Plus or 7 Plus with the AmazonBasics Slim Case. This sleek, black polycarbonate case features a soft-grip coating for a comfortable hold and a raised bezel that lifts the screen off flat surfaces, providing added protection. The covered buttons ensure easy access and prevent accidental presses. At only 21 grams, it's lightweight and won't add bulk to your device. Keep your phone safe and stylish with this durable case."
+  },
+  "custom_shop": {
+   "title": "AmazonBasics Slim Case, iPhone 8 Plus/7 Plus",
+   "short_description": "Slim, black polycarbonate case for iPhone 8 Plus/7 Plus with soft-grip coating.",
+   "description": "Protect your iPhone 8 Plus or 7 Plus with the AmazonBasics Slim Case. Made from durable polycarbonate with a soft-grip coating, this slim case fits perfectly. Its raised bezel keeps your screen off flat surfaces, and it covers your buttons for added protection. Stylish and functional, this case is a great choice for everyday use."
+  }
+ }
+}

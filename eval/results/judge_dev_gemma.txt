@@ -1,0 +1,81 @@
+{
+ "model": "gemma3:4b (vote)",
+ "split": "dev",
+ "seconds": 161.0,
+ "n": 118,
+ "unsupported": {
+  "precision": 0.72,
+  "recall": 0.47368421052631576,
+  "f1": 0.5714285714285714,
+  "tp": 18,
+  "fp": 7,
+  "fn": 20
+ },
+ "false_positive_rate_on_supported": {
+  "k": 7,
+  "n": 74,
+  "rate": 0.0945945945945946,
+  "ci95": [
+   0.04657934593059061,
+   0.1826245758798552
+  ]
+ },
+ "subjective_predicted_as": {
+  "supported": 0,
+  "unsupported": 0,
+  "subjective": 6,
+  "unverified": 0,
+  "missing": 0
+ },
+ "correct_by_case_type": {
+  "Bed": "3/5",
+  "Chair / Dining": "5/6",
+  "Chair / Recliner": "5/5",
+  "Headboard": "3/5",
+  "Office / Folders": "4/5",
+  "Sofa": "6/10",
+  "Stool": "4/5",
+  "Table": "4/5",
+  "Wall Art": "8/10",
+  "combination": "4/4",
+  "inference": "4/4",
+  "invented_certification": "1/1",
+  "invented_compatibility": "1/2",
+  "invented_count": "1/1",
+  "invented_performance": "2/2",
+  "mixed_eco": "0/2",
+  "mixed_eco_certification": "0/1",
+  "mixed_health_safety": "2/3",
+  "mixed_performance": "1/3",
+  "mixed_warranty": "1/1",
+  "mixed_wrong_number": "1/4",
+  "paraphrase": "3/3",
+  "subjective": "6/6",
+  "supported_with_opinion_word": "8/9",
+  "unit_conversion": "3/4",
+  "unit_format": "3/3",
+  "use_case_inference": "4/4",
+  "verbatim": "2/2",
+  "wrong_color": "1/1",
+  "wrong_material": "1/1",
+  "wrong_number": "0/1"
+ },
+ "by_set_version": {
+  "v1": {
+   "precision": 0.9,
+   "recall": 0.42857142857142855,
+   "f1": 0.5806451612903225,
+   "tp": 9,
+   "fp": 1,
+   "fn": 12
+  },
+  "v2": {
+   "precision": 0.6,
+   "recall": 0.5294117647058824,
+   "f1": 0.5625,
+   "tp": 9,
+   "fp": 6,
+   "fn": 8
+  }
+ }
+}

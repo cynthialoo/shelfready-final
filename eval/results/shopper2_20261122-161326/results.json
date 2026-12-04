@@ -1,0 +1,249 @@
+[
+  {
+    "item": "B07LC8L9V5",
+    "leaf": "Beds",
+    "questions": {
+      "dev": [
+        "I need a single bed for a child's room.",
+        "Which bed is easy to put together at home?",
+        "Recommend a sturdy bed for a guest room."
+      ],
+      "final": [
+        "Looking for a wooden bed frame in a dark finish."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.5,
+        "per_model": {
+          "llama3.1:8b": 0.5,
+          "gemma3:4b": 1.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.2
+        },
+        "fields": {
+          "title": "Amazon Brand - Solimo, Engineered Wood Single Bed, Caramel Mahogany Finish",
+          "item_highlights": "Sturdy engineered wood, elegant caramel finish.",
+          "bullets": [
+            "Engineered wood construction for durability and ease of setup.",
+            "Caramel Mahogany finish adds a warm, elegant touch to any bedroom.",
+            "Dimensions: 1150mm x 1030mm x 130mm, suitable for standard single mattresses.",
+            "Lightweight at 47kg, easy to move and assemble.",
+            "Ideal for modern bedrooms, enhancing any decor with its warm tones."
+          ],
+          "description": "The Amazon Brand - Solimo Antares Engineered Wood Single Bed features a Caramel Mahogany finish that brings warmth and elegance to your bedroom. Made from durable engineered wood, this bed is easy to set up and maintain. With dimensions of 1150mm x 1030mm x 130mm, it fits standard single mattresses. At 47kg, it's lightweight yet sturdy, making it a practical choice for any space. Perfect for modern bedrooms, this bed enhances any decor with its warm, caramel tones.",
+          "search_terms": "amazon brand solimo, engineered wood bed, caramel mahogany finish, sienna cherry, single bed"
+        },
+        "eval_errors": []
+      },
+      "s1": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.5,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "fields": {
+          "title": "Amazon Brand - Solimo, Engineered Wood Single Bed, Caramel Mahogany Finish",
+          "item_highlights": "Sturdy engineered wood, elegant caramel finish.",
+          "bullets": [
+            "Size: 1150.0 x 1030.0 x 130.0 millimeters; Weight: 47000.00 grams; Color: Sienna Cherry",
+            "Dimensions: 1150mm x 1030mm x 130mm, suitable for standard single mattresses.",
+            "Lightweight at 47kg, easy to move and assemble.",
+            "Engineered wood construction for durability and ease of setup.",
+            "Caramel Mahogany finish adds a warm, elegant touch to any bedroom."
+          ],
+          "description": "The Amazon Brand - Solimo Antares Engineered Wood Single Bed features a Caramel Mahogany finish that brings warmth and elegance to your bedroom. Made from durable engineered wood, this bed is easy to set up and maintain. With dimensions of 1150mm x 1030mm x 130mm, it fits standard single mattresses. At 47kg, it's lightweight yet sturdy, making it a practical choice for any space. Perfect for modern bedrooms, this bed enhances any decor with its warm, caramel tones.",
+          "search_terms": "amazon brand solimo, engineered wood bed, caramel mahogany finish, sienna cherry, single bed"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 0
+  },
+  {
+    "item": "B07B3XXD3P",
+    "leaf": "Bedroom Armoires",
+    "questions": {
+      "dev": [
+        "I need a wardrobe with hanging space because my bedroom has no closet.",
+        "Looking for a solid wood armoire with a rustic finish.",
+        "Which wardrobe has shelves as well as a hanging rail?"
+      ],
+      "final": [
+        "Recommend a three-door wardrobe for a guest room.",
+        "Looking for a wardrobe with drawers at the bottom.",
+        "What is a sturdy wardrobe for a child's room?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.4444,
+        "per_model": {
+          "llama3.1:8b": 0.1667,
+          "gemma3:4b": 0.5,
+          "mistral:7b": 0.6667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.2
+        },
+        "fields": {
+          "title": "Vida Designs Corona Wardrobe, 3 Door Solid Pine, Distressed Waxed Pine",
+          "item_highlights": "Sturdy, distressed pine wardrobe for your bedroom.",
+          "bullets": [
+            "Crafted from solid pine wood for durability and strength.",
+            "3-door design offers ample storage space for your belongings.",
+            "Distressed wax finish adds a rustic, vintage look to your room.",
+            "Perfect for bedrooms, providing both style and functionality.",
+            "Measures 50.0 x 150.0 x 178.0 cm, weighing 56.00 kg."
+          ],
+          "description": "The Vida Designs Corona Wardrobe is a beautifully crafted 3-door cabinet made from solid pine wood. Its distressed wax finish gives it a rustic, vintage appearance that can enhance any bedroom decor. This sturdy wardrobe provides ample storage space with its three doors, making it an ideal choice for organizing clothes and accessories. The distressed pine finish adds a warm, inviting touch to any room, creating a cozy and stylish atmosphere. With dimensions of 50.0 x 150.0 x 178.0 cm and a weight of 56.00 kg, this wardrobe is designed to last and provide reliable storage solutions.",
+          "search_terms": "vida designs wardrobe, 3 door wardrobe, solid pine wardrobe, distressed pine wardrobe, bedroom cabinet, mexican furniture, 3 door storage cabinet"
+        },
+        "eval_errors": []
+      },
+      "s1": {
+        "final": 0.4444,
+        "per_model": {
+          "llama3.1:8b": 0.3333,
+          "gemma3:4b": 0.5,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "fields": {
+          "title": "Vida Designs Corona Wardrobe, 3 Door Solid Pine, Distressed Waxed Pine",
+          "item_highlights": "Sturdy, distressed pine wardrobe for your bedroom.",
+          "bullets": [
+            "Size: 50.0 x 150.0 x 178.0 centimeters; Weight: 56.00 kilograms; Color: Black",
+            "Crafted from solid pine wood for durability and strength.",
+            "Distressed wax finish adds a rustic, vintage look to your room.",
+            "3-door design offers ample storage space for your belongings.",
+            "Perfect for bedrooms, providing both style and functionality."
+          ],
+          "description": "The Vida Designs Corona Wardrobe is a beautifully crafted 3-door cabinet made from solid pine wood. Its distressed wax finish gives it a rustic, vintage appearance that can enhance any bedroom decor. This sturdy wardrobe provides ample storage space with its three doors, making it an ideal choice for organizing clothes and accessories. The distressed pine finish adds a warm, inviting touch to any room, creating a cozy and stylish atmosphere. With dimensions of 50.0 x 150.0 x 178.0 cm and a weight of 56.00 kg, this wardrobe is designed to last and provide reliable storage solutions.",
+          "search_terms": "vida designs wardrobe, 3 door wardrobe, solid pine wardrobe, distressed pine wardrobe, bedroom cabinet, mexican furniture, 3 door storage cabinet"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 0
+  },
+  {
+    "item": "B0744P71Y9",
+    "leaf": "Tea Lights",
+    "questions": {
+      "dev": [
+        "I need a big pack of unscented tea lights for a wedding.",
+        "Looking for tea light candles that burn for several hours.",
+        "Which tea lights are good for lanterns and candle holders?"
+      ],
+      "final": [
+        "Which tea lights come in a metal cup?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 3,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Amazon Brand - Solimo Wax Tealight Candles, 100 Pack Unscented, White",
+          "item_highlights": "100 unscented white wax candles for home decor",
+          "bullets": [
+            "100 pack of unscented wax tealight candles for ambiance and decoration",
+            "Made from pure wax, these candles are lead-free and smokeless",
+            "Dimensions: 19.2 x 5.4 x 19.2 cm, weight: 1.20 kg",
+            "Perfect for adding a warm glow to any room or event",
+            "Packaged in a protective shrink-wrapped box for safe storage"
+          ],
+          "description": "Enhance your home decor with 100 unscented wax tealight candles from Amazon Brand - Solimo. Made from pure wax, these lead-free and smokeless candles provide a warm, ambient glow. Each candle measures 19.2 x 5.4 x 19.2 cm and weighs 1.20 kg. Perfect for adding a soft, welcoming light to any room or event. Packaged in a protective shrink-wrapped box for safe storage.",
+          "search_terms": "100 pack unscented wax candles, white wax tealights, home decor candles, pure wax candles, lead free candles"
+        },
+        "eval_errors": []
+      },
+      "s1": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Amazon Brand - Solimo Wax Tealight Candles, 100 Pack Unscented, White",
+          "item_highlights": "100 unscented white wax candles for home decor",
+          "bullets": [
+            "100 pack of unscented wax tealight candles for ambiance and decoration",
+            "Made from pure wax, these candles provide a warm, ambient glow",
+            "Dimensions: 19.2 x 5.4 x 19.2 cm; Weight: 1.20 kg",
+            "Perfect for adding a soft, welcoming light to any room or event",
+            "Packaged in a protective shrink-wrapped box for safe storage"
+          ],
+          "description": "Enhance your home decor with 100 unscented wax tealight candles from Amazon Brand - Solimo. Made from pure wax, these candles provide a warm, ambient glow. Each candle measures 19.2 x 5.4 x 19.2 cm and weighs 1.20 kg. Perfect for adding a soft, welcoming light to any room or event. Packaged in a protective shrink-wrapped box for safe storage.",
+          "search_terms": "100 pack unscented wax candles, white wax tealights, home decor candles, pure wax candles"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 0
+  }
+]

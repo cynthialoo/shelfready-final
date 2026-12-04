@@ -1,0 +1,39 @@
+{
+  "products": 1,
+  "platforms": [
+    "amazon"
+  ],
+  "note": null,
+  "full": {
+    "listings": 1,
+    "rule_pass": {
+      "rate": 1.0,
+      "ci": [
+        0.20654329147389294,
+        1.0
+      ]
+    },
+    "must_fix_free": {
+      "rate": 1.0,
+      "ci": [
+        0.20654329147389294,
+        1.0
+      ]
+    },
+    "unsupported_rate": 0.0,
+    "attribute_accuracy": 1.0,
+    "score": {
+      "estimate": 100.0,
+      "low": 100.0,
+      "high": 100.0,
+      "n": 1,
+      "clusters": 1
+    },
+    "per_platform_rule_pass": {
+      "amazon": 1.0
+    },
+    "cross_platform_consistent": null,
+    "mean_repair_attempts": 0.0,
+    "needs_manual_review": 0.0
+  }
+}

@@ -1,0 +1,35 @@
+{
+ "product_id": "B07GDWYXG8",
+ "model": "qwen2.5:7b",
+ "listings": {
+  "amazon": {
+   "title": "AmazonBasics Privacy Lever, Oil Rubbed Bronze, Zinc Alloy Body",
+   "item_highlights": "Privacy door lever with adjustable latch.",
+   "bullets": [
+    "Privacy function with adjustable latch from 2-3/8 to 2-3/4 inches.",
+    "Oil Rubbed Bronze finish for a sleek appearance.",
+    "Zinc alloy body and steel internal structure for durability.",
+    "Includes installation instructions for easy setup.",
+    "Lightweight at 1.49 lb."
+   ],
+   "description": "The AmazonBasics Privacy Door Lever features an adjustable latch ranging from 2-3/8 to 2-3/4 inches, ensuring a secure fit for your door. Made from a zinc alloy body with a steel internal structure, this lever offers both style and durability. The oil rubbed bronze finish adds a touch of elegance to any door. Installation is straightforward with the included instructions. Weighing just 1.49 lb, it's easy to handle and install. Perfect for enhancing privacy in your home or office.",
+   "search_terms": "privacy door lever, oil rubbed bronze, adjustable latch, zinc alloy, door hardware"
+  },
+  "walmart": {
+   "title": "AmazonBasics Privacy Door Lever, Wave Design, Oil Rubbed Bronze, Adjustable Latch",
+   "key_features": [
+    "Privacy Function",
+    "Zinc Alloy Body",
+    "Steel Internal Structure",
+    "2-3/8 to 2-3/4 Inch Adjustment",
+    "Instructions Included"
+   ],
+   "description": "The AmazonBasics Privacy Door Lever, Wave design, offers a sleek Oil Rubbed Bronze finish and is crafted from a zinc alloy body with a steel internal structure for durability. It features an adjustable latch that can be set between 2-3/8 to 2-3/4 inches, ensuring a perfect fit for your door. Installation instructions are provided for easy setup. This lever provides a privacy function, making it a practical choice for any home."
+  },
+  "custom_shop": {
+   "title": "AmazonBasics Privacy Lever, Wave Design Door Lever",
+   "short_description": "Privacy door lever with wave design, oil rubbed bronze finish, adjustable latch.",
+   "description": "Elevate your home's privacy with the AmazonBasics Privacy Door Lever, featuring a wave design and oil rubbed bronze finish. Made from zinc alloy and steel, this lever offers an adjustable latch from 2-3/8 to 2-3/4 inches. Easy installation with included instructions ensures a perfect fit. Perfect for bedrooms, bathrooms, and more, providing a sleek and functional update to your door hardware."
+  }
+ }
+}

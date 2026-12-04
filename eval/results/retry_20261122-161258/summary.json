@@ -1,0 +1,27 @@
+{
+  "listings": 9,
+  "pass_rate_0_repairs": {
+    "rate": 0.8888888888888888,
+    "ci": [
+      0.5649937852319399,
+      0.9801096286728695
+    ]
+  },
+  "pass_rate_max_3_repairs": {
+    "rate": 1.0,
+    "ci": [
+      0.7008472464490407,
+      1.0
+    ]
+  },
+  "listings_needing_repair": 1,
+  "mean_attempts_when_needed": 1.0,
+  "mean_repair_seconds_when_needed": 0.08,
+  "manual_review_rate": 0.0,
+  "paired_sign_test_on_must_fix_count": {
+    "better": 1,
+    "worse": 0,
+    "ties": 8,
+    "p": 1.0
+  }
+}

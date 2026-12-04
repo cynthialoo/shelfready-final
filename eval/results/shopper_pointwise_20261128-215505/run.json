@@ -1,0 +1,54 @@
+{
+  "experiment": "shopper_pointwise",
+  "started": "2026-11-28T21:55:05",
+  "commit": "433c7b7d041aa34965bbc0bfc2b4df73fda647a9",
+  "mode": "local",
+  "image_backend": "demo",
+  "models": {
+    "vision": "qwen2.5vl:7b",
+    "text": "qwen2.5:7b",
+    "judge": "llama3.1:8b",
+    "shopper_dev": [
+      "llama3.1:8b",
+      "gemma3:4b"
+    ],
+    "shopper_holdout": "mistral:7b",
+    "embed": "nomic-embed-text"
+  },
+  "max_repairs": 3,
+  "reference_data": "reference data (data/processed/reference)",
+  "demo_or_synthetic": false,
+  "settings": {
+    "eval_set": null,
+    "split": "dev",
+    "items": null,
+    "limit": null,
+    "platforms": "amazon,walmart,custom_shop",
+    "folders": "eval/results/shopper2_20261125-211550,eval/results/facts_curve_20261125-131819",
+    "compare": [
+      "base",
+      "v0",
+      "s1",
+      "s1b",
+      "L1",
+      "L3"
+    ],
+    "setup": "data/eval/shopper_setup.json",
+    "models": [
+      "llama3.1:8b",
+      "gemma3:4b",
+      "mistral:7b"
+    ],
+    "limit_chars": [
+      "700",
+      "full"
+    ],
+    "max_questions": 3,
+    "samples": 3,
+    "temperature": 0.7,
+    "retest": true,
+    "control": false,
+    "resume": null
+  },
+  "python": "3.12.7"
+}

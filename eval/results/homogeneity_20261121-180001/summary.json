@@ -1,0 +1,118 @@
+{
+  "listings_per_arm": {
+    "facts_norag": 60,
+    "facts_rag": 60,
+    "full": 60
+  },
+  "similarity_backend": "embeddings (nomic-embed-text)",
+  "examples_shown_mean": 2.85,
+  "facts_norag": {
+    "mean_sim": {
+      "estimate": 0.7492033333333333,
+      "low": 0.7306448333333334,
+      "high": 0.7660017083333333,
+      "n": 60,
+      "clusters": 20
+    },
+    "max_sim": {
+      "estimate": 0.8091483333333332,
+      "low": 0.7921474999999999,
+      "high": 0.8252342083333334,
+      "n": 60,
+      "clusters": 20
+    },
+    "copy_5gram": {
+      "estimate": 0.00015666666666666666,
+      "low": 0.0,
+      "high": 0.00047000000000000004,
+      "n": 60,
+      "clusters": 20
+    },
+    "longest_run_max": 5,
+    "listings_with_run_ge_8": 0
+  },
+  "facts_rag": {
+    "mean_sim": {
+      "estimate": 0.7507033333333333,
+      "low": 0.731981625,
+      "high": 0.7676936666666668,
+      "n": 60,
+      "clusters": 20
+    },
+    "max_sim": {
+      "estimate": 0.8103683333333334,
+      "low": 0.792944625,
+      "high": 0.8268585833333333,
+      "n": 60,
+      "clusters": 20
+    },
+    "copy_5gram": {
+      "estimate": 0.000495,
+      "low": 0.0,
+      "high": 0.0010499999999999997,
+      "n": 60,
+      "clusters": 20
+    },
+    "longest_run_max": 5,
+    "listings_with_run_ge_8": 0
+  },
+  "full": {
+    "mean_sim": {
+      "estimate": 0.7507583333333334,
+      "low": 0.7319765833333334,
+      "high": 0.7677984583333333,
+      "n": 60,
+      "clusters": 20
+    },
+    "max_sim": {
+      "estimate": 0.8104533333333334,
+      "low": 0.7929732499999999,
+      "high": 0.8269752083333332,
+      "n": 60,
+      "clusters": 20
+    },
+    "copy_5gram": {
+      "estimate": 0.000495,
+      "low": 0.0,
+      "high": 0.0010499999999999997,
+      "n": 60,
+      "clusters": 20
+    },
+    "longest_run_max": 5,
+    "listings_with_run_ge_8": 0
+  },
+  "facts_rag_minus_facts_norag": {
+    "mean_sim": {
+      "estimate": 0.001499999999999994,
+      "low": -0.0008519166666666654,
+      "high": 0.003886958333333321,
+      "n": 60,
+      "clusters": 20
+    },
+    "copy_5gram": {
+      "estimate": 0.00033833333333333334,
+      "low": -3.333333333333371e-06,
+      "high": 0.0008633333333333334,
+      "n": 60,
+      "clusters": 20
+    },
+    "pairs": 60
+  },
+  "full_minus_facts_norag": {
+    "mean_sim": {
+      "estimate": 0.0015549999999999952,
+      "low": -0.000870124999999997,
+      "high": 0.004026874999999996,
+      "n": 60,
+      "clusters": 20
+    },
+    "copy_5gram": {
+      "estimate": 0.00033833333333333334,
+      "low": -3.333333333333371e-06,
+      "high": 0.0008633333333333334,
+      "n": 60,
+      "clusters": 20
+    },
+    "pairs": 60
+  }
+}

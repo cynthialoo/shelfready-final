@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Environment variables (may contain keys, never commit)
+.env
+
+# Frontend
+frontend/node_modules/
+node_modules/
+frontend/dist/
+
+# Data: raw data is too large to commit; small processed files are fine
+data/raw/
+data/cache.sqlite
+*.sqlite
+data/eval/abo30/images/
+
+# Mac
+.DS_Store
+
+# Processed data that is too large for git
+data/processed/*.parquet
+
+# Week 2-3 runtime data and results
+data/store.sqlite
+data/media/
+data/custom_profiles/
+data/processed/reference/
+data/eval/abo100/images/
+eval/results/
+
+# Reference data is rebuilt with data/scripts (README "Reference data"); too large for GitHub (products.jsonl ~300 MB)
+data/processed/reference/
+data/processed/questions_*.jsonl
+data/raw/abo/

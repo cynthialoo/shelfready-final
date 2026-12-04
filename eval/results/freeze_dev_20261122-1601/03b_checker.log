@@ -1,0 +1,98 @@
+eval set: /Users/luyan/Desktop/ShelfReady/shelfready-latest/data/eval/abo100/eval_set.json (22 items, split dev)
+[checker] writing to /Users/luyan/Desktop/ShelfReady/shelfready-latest/eval/results/checker_20261122-160936
+{
+  "products": 3,
+  "listings": 9,
+  "planted_errors": 66,
+  "legitimate_cases": 36,
+  "overall": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 66,
+    "fp": 0,
+    "fn": 0
+  },
+  "per_error_type": {
+    "color_swap": {
+      "recall": 1.0,
+      "recall_ci": [
+        0.7008472464490407,
+        1.0
+      ],
+      "planted": 9
+    },
+    "material_swap": {
+      "recall": 1.0,
+      "recall_ci": [
+        0.7008472464490407,
+        1.0
+      ],
+      "planted": 9
+    },
+    "number_change": {
+      "recall": 1.0,
+      "recall_ci": [
+        0.7008472464490407,
+        1.0
+      ],
+      "planted": 9
+    },
+    "fake_claim": {
+      "recall": 1.0,
+      "recall_ci": [
+        0.7008472464490407,
+        1.0
+      ],
+      "planted": 9
+    },
+    "banned_phrase": {
+      "recall": 1.0,
+      "recall_ci": [
+        0.6096569663469354,
+        0.9999999999999999
+      ],
+      "planted": 6
+    },
+    "too_long_title": {
+      "recall": 1.0,
+      "recall_ci": [
+        0.7008472464490407,
+        1.0
+      ],
+      "planted": 9
+    },
+    "emoji": {
+      "recall": 1.0,
+      "recall_ci": [
+        0.6096569663469354,
+        0.9999999999999999
+      ],
+      "planted": 6
+    },
+    "repeated_keyword": {
+      "recall": 1.0,
+      "recall_ci": [
+        0.6096569663469354,
+        0.9999999999999999
+      ],
+      "planted": 6
+    },
+    "url": {
+      "recall": 1.0,
+      "recall_ci": [
+        0.43849391955098227,
+        1.0
+      ],
+      "planted": 3
+    }
+  },
+  "false_positives_by_case": {},
+  "not_applicable_by_type": {
+    "url": 6,
+    "banned_phrase": 3,
+    "emoji": 3,
+    "repeated_keyword": 3
+  },
+  "note": "Precision uses legitimate look-alike cases as negatives; extend LEGIT for a fuller estimate."
+}

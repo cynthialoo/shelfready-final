@@ -1,0 +1,98 @@
+{
+  "products": 10,
+  "missing_images": 0,
+  "image_backend": "diffusers",
+  "main": {
+    "amazon": {
+      "pass_rate": [
+        0.7224598312333834,
+        1.0
+      ],
+      "passed": 10,
+      "fill_ratio": {
+        "estimate": 0.8800000000000001,
+        "low": 0.8800000000000001,
+        "high": 0.8800000000000001,
+        "n": 10,
+        "clusters": 10
+      }
+    }
+  },
+  "scene": {
+    "paste": {
+      "images": 10,
+      "pass_rate": [
+        0.7224598312333834,
+        1.0
+      ],
+      "similarity": {
+        "estimate": 0.99909,
+        "low": 0.9984697499999998,
+        "high": 0.99953,
+        "n": 10,
+        "clusters": 10
+      },
+      "delta_e": {
+        "estimate": 0.24910000000000002,
+        "low": 0.12599500000000002,
+        "high": 0.4270025,
+        "n": 10,
+        "clusters": 10
+      },
+      "ocr_match": "not applicable / not checked",
+      "seconds_median_after_first": 57.4,
+      "seconds_first": 59.2,
+      "note": "paste: product pixels are copied back; high similarity is by construction. Use the human preference test for edges, shadow and scene quality."
+    },
+    "controlnet": {
+      "images": 10,
+      "pass_rate": [
+        0.0,
+        0.2775401687666166
+      ],
+      "similarity": {
+        "estimate": 0.6300399999999999,
+        "low": 0.4807067499999999,
+        "high": 0.767358,
+        "n": 10,
+        "clusters": 10
+      },
+      "delta_e": {
+        "estimate": 29.258000000000003,
+        "low": 23.527827499999997,
+        "high": 34.429339999999996,
+        "n": 10,
+        "clusters": 10
+      },
+      "ocr_match": "not applicable / not checked",
+      "seconds_median_after_first": 58.9,
+      "seconds_first": 52.3,
+      "note": null
+    },
+    "img2img": {
+      "images": 10,
+      "pass_rate": [
+        0.0,
+        0.2775401687666166
+      ],
+      "similarity": {
+        "estimate": 0.7602199999999999,
+        "low": 0.6511332500000001,
+        "high": 0.8463714999999999,
+        "n": 10,
+        "clusters": 10
+      },
+      "delta_e": {
+        "estimate": 10.4663,
+        "low": 8.101375,
+        "high": 12.991839999999998,
+        "n": 10,
+        "clusters": 10
+      },
+      "ocr_match": "not applicable / not checked",
+      "seconds_median_after_first": 40.2,
+      "seconds_first": 35.2,
+      "note": null
+    }
+  }
+}

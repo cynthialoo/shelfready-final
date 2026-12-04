@@ -1,0 +1,75 @@
+# US marketplace, general content profile. Category overrides remain follow-up work.
+id: walmart
+name: Walmart
+version: week3-rules-2026-11-16
+fields:
+  - key: title
+    label: Product name
+    required: true
+    max_chars: 150
+    level: hard
+    no_urls: true
+    no_repeated_keywords: true
+    no_all_caps: true
+    banned_chars: "~!*$"
+    no_emoji: true
+    check_years: true
+    ranking_claims: true
+    rule_levels:
+      repeated_keywords: soft
+      all_caps: soft
+      year: soft
+    note: "Use proper capitalization. No promotional claims or repeated keywords. Brand and category exceptions need contextual review."
+    source: https://marketplacelearn.walmart.com/guides/Item%20setup/Item%20content,%20imagery,%20and%20media/Product-Detail-Page:-overview
+    verified_at: 2026-11-16
+    source_status: verified
+  - key: key_features
+    label: Key features
+    kind: list
+    required: true
+    target_count: 5
+    min_count: 3
+    max_count: 10
+    max_chars_each: 80
+    level: hard
+    duplicate_items: true
+    no_emoji: true
+    ranking_claims: true
+    rule_levels:
+      duplicate_items: soft
+    no_urls: true
+    placeholder_values: ["N/A", "not applicable", "TBD", "COPY PENDING"]
+    note: "Write short, factual phrases. The target of 5 is a project preference, not a required count."
+    source: https://marketplacelearn.walmart.com/guides/Item%20setup/Item%20content,%20imagery,%20and%20media/Product-Detail-Page:-overview
+    verified_at: 2026-11-16
+    source_status: verified
+  - key: description
+    label: Site description
+    required: true
+    min_words: 150
+    level: hard
+    one_paragraph: true
+    no_lists: true
+    no_urls: true
+    no_emoji: true
+    ranking_claims: true
+    note: "Use only supplied facts, not filler or invented benefits to reach the word target. Category-specific word counts and legally required links need separate review."
+    source: https://marketplacelearn.walmart.com/guides/Item%20setup/Item%20content,%20imagery,%20and%20media/Product-Detail-Page:-overview
+    verified_at: 2026-11-16
+    source_status: verified
+# Phrases are bounded; matching accepts whitespace/hyphen variants.
+# 'limited time' is a project interpretation of promotional claims.
+banned_words: ["free shipping", "hot sale", "best selling", "low price", "amazon exclusive", "limited time"]
+main_image:
+  background: "#FFFFFF"
+  aspect_ratio: "1:1"
+  min_width: 1500
+  min_height: 1500
+  output_size: 2200
+  target_fill_ratio: 0.85
+  max_file_mb: 5
+  allow_text: false
+  recommended_images: 4
+  source: https://marketplacelearn.walmart.com/guides/Item%20setup/Item%20content%2C%20imagery%2C%20and%20media/Product-detail-page:-Image-guidelines-&-requirements
+  verified_at: 2026-11-16
+tone: "Plain, factual and family-friendly. Lead with the brand and product type. Use a flowing paragraph for the description."

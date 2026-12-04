@@ -1,0 +1,31 @@
+{
+  "experiment": "uniqueness2",
+  "started": "2026-11-21T21:51:10",
+  "commit": "bc97beb7e90fe99e4a503d99058f756a518404c9",
+  "mode": "local",
+  "image_backend": "demo",
+  "models": {
+    "vision": "qwen2.5vl:7b",
+    "text": "qwen2.5:7b",
+    "judge": "llama3.1:8b",
+    "shopper_dev": [
+      "llama3.1:8b",
+      "gemma3:4b"
+    ],
+    "shopper_holdout": "mistral:7b",
+    "embed": "nomic-embed-text"
+  },
+  "max_repairs": 3,
+  "reference_data": "reference data (data/processed/reference)",
+  "demo_or_synthetic": false,
+  "settings": {
+    "eval_set": null,
+    "split": "dev",
+    "items": null,
+    "limit": null,
+    "platforms": "amazon,walmart,custom_shop",
+    "platform": "amazon",
+    "setup": "data/eval/shopper_setup.json"
+  },
+  "python": "3.13.7"
+}

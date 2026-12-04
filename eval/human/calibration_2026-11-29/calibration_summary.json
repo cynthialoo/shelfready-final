@@ -1,0 +1,32 @@
+{
+  "groups": 10,
+  "raters_per_group": 9.0,
+  "chance": 0.3,
+  "people_vs_people": 0.5046,
+  "mode": "local",
+  "our_listing_in_majority_top3": 0.7,
+  "reading_rule": "a model at 80% or more of people_vs_people is a believable ruler; near 0.30 the shopper results are exploratory only",
+  "models": {
+    "llama3.1:8b": {
+      "groups": 10,
+      "top3_choice_vs_majority": 0.4,
+      "pointwise_vs_majority": 0.6667,
+      "share_of_people_agreement": 0.793,
+      "strong_model": false
+    },
+    "gemma3:4b": {
+      "groups": 10,
+      "top3_choice_vs_majority": 0.3667,
+      "pointwise_vs_majority": 0.6667,
+      "share_of_people_agreement": 0.727,
+      "strong_model": false
+    },
+    "mistral:7b": {
+      "groups": 10,
+      "top3_choice_vs_majority": 0.5667,
+      "pointwise_vs_majority": 0.6667,
+      "share_of_people_agreement": 1.123,
+      "strong_model": false
+    }
+  }
+}

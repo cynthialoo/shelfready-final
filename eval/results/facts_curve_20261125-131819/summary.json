@@ -1,0 +1,237 @@
+{
+  "products": 22,
+  "models": [
+    "llama3.1:8b",
+    "gemma3:4b",
+    "mistral:7b"
+  ],
+  "chance_top3": 0.3,
+  "reference_level": "L1",
+  "reading_rule": "more facts help only if L3 - L1 > 0, 95% CI above 0, larger than the measurement noise (largest absolute bound of the L1 retest-difference CI), mistral not worse, no more must-fix fact problems than L1 (final listings); see decision",
+  "L0": {
+    "products": 22,
+    "n_facts_mean": 2.0,
+    "n_facts_ui_mean": 3.0,
+    "top3_heldout": 0.4086,
+    "top3_missing": 0,
+    "by_model": {
+      "llama3.1:8b": 0.428,
+      "gemma3:4b": 0.2159,
+      "mistral:7b": 0.5795
+    },
+    "fact_errors_total": 8,
+    "fact_errors_as_generated_total": 34,
+    "listings_repaired": 9,
+    "must_fix_total": 8,
+    "score_mean": 88.8636,
+    "visible_fact_share": 0.1136,
+    "walmart": {
+      "desc_words_mean": 79.2727,
+      "min_words_ok_share": 0.0,
+      "fact_errors_total": 6,
+      "score_mean": 76.8182
+    },
+    "products_compared": 22,
+    "change_vs_L1": {
+      "estimate": 0.05963636363636362,
+      "low": -1.1363636365067903e-07,
+      "high": 0.12070011363636365,
+      "n": 22,
+      "clusters": 22
+    },
+    "mistral_change_vs_L1": {
+      "estimate": 0.13635909090909093,
+      "low": 0.05303636363636364,
+      "high": 0.22726363636363633,
+      "n": 22,
+      "clusters": 22
+    },
+    "sign_test_vs_L1": {
+      "better": 10,
+      "worse": 7,
+      "ties": 5,
+      "p": 0.629058837890625
+    },
+    "fact_errors_vs_L1": 3,
+    "fact_errors_as_generated_vs_L1": 19
+  },
+  "L1": {
+    "products": 22,
+    "n_facts_mean": 4.7273,
+    "n_facts_ui_mean": 7.6364,
+    "top3_heldout": 0.3489,
+    "top3_missing": 0,
+    "by_model": {
+      "llama3.1:8b": 0.2992,
+      "gemma3:4b": 0.3045,
+      "mistral:7b": 0.4432
+    },
+    "fact_errors_total": 5,
+    "fact_errors_as_generated_total": 15,
+    "listings_repaired": 5,
+    "must_fix_total": 5,
+    "score_mean": 91.3636,
+    "visible_fact_share": 0.4364,
+    "walmart": {
+      "desc_words_mean": 140.6818,
+      "min_words_ok_share": 0.6818,
+      "fact_errors_total": 1,
+      "score_mean": 89.7727
+    },
+    "retest": {
+      "again_mean": 0.3141,
+      "difference": {
+        "estimate": -0.03479999999999999,
+        "low": -0.12077272727272727,
+        "high": 0.044376818181818066,
+        "n": 22,
+        "clusters": 22
+      },
+      "mean_abs_product_difference": 0.1518,
+      "note": "same listing, independent candidate orders: the measurement noise"
+    }
+  },
+  "L2": {
+    "products": 22,
+    "n_facts_mean": 6.7273,
+    "n_facts_ui_mean": 9.6364,
+    "top3_heldout": 0.3394,
+    "top3_missing": 0,
+    "by_model": {
+      "llama3.1:8b": 0.3826,
+      "gemma3:4b": 0.2386,
+      "mistral:7b": 0.3939
+    },
+    "fact_errors_total": 0,
+    "fact_errors_as_generated_total": 13,
+    "listings_repaired": 4,
+    "must_fix_total": 0,
+    "score_mean": 94.3182,
+    "visible_fact_share": 0.4,
+    "walmart": {
+      "desc_words_mean": 165.8182,
+      "min_words_ok_share": 1.0,
+      "fact_errors_total": 2,
+      "score_mean": 93.6364
+    },
+    "products_compared": 22,
+    "change_vs_L1": {
+      "estimate": -0.00950454545454545,
+      "low": -0.046788409090909075,
+      "high": 0.035059999999999925,
+      "n": 22,
+      "clusters": 22
+    },
+    "mistral_change_vs_L1": {
+      "estimate": -0.049240909090909085,
+      "low": -0.11364090909090908,
+      "high": 0.01515454545454545,
+      "n": 22,
+      "clusters": 22
+    },
+    "sign_test_vs_L1": {
+      "better": 5,
+      "worse": 9,
+      "ties": 8,
+      "p": 0.4239501953125
+    },
+    "change_vs_L1_without_restating_bullets": {
+      "estimate": -0.02123125,
+      "low": -0.05248765625,
+      "high": 0.01002890624999985,
+      "n": 16,
+      "clusters": 16
+    },
+    "fact_errors_vs_L1": -5,
+    "fact_errors_as_generated_vs_L1": -2
+  },
+  "L3": {
+    "products": 22,
+    "n_facts_mean": 9.6818,
+    "n_facts_ui_mean": 12.5909,
+    "top3_heldout": 0.3454,
+    "top3_missing": 0,
+    "by_model": {
+      "llama3.1:8b": 0.3447,
+      "gemma3:4b": 0.2136,
+      "mistral:7b": 0.4773
+    },
+    "fact_errors_total": 1,
+    "fact_errors_as_generated_total": 16,
+    "listings_repaired": 6,
+    "must_fix_total": 1,
+    "score_mean": 94.3182,
+    "visible_fact_share": 0.3167,
+    "walmart": {
+      "desc_words_mean": 167.8636,
+      "min_words_ok_share": 1.0,
+      "fact_errors_total": 0,
+      "score_mean": 93.4091
+    },
+    "retest": {
+      "again_mean": 0.3089,
+      "difference": {
+        "estimate": -0.03654999999999999,
+        "low": -0.13644477272727273,
+        "high": 0.05977295454545455,
+        "n": 22,
+        "clusters": 22
+      },
+      "mean_abs_product_difference": 0.1677,
+      "note": "same listing, independent candidate orders: the measurement noise"
+    },
+    "products_compared": 22,
+    "change_vs_L1": {
+      "estimate": -0.0034954545454545377,
+      "low": -0.06410761363636362,
+      "high": 0.060162499999999966,
+      "n": 22,
+      "clusters": 22
+    },
+    "mistral_change_vs_L1": {
+      "estimate": 0.034086363636363644,
+      "low": -0.07575454545454545,
+      "high": 0.1666546590909091,
+      "n": 22,
+      "clusters": 22
+    },
+    "sign_test_vs_L1": {
+      "better": 6,
+      "worse": 9,
+      "ties": 7,
+      "p": 0.60723876953125
+    },
+    "change_vs_L1_without_restating_bullets": {
+      "estimate": -0.017392857142857137,
+      "low": -0.0939525,
+      "high": 0.06349446428571418,
+      "n": 14,
+      "clusters": 14
+    },
+    "fact_errors_vs_L1": -4,
+    "fact_errors_as_generated_vs_L1": 1
+  },
+  "decision": {
+    "verdict": "adding facts did not reliably raise the rate",
+    "criteria": {
+      "change_above_0": false,
+      "ci_above_0": false,
+      "larger_than_noise": false,
+      "mistral_not_worse": true,
+      "no_more_fact_errors": true
+    },
+    "change": {
+      "estimate": -0.0034954545454545377,
+      "low": -0.06410761363636362,
+      "high": 0.060162499999999966,
+      "n": 22,
+      "clusters": 22
+    },
+    "noise_bound": 0.1208,
+    "per_product_reading": {
+      "mean_abs_product_difference": 0.1518,
+      "change_larger": false,
+      "note": "stricter, shown for transparency; not the pre-registered criterion"
+    }
+  }
+}

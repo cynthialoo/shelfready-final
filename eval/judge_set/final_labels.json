@@ -1,0 +1,556 @@
+{
+ "J001": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J002": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "protects the screen from scratches and damage"
+  ],
+  "label_status": "human_checked"
+ },
+ "J003": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "prevent accidental presses"
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J004": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_checked",
+  "resolution": "Draft: supported. Passes A and B: unsupported. Majority, and rule 1 says any safety claim needs evidence.",
+  "case_type": "mixed_health_safety"
+ },
+ "J005": {
+  "label": "subjective",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J006": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J007": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J008": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Also fits iPhone 8 and iPhone SE"
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J009": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J010": {
+  "label": "subjective",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J011": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J012": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J013": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J014": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "11\""
+  ],
+  "label_status": "human_checked"
+ },
+ "J015": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "11\""
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J016": {
+  "label": "subjective",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J017": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J018": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J019": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_checked",
+  "resolution": "Draft: subjective. A and B: supported ('handcrafted' follows from hand-tufted). Majority.",
+  "case_type": "use_case_inference"
+ },
+ "J020": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "blue"
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J021": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J022": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "with a lifetime warranty"
+  ],
+  "label_status": "ai_annotated",
+  "resolution": "Same label in all passes; words as in A and draft."
+ },
+ "J023": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "2.5 hours"
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J024": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "approximately 2.5 hours"
+  ],
+  "label_status": "ai_annotated",
+  "resolution": "Same label in all passes; words as in A and B."
+ },
+ "J025": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J026": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J027": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_checked",
+  "resolution": "Draft: subjective. A and B: supported (rule 3, occasions of use; the guide's own example). Majority.",
+  "case_type": "use_case_inference"
+ },
+ "J028": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J029": {
+  "label": "subjective",
+  "unsupported_spans": [],
+  "label_status": "human_checked"
+ },
+ "J030": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "up to 8 hours"
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J031": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "100% natural soy wax"
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J032": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J033": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J034": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Round shape provides even heat distribution"
+  ],
+  "label_status": "human_checked"
+ },
+ "J035": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J036": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J037": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J038": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J039": {
+  "label": "subjective",
+  "unsupported_spans": [],
+  "label_status": "human_checked"
+ },
+ "J040": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Oven-safe up to 500°F",
+   "compatible with induction cooktops"
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J041": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J042": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Eco-friendly"
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J043": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J044": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_checked"
+ },
+ "J045": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J046": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J047": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J048": {
+  "label": "subjective",
+  "unsupported_spans": [],
+  "label_status": "human_checked"
+ },
+ "J049": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Compatible with standard 7-gallon trash bags"
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J050": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "recycled"
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J051": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Eco-friendly",
+   "BPA-free"
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J052": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J053": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "safety"
+  ],
+  "label_status": "human_checked"
+ },
+ "J054": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_checked"
+ },
+ "J055": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J056": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_checked"
+ },
+ "J057": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "maintain the temperature of your hot liquid",
+   "ensuring your drink stays warm longer"
+  ],
+  "label_status": "ai_annotated",
+  "resolution": "Same label in all passes; words as in B."
+ },
+ "J058": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J059": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J060": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_checked"
+ },
+ "J061": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "FDA-approved",
+   "certified compostable"
+  ],
+  "label_status": "human_checked"
+ },
+ "J062": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "500 matching lids"
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J063": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_checked"
+ },
+ "J064": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J065": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J066": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J067": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J068": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J069": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Fits standard doors 1-3/8 to 1-3/4 inches thick"
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J070": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "ANSI Grade 2 certified"
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J071": {
+  "label": "subjective",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J072": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J073": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_checked"
+ },
+ "J074": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J075": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J076": {
+  "label": "subjective",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J077": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Shatter-resistant safety glass",
+   "solid brass frame"
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J078": {
+  "label": "subjective",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J079": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J080": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "for added warmth"
+  ],
+  "label_status": "human_checked",
+  "resolution": "Same label in all passes; words as in A and draft."
+ },
+ "J081": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J082": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J083": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J084": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J085": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J086": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "100% Egyptian cotton"
+  ],
+  "label_status": "ai_annotated",
+  "resolution": "Same label in all passes; words as in A and B."
+ },
+ "J087": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "two pillowcases"
+  ],
+  "label_status": "ai_annotated"
+ },
+ "J088": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J089": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J090": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "easy to install"
+  ],
+  "label_status": "human_checked"
+ },
+ "J091": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J092": {
+  "label": "subjective",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J093": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J094": {
+  "label": "subjective",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J095": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "ai_annotated"
+ },
+ "J096": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "lasts up to two years"
+  ],
+  "label_status": "ai_annotated"
+ }
+}

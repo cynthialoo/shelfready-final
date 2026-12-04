@@ -1,0 +1,1982 @@
+[
+  {
+    "item": "B07RQMRZH6",
+    "result": {
+      "amazon": {
+        "facts_norag": {
+          "fields": {
+            "title": "Amazon Basics Rectangular Wall Mirror, 24x36 Brass Trim",
+            "item_highlights": "Enhance any room with this stylish rectangular wall mirror.",
+            "bullets": [
+              "Dimensions: 24.0 x 1.6 x 36.0 inches",
+              "Weight: 12.50 pounds",
+              "Brass finish for a classic look",
+              "Standard trim design for versatility",
+              "Perfect for bedrooms, bathrooms, or living rooms"
+            ],
+            "description": "Elevate your home decor with the Amazon Basics Rectangular Wall Mirror. Featuring a classic brass finish and standard trim design, this mirror is perfect for enhancing any room. With dimensions of 24.0 x 1.6 x 36.0 inches and a weight of 12.50 pounds, it fits seamlessly into various spaces. Whether you're decorating a bedroom, bathroom, or living room, this mirror adds a touch of elegance and style to your home.",
+            "search_terms": "rectangular wall mirror, 24x36, brass trim, standard design, home decor"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 19,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 43.68
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Amazon Basics Rectangular Wall Mirror, 24x36 Brass Trim",
+            "item_highlights": "Elegant rectangular wall mirror for any room.",
+            "bullets": [
+              "24x36 inches, standard trim design.",
+              "Made of durable brass material.",
+              "Ideal for entryways, living rooms, and bedrooms.",
+              "Hangs horizontally or vertically for versatile placement.",
+              "Sturdy and stylish addition to your home decor."
+            ],
+            "description": "The Amazon Basics Rectangular Wall Mirror features a 24x36 inch standard trim design made from durable brass. Perfect for enhancing any room, this mirror can be hung horizontally or vertically. Ideal for entryways, living rooms, bedrooms, and bathrooms, it adds a touch of elegance to your home decor. Whether you're looking to brighten up a space or add a touch of sophistication, this wall mirror is a versatile and stylish choice.",
+            "search_terms": "rectangular wall mirror, 24x36 brass, standard trim, home decor, wall hanging"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 17,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 83.06
+        },
+        "full": {
+          "fields": {
+            "title": "Amazon Basics Rectangular Wall Mirror, 24x36 Brass Trim",
+            "item_highlights": "Elegant rectangular wall mirror for any room.",
+            "bullets": [
+              "24x36 inches, standard trim design.",
+              "Made of durable brass material.",
+              "Ideal for entryways, living rooms, and bedrooms.",
+              "Hangs horizontally or vertically for versatile placement.",
+              "Sturdy and stylish addition to your home decor."
+            ],
+            "description": "The Amazon Basics Rectangular Wall Mirror features a 24x36 inch standard trim design made from durable brass. Perfect for enhancing any room, this mirror can be hung horizontally or vertically. Ideal for entryways, living rooms, bedrooms, and bathrooms, it adds a touch of elegance to your home decor. Whether you're looking to brighten up a space or add a touch of sophistication, this wall mirror is a versatile and stylish choice.",
+            "search_terms": "rectangular wall mirror, 24x36 brass, standard trim, home decor, wall hanging"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 17,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "walmart": {
+        "facts_norag": {
+          "fields": {
+            "title": "Amazon Basics Rectangular Wall Mirror",
+            "key_features": [
+              "Brass finish",
+              "24x36 inch size",
+              "Standard trim design",
+              "12.5 pounds",
+              "Home mirror"
+            ],
+            "description": "The Amazon Basics Rectangular Wall Mirror 24 This rectangular wall mirror fits in any home or office, adding a touch of elegance with its standard trim and brass finish, perfect for hallways, bathrooms, or bedrooms. It features a classic brass finish, adding a touch of elegance to any room, and its standard trim design ensures a versatile and timeless look. This 24 This rectangular wall mirror is perfect for bathrooms or entryways, offering ample reflection space. It features a standard trim and brass finish that complements various decor styles. Easy to install and maintain, keeping it clean with a soft cloth is recommended. Ideal for everyday use, this mirror's standard trim and brass finish make it a stylish addition to any home, fitting seamlessly into contemporary or traditional decor. Its size provides ample reflection, perfect for checking your appearance before heading out or getting ready. The brass finish not only adds a touch of elegance but also resists tarnishing, ensuring it stays looking great for years. Easy installation means you can enjoy your new mirror in no time, enhancing the ambiance of your space with minimal effort."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 7,
+          "attribute_mentions": 12,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "seconds": 65.91
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Amazon Basics Rectangular Wall Mirror, 24x36 Inch Brass Trim",
+            "key_features": [
+              "Brass finish",
+              "24x36 inches",
+              "Standard trim",
+              "Weight 12.50 pounds",
+              "Suitable for walls"
+            ],
+            "description": "The Amazon Basics Rectangular Wall Mirror 24 This rectangular wall mirror fits in any home or office, adding a touch of elegance with its standard trim and brass finish, perfect for hallways, bathrooms, or bedrooms. It features a classic brass finish, adding a touch of elegance to any room, and its standard trim design ensures a versatile and timeless look. This 24 This rectangular wall mirror is perfect for bathrooms or entryways, offering ample reflection space. It features a standard trim and brass finish that complements various decor styles. Easy to install and maintain, keeping it clean with a soft cloth is recommended. Ideal for everyday use, this mirror's standard trim and brass finish make it a stylish addition to any home, fitting seamlessly into contemporary or traditional decor. Its size provides ample reflection, perfect for checking your appearance before heading out or getting ready. The brass finish not only adds a touch of elegance but also resists tarnishing, ensuring it stays looking great for years. Easy installation means you can enjoy your new mirror in no time, enhancing the ambiance of your space with minimal effort."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 7,
+          "attribute_mentions": 14,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 118.82
+        },
+        "full": {
+          "fields": {
+            "title": "Amazon Basics Rectangular Wall Mirror, 24x36 Inch Brass Trim",
+            "key_features": [
+              "Brass finish",
+              "24x36 inches",
+              "Standard trim",
+              "Weight 12.50 pounds",
+              "Suitable for walls"
+            ],
+            "description": "The Amazon Basics Rectangular Wall Mirror 24 This rectangular wall mirror fits in any home or office, adding a touch of elegance with its standard trim and brass finish, perfect for hallways, bathrooms, or bedrooms. It features a classic brass finish, adding a touch of elegance to any room, and its standard trim design ensures a versatile and timeless look. This 24 This rectangular wall mirror is perfect for bathrooms or entryways, offering ample reflection space. It features a standard trim and brass finish that complements various decor styles. Easy to install and maintain, keeping it clean with a soft cloth is recommended. Ideal for everyday use, this mirror's standard trim and brass finish make it a stylish addition to any home, fitting seamlessly into contemporary or traditional decor. Its size provides ample reflection, perfect for checking your appearance before heading out or getting ready. The brass finish not only adds a touch of elegance but also resists tarnishing, ensuring it stays looking great for years. Easy installation means you can enjoy your new mirror in no time, enhancing the ambiance of your space with minimal effort."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 7,
+          "attribute_mentions": 14,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "custom_shop": {
+        "facts_norag": {
+          "fields": {
+            "title": "Amazon Basics Rectangular Wall Mirror, 24x36 Brass Trim",
+            "short_description": "Elegant 24x36 inch rectangular wall mirror with brass trim. Perfect for any home decor.",
+            "description": "Add a touch of elegance to your home with the Amazon Basics Rectangular Wall Mirror. This 24x36 inch mirror features a standard trim with a brass finish, making it a versatile addition to any room. Its clean lines and classic design make it perfect for enhancing the look of your living room, bedroom, or bathroom. The durable brass trim ensures a lasting touch of sophistication. Hang it on a wall for a stylish reflection and to brighten up any space. Ideal for both functional use and decorative purposes, this mirror is a thoughtful addition to your home decor collection."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 15,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 31.66
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Amazon Basics Rectangular Wall Mirror, 24x36 Brass Trim",
+            "short_description": "Elegant 24x36 inch rectangular wall mirror with brass trim. Perfect for entryways and living rooms.",
+            "description": "Enhance any room with the Amazon Basics Rectangular Wall Mirror, featuring a 24x36 inch rectangular design and a classic brass trim. This elegant mirror is perfect for entryways, living rooms, bedrooms, and bathrooms. Its standard trim adds a touch of sophistication to any space. Hang it horizontally or vertically to suit your decor. Made from durable brass, this mirror is both functional and stylish, adding a warm and inviting touch to your home."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 14,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 62.42
+        },
+        "full": {
+          "fields": {
+            "title": "Amazon Basics Rectangular Wall Mirror, 24x36 Brass Trim",
+            "short_description": "Elegant 24x36 inch rectangular wall mirror with brass trim. Perfect for entryways and living rooms.",
+            "description": "Enhance any room with the Amazon Basics Rectangular Wall Mirror, featuring a 24x36 inch rectangular design and a classic brass trim. This elegant mirror is perfect for entryways, living rooms, bedrooms, and bathrooms. Its standard trim adds a touch of sophistication to any space. Hang it horizontally or vertically to suit your decor. Made from durable brass, this mirror is both functional and stylish, adding a warm and inviting touch to your home."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 14,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "_consistency": {
+        "facts_norag": true,
+        "full": true
+      }
+    }
+  },
+  {
+    "item": "B073P17SZZ",
+    "result": {
+      "amazon": {
+        "facts_norag": {
+          "fields": {
+            "title": "Rivet Blue Ocean Waves, 36x24 Canvas Art, Rivet 19191_36x24",
+            "item_highlights": "Enhance your space with vibrant ocean waves art.",
+            "bullets": [
+              "36x24 inch canvas wall art",
+              "Multi-color ocean waves design",
+              "Sturdy canvas construction for lasting beauty",
+              "Dimensions: 24.0 x 1.5 x 36.0 inches, Weight: 4.00 pounds",
+              "Perfect for living rooms, bedrooms, or offices"
+            ],
+            "description": "Elevate your home or office with the Rivet Blue Ocean Waves Print Wall Art on Canvas. This 36x24 inch piece features a vibrant multi-color ocean waves design, making it a stunning addition to any room. The sturdy canvas construction ensures that this wall art will last for years to come. Whether you're decorating a living room, bedroom, or office, this piece is sure to bring a touch of the ocean to your space.",
+            "search_terms": "ocean waves wall art, 36x24 canvas, blue waves art, ocean decor, wall art for living room"
+          },
+          "rule_pass": false,
+          "must_fix_free": false,
+          "unsupported": 1,
+          "statements": 9,
+          "attribute_mentions": 18,
+          "attribute_conflicts": 0,
+          "score": 80,
+          "seconds": 39.38
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Rivet Blue Ocean Waves, 36x24 Canvas Art, Rivet Wall Decor",
+            "item_highlights": "Elevate your space with vibrant ocean waves.",
+            "bullets": [
+              "Stunning 36x24 inch canvas print.",
+              "Multi-color ocean waves design.",
+              "High-quality canvas for lasting beauty.",
+              "Perfect for living rooms or bedrooms.",
+              "Add a touch of the beach to any wall."
+            ],
+            "description": "Enhance your home decor with the Rivet Blue Ocean Waves Print Wall Art on Canvas. This 36x24 inch canvas features a vibrant multi-color ocean waves design, perfect for any room. Made from high-quality canvas, this wall art is both durable and visually appealing. Elevate your space with this beautiful and timeless piece of wall decor.",
+            "search_terms": "ocean waves wall art, blue ocean waves canvas, 36x24 canvas print, ocean waves decor, blue waves wall art"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 9,
+          "attribute_mentions": 18,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "seconds": 79.68
+        },
+        "full": {
+          "fields": {
+            "title": "Rivet Blue Ocean Waves, 36x24 Canvas Art, Rivet Wall Decor",
+            "item_highlights": "Elevate your space with vibrant ocean waves.",
+            "bullets": [
+              "Stunning 36x24 inch canvas print.",
+              "Multi-color ocean waves design.",
+              "High-quality canvas for lasting beauty.",
+              "Perfect for living rooms or bedrooms.",
+              "Add a touch of the beach to any wall."
+            ],
+            "description": "Enhance your home decor with the Rivet Blue Ocean Waves Print Wall Art on Canvas. This 36x24 inch canvas features a vibrant multi-color ocean waves design, perfect for any room. Made from high-quality canvas, this wall art is both durable and visually appealing. Elevate your space with this beautiful and timeless piece of wall decor.",
+            "search_terms": "ocean waves wall art, blue ocean waves canvas, 36x24 canvas print, ocean waves decor, blue waves wall art"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 9,
+          "attribute_mentions": 18,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "walmart": {
+        "facts_norag": {
+          "fields": {
+            "title": "Rivet Blue Ocean Waves Print, Canvas Wall Art, 36 x 24 Inches, Multi-Color Design",
+            "key_features": [
+              "Ocean Waves Print",
+              "Canvas Material",
+              "36 x 24 Inches",
+              "Multi-Color Design",
+              "Lightweight"
+            ],
+            "description": "Discover the Rivet Blue Ocean Waves Print Wall Art on Canvas, a stunning piece that brings the beauty of the ocean into your home. It features a multi-color design that captures the essence of ocean waves, making it perfect for those who love coastal aesthetics. Crafted from high-quality canvas, it offers durability and a rich texture that enhances its visual appeal. Measuring 36 inches in width and 24 inches in height, it fits seamlessly into a variety of rooms, adding a touch of charm and sophistication. The lightweight nature of the 4.00-pound wall art makes it easy to hang and move, ensuring it can be enjoyed in multiple spaces. Whether you're looking to create a focal point in your living room, enhance the decor of your bedroom, or simply add a touch of serenity to your home, it is a versatile and beautiful addition that will bring a slice of the ocean to your walls."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 7,
+          "attribute_mentions": 16,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 40.54
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Rivet Blue Ocean Waves Print, 36 x 24 Inch Canvas Art, Multi-Color Wall Decor",
+            "key_features": [
+              "Canvas material",
+              "36 x 24 inches",
+              "Multi-color print",
+              "Lightweight at 4 pounds",
+              "Wall art decor"
+            ],
+            "description": "Discover the Amazon Brand – Rivet Blue Ocean Waves Print Wall Art on Canvas, a stunning 36 Perfect for any living room or bedroom, it adds a vibrant touch to your space with its Rivet Blue Ocean Waves Print, enhancing your home's decor with a splash of color and style. It is printed on canvas and comes in a multi-color ocean waves print, adding a vibrant and dynamic look to any room. It measures 36 inches wide by 24 inches tall, making it a large piece to fill a room, and weighs 4 pounds, which is easy to handle for hanging. Perfect for any room, it adds a vibrant touch of ocean waves to your walls. Easy to hang, requiring no special tools or care beyond occasional dusting. Enhance your space with this vibrant canvas print, perfect for daily use in any living area. Its ocean waves design suits both modern and traditional decor, adding a calming touch to your home. The lightweight and easy-to-hang design makes it simple to display in any room."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 7,
+          "attribute_mentions": 18,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 104.38
+        },
+        "full": {
+          "fields": {
+            "title": "Rivet Blue Ocean Waves Print, 36 x 24 Inch Canvas Art, Multi-Color Wall Decor",
+            "key_features": [
+              "Canvas material",
+              "36 x 24 inches",
+              "Multi-color print",
+              "Lightweight at 4 pounds",
+              "Wall art decor"
+            ],
+            "description": "Discover the Amazon Brand – Rivet Blue Ocean Waves Print Wall Art on Canvas, a stunning 36 Perfect for any living room or bedroom, it adds a vibrant touch to your space with its Rivet Blue Ocean Waves Print, enhancing your home's decor with a splash of color and style. It is printed on canvas and comes in a multi-color ocean waves print, adding a vibrant and dynamic look to any room. It measures 36 inches wide by 24 inches tall, making it a large piece to fill a room, and weighs 4 pounds, which is easy to handle for hanging. Perfect for any room, it adds a vibrant touch of ocean waves to your walls. Easy to hang, requiring no special tools or care beyond occasional dusting. Enhance your space with this vibrant canvas print, perfect for daily use in any living area. Its ocean waves design suits both modern and traditional decor, adding a calming touch to your home. The lightweight and easy-to-hang design makes it simple to display in any room."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 7,
+          "attribute_mentions": 18,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "custom_shop": {
+        "facts_norag": {
+          "fields": {
+            "title": "Rivet Blue Ocean Waves, 36x24 Canvas Art",
+            "short_description": "Add a touch of ocean charm to your home with the Rivet Blue Ocean Waves Print Wall Art.",
+            "description": "Enhance your space with the Rivet Blue Ocean Waves Print Wall Art. This stunning 36x24 inch canvas piece features a captivating blue ocean waves design, perfect for any room. Made from high-quality canvas, it brings a serene coastal vibe to your walls. Decorate your living room, bedroom, or office with this beautiful wall art that adds a touch of nature's tranquility to your home."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 10,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 26.04
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Rivet Blue Ocean Waves, 36x24 Canvas Art, Beach Waves Print",
+            "short_description": "Stunning Rivet blue ocean waves print canvas art, perfect for any room.",
+            "description": "Discover the serene beauty of the ocean with the Rivet Blue Ocean Waves Print Wall Art on Canvas. This 36x24 inch piece brings the tranquil waves of the sea into your home, adding a touch of elegance and tranquility to any wall. Made from high-quality canvas, this artwork is a beautiful blend of style and simplicity, making it a perfect addition to your living room, bedroom, or any space where you want to bring a touch of the beach indoors. Enjoy the calming presence of the ocean in your home with this stunning wall decor from the Amazon Brand."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 57.62
+        },
+        "full": {
+          "fields": {
+            "title": "Rivet Blue Ocean Waves, 36x24 Canvas Art, Beach Waves Print",
+            "short_description": "Stunning Rivet blue ocean waves print canvas art, perfect for any room.",
+            "description": "Discover the serene beauty of the ocean with the Rivet Blue Ocean Waves Print Wall Art on Canvas. This 36x24 inch piece brings the tranquil waves of the sea into your home, adding a touch of elegance and tranquility to any wall. Made from high-quality canvas, this artwork is a beautiful blend of style and simplicity, making it a perfect addition to your living room, bedroom, or any space where you want to bring a touch of the beach indoors. Enjoy the calming presence of the ocean in your home with this stunning wall decor from the Amazon Brand."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "_consistency": {
+        "facts_norag": true,
+        "full": true
+      }
+    }
+  },
+  {
+    "item": "B07HGW1KMW",
+    "result": {
+      "amazon": {
+        "facts_norag": {
+          "fields": {
+            "title": "AmazonBasics Compostable Hot Paper Cup, 10 oz, 500-Count, PLAS10-2, White",
+            "item_highlights": "Eco-friendly, compostable, reusable, durable, leak-proof",
+            "bullets": [
+              "Made from paper, these compostable hot cups are perfect for hot beverages.",
+              "10-ounce capacity ensures you get just the right amount of your favorite drink.",
+              "500-count pack offers plenty of cups for your office or home use.",
+              "Compostable material reduces waste and is a sustainable choice for your daily routine.",
+              "Leak-proof design keeps your cup and surroundings dry."
+            ],
+            "description": "AmazonBasics Compostable PLA Laminated Hot Paper Cups are designed for hot beverages. Each cup holds 10 ounces and is made from paper, making it compostable and eco-friendly. The 500-count pack is ideal for offices, homes, or any place where you need a reliable hot drink container. The leak-proof design ensures your cup and surroundings stay dry. These cups are perfect for everyday use and contribute to a more sustainable lifestyle.",
+            "search_terms": "compostable hot paper cups, 10 oz paper cups, eco friendly hot cups, 500 count paper cups, leak proof paper cups"
+          },
+          "rule_pass": true,
+          "must_fix_free": false,
+          "unsupported": 8,
+          "statements": 9,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 30,
+          "seconds": 44.88
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "AmazonBasics Compostable Hot Paper Cup, 10 oz, 500-Count, PLAS10-2, White",
+            "item_highlights": "Eco-friendly, compostable, reusable, durable, leak-proof",
+            "bullets": [
+              "Made from paper, these compostable hot cups are perfect for hot beverages.",
+              "10-ounce capacity ensures you get just the right amount of your favorite drink.",
+              "500-count pack offers plenty of cups for your office or home use.",
+              "Compostable material reduces waste and is a sustainable choice for your daily routine.",
+              "Leak-proof design keeps your cup and surroundings dry."
+            ],
+            "description": "AmazonBasics Compostable PLA Laminated Hot Paper Cups are designed for hot beverages. Each cup holds 10 ounces and is made from paper, making it compostable and eco-friendly. The 500-count pack is ideal for offices, homes, or any place where you need a reliable hot drink container. The leak-proof design ensures your cup and surroundings stay dry. These cups are perfect for everyday use and contribute to a more sustainable lifestyle.",
+            "search_terms": "compostable hot paper cups, 10 oz paper cups, eco friendly hot cups, 500 count paper cups, leak proof paper cups"
+          },
+          "rule_pass": true,
+          "must_fix_free": false,
+          "unsupported": 8,
+          "statements": 9,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 30,
+          "seconds": 44.99
+        },
+        "full": {
+          "fields": {
+            "title": "AmazonBasics Compostable Hot Paper Cup, 10 oz, 500-Count, PLAS10-2, White",
+            "item_highlights": "Compostable, 10 oz, 500-count, paper, office use",
+            "bullets": [
+              "- Made from paper, these compostable hot cups are perfect for hot beverages.",
+              "- 10-ounce capacity ensures you get just the right amount of your favorite drink.",
+              "- 500-count pack offers plenty of cups for your office or home use.",
+              "- Compostable material reduces waste and is a sustainable choice for your daily routine.",
+              "- Durable and easy to use for everyday hot drink needs."
+            ],
+            "description": "AmazonBasics Compostable PLA Laminated Hot Paper Cups are designed for hot beverages. Each cup holds 10 ounces and is made from paper, making it compostable and eco-friendly. The 500-count pack is ideal for offices, homes, or any place where you need a reliable hot drink container. Durable and easy to use, these cups contribute to a more sustainable lifestyle.",
+            "search_terms": "compostable hot paper cups, 10 oz paper cups, eco friendly hot cups, 500 count paper cups"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 6,
+          "statements": 9,
+          "attribute_mentions": 13,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "attempts": 1,
+          "status": "passed",
+          "seconds": 50.9
+        }
+      },
+      "walmart": {
+        "facts_norag": {
+          "fields": {
+            "title": "AmazonBasics Compostable Paper Cup, White PLA Material",
+            "key_features": [
+              "Compostable PLA material",
+              "10 oz capacity",
+              "Laminated for durability",
+              "White color",
+              "500-count pack"
+            ],
+            "description": "The AmazonBasics Compostable PLA Laminated Hot Paper Cup, 10 oz, 100% compostable, is perfect for hot beverages, offering an eco-friendly option for your daily needs. Perfect for offices and homes, it fits easily in any kitchen or break room, providing a sustainable option for hot beverages. It is made from paper and comes in a white color, ensuring a clean and simple look for your beverages. It measures 3.5 x 3.7 x 3.5 inches and weighs only 0.02 pounds, making it a compact and lightweight option for hot beverages. Ideal for everyday use, it offers a convenient 10 oz capacity for hot beverages. Easy to dispose of, it is compostable and made from PLA, ensuring minimal environmental impact. Ideal for daily use, this cup is perfect for office breaks or home use, providing a sustainable choice for hot drinks. Its compact size and lightweight design make it easy to carry, fitting neatly into any bag or desk drawer. The compostable nature ensures minimal environmental impact, aligning with eco-conscious lifestyles."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 4,
+          "statements": 7,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "seconds": 74.02
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "AmazonBasics Compostable Paper Cup, White PLA Material",
+            "key_features": [
+              "Compostable PLA material",
+              "10 oz capacity",
+              "Laminated for durability",
+              "White color",
+              "500-count pack"
+            ],
+            "description": "The AmazonBasics Compostable PLA Laminated Hot Paper Cup, 10 oz, 100% compostable, is perfect for hot beverages, offering an eco-friendly option for your daily needs. Perfect for offices and homes, it fits easily in any kitchen or break room, providing a sustainable option for hot beverages. It is made from paper and comes in a white color, ensuring a clean and simple look for your beverages. It measures 3.5 x 3.7 x 3.5 inches and weighs only 0.02 pounds, making it a compact and lightweight option for hot beverages. Ideal for everyday use, it offers a convenient 10 oz capacity for hot beverages. Easy to dispose of, it is compostable and made from PLA, ensuring minimal environmental impact. Ideal for daily use, this cup is perfect for office breaks or home use, providing a sustainable choice for hot drinks. Its compact size and lightweight design make it easy to carry, fitting neatly into any bag or desk drawer. The compostable nature ensures minimal environmental impact, aligning with eco-conscious lifestyles."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 4,
+          "statements": 7,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "seconds": 74.16
+        },
+        "full": {
+          "fields": {
+            "title": "AmazonBasics Compostable Paper Cup, White PLA Material",
+            "key_features": [
+              "Compostable PLA material",
+              "10 oz capacity",
+              "Laminated for durability",
+              "White color",
+              "500-count pack"
+            ],
+            "description": "The AmazonBasics Compostable PLA Laminated Hot Paper Cup, 10 oz, 100% compostable, is perfect for hot beverages, offering an eco-friendly option for your daily needs. Perfect for offices and homes, it fits easily in any kitchen or break room, providing a sustainable option for hot beverages. It is made from paper and comes in a white color, ensuring a clean and simple look for your beverages. It measures 3.5 x 3.7 x 3.5 inches and weighs only 0.02 pounds, making it a compact and lightweight option for hot beverages. Ideal for everyday use, it offers a convenient 10 oz capacity for hot beverages. Easy to dispose of, it is compostable and made from PLA, ensuring minimal environmental impact. Ideal for daily use, this cup is perfect for office breaks or home use, providing a sustainable choice for hot drinks. Its compact size and lightweight design make it easy to carry, fitting neatly into any bag or desk drawer. The compostable nature ensures minimal environmental impact, aligning with eco-conscious lifestyles."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 4,
+          "statements": 7,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "custom_shop": {
+        "facts_norag": {
+          "fields": {
+            "title": "AmazonBasics Compostable Cup, Eco-friendly 10 oz Paper Cup",
+            "short_description": "Eco-friendly, compostable 10 oz paper cup for hot beverages, perfect for any occasion.",
+            "description": "Experience the convenience of a durable, compostable 10 oz paper cup from AmazonBasics. Perfect for hot beverages, this PLA laminated cup is designed to meet your everyday needs. With a 500-count pack, it's ideal for offices, cafes, or any place where you need reliable, eco-friendly cups. Made from high-quality paper, this cup ensures a smooth and comfortable drinking experience. Its compact size and lightweight design make it easy to handle and store. Perfect for your daily coffee or tea, this cup is a thoughtful choice for both you and the environment."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 2,
+          "statements": 3,
+          "attribute_mentions": 8,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "seconds": 37.78
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "AmazonBasics Compostable Cup, Eco-friendly 10 oz Paper Cup",
+            "short_description": "Eco-friendly, compostable 10 oz paper cup for hot beverages, perfect for any occasion.",
+            "description": "Experience the convenience of a durable, compostable 10 oz paper cup from AmazonBasics. Perfect for hot beverages, this PLA laminated cup is designed to meet your everyday needs. With a 500-count pack, it's ideal for offices, cafes, or any place where you need reliable, eco-friendly cups. Made from high-quality paper, this cup ensures a smooth and comfortable drinking experience. Its compact size and lightweight design make it easy to handle and store. Perfect for your daily coffee or tea, this cup is a thoughtful choice for both you and the environment."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 2,
+          "statements": 3,
+          "attribute_mentions": 8,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "seconds": 37.89
+        },
+        "full": {
+          "fields": {
+            "title": "AmazonBasics Compostable Cup, Eco-friendly 10 oz Paper Cup",
+            "short_description": "Eco-friendly, compostable 10 oz paper cup for hot beverages, perfect for any occasion.",
+            "description": "Experience the convenience of a durable, compostable 10 oz paper cup from AmazonBasics. Perfect for hot beverages, this PLA laminated cup is designed to meet your everyday needs. With a 500-count pack, it's ideal for offices, cafes, or any place where you need reliable, eco-friendly cups. Made from high-quality paper, this cup ensures a smooth and comfortable drinking experience. Its compact size and lightweight design make it easy to handle and store. Perfect for your daily coffee or tea, this cup is a thoughtful choice for both you and the environment."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 2,
+          "statements": 3,
+          "attribute_mentions": 8,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "_consistency": {
+        "facts_norag": true,
+        "full": true
+      }
+    }
+  },
+  {
+    "item": "B07B4MD55M",
+    "result": {
+      "amazon": {
+        "facts_norag": {
+          "fields": {
+            "title": "Stone & Beam Recliner, Traditional Leather, Driftwood Color, 30\" Wide",
+            "item_highlights": "Perfect for any living room, traditional style leather recliner.",
+            "bullets": [
+              "30\" wide seat for ultimate comfort and space.",
+              "Driftwood leather with a traditional look and feel.",
+              "Dimensions: 33.0 x 44.0 x 39.0 inches, weight: 88.00 pounds.",
+              "Stone & Beam LT51400HLRC model, crafted for durability and style.",
+              "Ideal for relaxation and everyday use in your home."
+            ],
+            "description": "Experience the timeless elegance of the Stone & Beam Edmunds Traditional Leather Recliner. This 30\" wide chair features driftwood leather, providing a classic look and comfortable seating. With dimensions of 33.0 x 44.0 x 39.0 inches and weighing 88.00 pounds, it's a perfect addition to any living room. The Stone & Beam LT51400HLRC model is designed for both style and comfort, making it an excellent choice for everyday use and relaxation.",
+            "search_terms": "stone & beam leather recliner, traditional leather chair, driftwood color recliner, 30 inch wide recliner, stone & beam lt51400hlrc"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 4,
+          "statements": 9,
+          "attribute_mentions": 24,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "seconds": 46.16
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Stone & Beam Recliner, Traditional Leather, Driftwood Color, 30\" Wide",
+            "item_highlights": "Perfect for any living room, traditional style leather recliner.",
+            "bullets": [
+              "30\" wide seat for ultimate comfort and space.",
+              "Driftwood leather with a traditional look and feel.",
+              "Dimensions: 33.0 x 44.0 x 39.0 inches, weight: 88.00 pounds.",
+              "Stone & Beam LT51400HLRC model, crafted for durability and style.",
+              "Ideal for relaxation and everyday use in your home."
+            ],
+            "description": "Experience the timeless elegance of the Stone & Beam Edmunds Traditional Leather Recliner. This 30\" wide chair features driftwood leather, providing a classic look and comfortable seating. With dimensions of 33.0 x 44.0 x 39.0 inches and weighing 88.00 pounds, it's a perfect addition to any living room. The Stone & Beam LT51400HLRC model is designed for both style and comfort, making it an excellent choice for everyday use and relaxation.",
+            "search_terms": "stone & beam leather recliner, traditional leather chair, driftwood color recliner, 30 inch wide recliner, stone & beam lt51400hlrc"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 4,
+          "statements": 9,
+          "attribute_mentions": 24,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "seconds": 46.28
+        },
+        "full": {
+          "fields": {
+            "title": "Stone & Beam Recliner, Traditional Leather, Driftwood Color, 30\" Wide",
+            "item_highlights": "Perfect for any living room, traditional style leather recliner.",
+            "bullets": [
+              "30\" wide seat for ultimate comfort and space.",
+              "Driftwood leather with a traditional look and feel.",
+              "Dimensions: 33.0 x 44.0 x 39.0 inches, weight: 88.00 pounds.",
+              "Stone & Beam LT51400HLRC model, crafted for durability and style.",
+              "Ideal for relaxation and everyday use in your home."
+            ],
+            "description": "Experience the timeless elegance of the Stone & Beam Edmunds Traditional Leather Recliner. This 30\" wide chair features driftwood leather, providing a classic look and comfortable seating. With dimensions of 33.0 x 44.0 x 39.0 inches and weighing 88.00 pounds, it's a perfect addition to any living room. The Stone & Beam LT51400HLRC model is designed for both style and comfort, making it an excellent choice for everyday use and relaxation.",
+            "search_terms": "stone & beam leather recliner, traditional leather chair, driftwood color recliner, 30 inch wide recliner, stone & beam lt51400hlrc"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 4,
+          "statements": 9,
+          "attribute_mentions": 24,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "walmart": {
+        "facts_norag": {
+          "fields": {
+            "title": "Stone & Beam Traditional Leather Recliner, 30 Inch Wide Comfort",
+            "key_features": [
+              "Traditional Leather Design",
+              "Driftwood Color Tone",
+              "33 x 44 x 39 Inch Dimensions",
+              "88 Pound Weight",
+              "Stone & Beam Brand"
+            ],
+            "description": "The Amazon Brand – Stone & Beam Edmunds Traditional Leather Recliner, 30 inches wide in Driftwood, offers a classic, comfortable seating experience for your living room. Perfect for the living room or den, it offers a traditional look and ample seating space, making it ideal for relaxation and entertaining guests. The Driftwood Leather features a natural stone material that offers a warm, inviting look and feel, perfect for any traditional setting. It measures 33.0 x 44.0 x 39.0 inches and weighs 88.00 pounds, fitting well in most living rooms and providing a substantial presence. It offers comfortable seating for everyday relaxation, and its leather requires minimal care, cleaning with a soft cloth as needed. Ideal for daily use, this recliner provides a cozy spot to unwind after a long day or host guests in your living room. Its traditional design suits both classic and contemporary decor, enhancing any space with its warm, Driftwood Leather appearance. The substantial dimensions ensure a comfortable seating experience, making it perfect for larger individuals or those who prefer a more spacious chair."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 7,
+          "attribute_mentions": 13,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "seconds": 81.7
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Stone & Beam Traditional Leather Recliner, 30 Inch Wide Comfort",
+            "key_features": [
+              "Traditional Leather Design",
+              "Driftwood Color Tone",
+              "33 x 44 x 39 Inch Dimensions",
+              "88 Pound Weight",
+              "Stone & Beam Brand"
+            ],
+            "description": "The Amazon Brand – Stone & Beam Edmunds Traditional Leather Recliner, 30 inches wide in Driftwood, offers a classic, comfortable seating experience for your living room. Perfect for the living room or den, it offers a traditional look and ample seating space, making it ideal for relaxation and entertaining guests. The Driftwood Leather features a natural stone material that offers a warm, inviting look and feel, perfect for any traditional setting. It measures 33.0 x 44.0 x 39.0 inches and weighs 88.00 pounds, fitting well in most living rooms and providing a substantial presence. It offers comfortable seating for everyday relaxation, and its leather requires minimal care, cleaning with a soft cloth as needed. Ideal for daily use, this recliner provides a cozy spot to unwind after a long day or host guests in your living room. Its traditional design suits both classic and contemporary decor, enhancing any space with its warm, Driftwood Leather appearance. The substantial dimensions ensure a comfortable seating experience, making it perfect for larger individuals or those who prefer a more spacious chair."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 7,
+          "attribute_mentions": 13,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "seconds": 81.85
+        },
+        "full": {
+          "fields": {
+            "title": "Stone & Beam Traditional Leather Recliner, 30 Inch Wide Comfort",
+            "key_features": [
+              "Traditional Leather Design",
+              "Driftwood Color Tone",
+              "33 x 44 x 39 Inch Dimensions",
+              "88 Pound Weight",
+              "Stone & Beam Brand"
+            ],
+            "description": "The Amazon Brand – Stone & Beam Edmunds Traditional Leather Recliner, 30 inches wide in Driftwood, offers a classic, comfortable seating experience for your living room. Perfect for the living room or den, it offers a traditional look and ample seating space, making it ideal for relaxation and entertaining guests. The Driftwood Leather features a natural stone material that offers a warm, inviting look and feel, perfect for any traditional setting. It measures 33.0 x 44.0 x 39.0 inches and weighs 88.00 pounds, fitting well in most living rooms and providing a substantial presence. It offers comfortable seating for everyday relaxation, and its leather requires minimal care, cleaning with a soft cloth as needed. Ideal for daily use, this recliner provides a cozy spot to unwind after a long day or host guests in your living room. Its traditional design suits both classic and contemporary decor, enhancing any space with its warm, Driftwood Leather appearance. The substantial dimensions ensure a comfortable seating experience, making it perfect for larger individuals or those who prefer a more spacious chair."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 7,
+          "attribute_mentions": 13,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "custom_shop": {
+        "facts_norag": {
+          "fields": {
+            "title": "Stone & Beam Traditional Leather Recliner",
+            "short_description": "Warm Driftwood Leather recliner from Stone & Beam, perfect for relaxation.",
+            "description": "Experience the timeless elegance of the Stone & Beam Edmunds Traditional Leather Recliner. Crafted from premium Driftwood Leather, this 30\" wide chair offers unparalleled comfort and style. At 33.0 x 44.0 x 39.0 inches and weighing 88.00 pounds, it's a statement piece for any living space. Perfect for unwinding after a long day, this recliner is designed to bring warmth and relaxation to your home."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 3,
+          "attribute_mentions": 12,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "seconds": 32.32
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Stone & Beam Traditional Leather Recliner",
+            "short_description": "Warm Driftwood Leather recliner from Stone & Beam, perfect for relaxation.",
+            "description": "Experience the timeless elegance of the Stone & Beam Edmunds Traditional Leather Recliner. Crafted from premium Driftwood Leather, this 30\" wide chair offers unparalleled comfort and style. At 33.0 x 44.0 x 39.0 inches and weighing 88.00 pounds, it's a statement piece for any living space. Perfect for unwinding after a long day, this recliner is designed to bring warmth and relaxation to your home."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 3,
+          "attribute_mentions": 12,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "seconds": 32.43
+        },
+        "full": {
+          "fields": {
+            "title": "Stone & Beam Traditional Leather Recliner",
+            "short_description": "Warm Driftwood Leather recliner from Stone & Beam, perfect for relaxation.",
+            "description": "Experience the timeless elegance of the Stone & Beam Edmunds Traditional Leather Recliner. Crafted from premium Driftwood Leather, this 30\" wide chair offers unparalleled comfort and style. At 33.0 x 44.0 x 39.0 inches and weighing 88.00 pounds, it's a statement piece for any living space. Perfect for unwinding after a long day, this recliner is designed to bring warmth and relaxation to your home."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 3,
+          "attribute_mentions": 12,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "_consistency": {
+        "facts_norag": true,
+        "full": true
+      }
+    }
+  },
+  {
+    "item": "B07B3XXD3P",
+    "result": {
+      "amazon": {
+        "facts_norag": {
+          "fields": {
+            "title": "Vida Designs Corona Wardrobe, 3 Door Solid Pine, Distressed Waxed Pine",
+            "item_highlights": "Sturdy, distressed pine wardrobe for your bedroom.",
+            "bullets": [
+              "Crafted from solid pine wood for durability and strength.",
+              "3-door design offers ample storage space for your belongings.",
+              "Distressed wax finish adds a rustic, vintage look to your room.",
+              "Perfect for bedrooms, providing both style and functionality.",
+              "Measures 50.0 x 150.0 x 178.0 cm, weighing 56.00 kg."
+            ],
+            "description": "The Vida Designs Corona Wardrobe is a beautifully crafted 3-door cabinet made from solid pine wood. Its distressed wax finish gives it a rustic, vintage appearance that can enhance any bedroom decor. This sturdy wardrobe provides ample storage space with its three doors, making it an ideal choice for organizing clothes and accessories. The distressed pine finish adds a warm, inviting touch to any room, creating a cozy and stylish atmosphere. With dimensions of 50.0 x 150.0 x 178.0 cm and a weight of 56.00 kg, this wardrobe is designed to last and provide reliable storage solutions.",
+            "search_terms": "vida designs wardrobe, 3 door wardrobe, solid pine wardrobe, distressed pine wardrobe, bedroom cabinet, mexican furniture, 3 door storage cabinet"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 17,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 45.96
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Vida Designs Corona Wardrobe, 3 Door Solid Pine, Distressed Waxed Pine",
+            "item_highlights": "Sturdy, distressed pine wardrobe for your bedroom.",
+            "bullets": [
+              "Crafted from solid pine wood for durability and strength.",
+              "3-door design offers ample storage space for your belongings.",
+              "Distressed wax finish adds a rustic, vintage look to your room.",
+              "Perfect for bedrooms, providing both style and functionality.",
+              "Measures 50.0 x 150.0 x 178.0 cm, weighing 56.00 kg."
+            ],
+            "description": "The Vida Designs Corona Wardrobe is a beautifully crafted 3-door cabinet made from solid pine wood. Its distressed wax finish gives it a rustic, vintage appearance that can enhance any bedroom decor. This sturdy wardrobe provides ample storage space with its three doors, making it an ideal choice for organizing clothes and accessories. The distressed pine finish adds a warm, inviting touch to any room, creating a cozy and stylish atmosphere. With dimensions of 50.0 x 150.0 x 178.0 cm and a weight of 56.00 kg, this wardrobe is designed to last and provide reliable storage solutions.",
+            "search_terms": "vida designs wardrobe, 3 door wardrobe, solid pine wardrobe, distressed pine wardrobe, bedroom cabinet, mexican furniture, 3 door storage cabinet"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 17,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 46.06
+        },
+        "full": {
+          "fields": {
+            "title": "Vida Designs Corona Wardrobe, 3 Door Solid Pine, Distressed Waxed Pine",
+            "item_highlights": "Sturdy, distressed pine wardrobe for your bedroom.",
+            "bullets": [
+              "Crafted from solid pine wood for durability and strength.",
+              "3-door design offers ample storage space for your belongings.",
+              "Distressed wax finish adds a rustic, vintage look to your room.",
+              "Perfect for bedrooms, providing both style and functionality.",
+              "Measures 50.0 x 150.0 x 178.0 cm, weighing 56.00 kg."
+            ],
+            "description": "The Vida Designs Corona Wardrobe is a beautifully crafted 3-door cabinet made from solid pine wood. Its distressed wax finish gives it a rustic, vintage appearance that can enhance any bedroom decor. This sturdy wardrobe provides ample storage space with its three doors, making it an ideal choice for organizing clothes and accessories. The distressed pine finish adds a warm, inviting touch to any room, creating a cozy and stylish atmosphere. With dimensions of 50.0 x 150.0 x 178.0 cm and a weight of 56.00 kg, this wardrobe is designed to last and provide reliable storage solutions.",
+            "search_terms": "vida designs wardrobe, 3 door wardrobe, solid pine wardrobe, distressed pine wardrobe, bedroom cabinet, mexican furniture, 3 door storage cabinet"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 17,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "walmart": {
+        "facts_norag": {
+          "fields": {
+            "title": "Vida Designs Corona Wardrobe, 3 Door Solid Pine Wood, Mexican Style Bedroom Cabinet, 50 x 150 x 178 cm",
+            "key_features": [
+              "3 Door Design",
+              "Solid Pine Wood",
+              "Distressed Waxed Finish",
+              "Black Color",
+              "56 kg Weight"
+            ],
+            "description": "The Vida Designs Corona Wardrobe is a 3-door cabinet designed for those seeking a stylish and functional addition to their bedroom. It is made from solid pine wood, providing a durable and long-lasting piece of furniture that can withstand the test of time. The distressed waxed finish in a sleek black color adds a unique, rustic touch to any room, making it a perfect fit for those who appreciate Mexican-style furniture. This cabinet measures 50.0 x 150.0 x 178.0 centimeters, offering ample storage space for a variety of bedroom essentials, from clothing and linens to shoes and accessories. With a weight of 56.00 kilograms, it is sturdy and well-constructed, ensuring that it will remain a steadfast presence in your home for years to come. Its dimensions and weight make it a practical choice for organizing and storing items in a spacious and organized manner, enhancing the overall functionality of your bedroom."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 7,
+          "attribute_mentions": 15,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "seconds": 54.6
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Vida Designs Corona Wardrobe, 3 Door Solid Pine Wood, Mexican Style Bedroom Cabinet, 50 x 150 x 178 cm",
+            "key_features": [
+              "3 Door Design",
+              "Solid Pine Wood",
+              "Distressed Waxed Finish",
+              "Black Color",
+              "56 kg Weight"
+            ],
+            "description": "The Vida Designs Corona Wardrobe is a 3-door cabinet designed for those seeking a stylish and functional addition to their bedroom. It is made from solid pine wood, providing a durable and long-lasting piece of furniture that can withstand the test of time. The distressed waxed finish in a sleek black color adds a unique, rustic touch to any room, making it a perfect fit for those who appreciate Mexican-style furniture. This cabinet measures 50.0 x 150.0 x 178.0 centimeters, offering ample storage space for a variety of bedroom essentials, from clothing and linens to shoes and accessories. With a weight of 56.00 kilograms, it is sturdy and well-constructed, ensuring that it will remain a steadfast presence in your home for years to come. Its dimensions and weight make it a practical choice for organizing and storing items in a spacious and organized manner, enhancing the overall functionality of your bedroom."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 7,
+          "attribute_mentions": 15,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "seconds": 54.72
+        },
+        "full": {
+          "fields": {
+            "title": "Vida Designs Corona Wardrobe, 3 Door Solid Pine Wood, Mexican Style Bedroom Cabinet, 50 x 150 x 178 cm",
+            "key_features": [
+              "3 Door Design",
+              "Solid Pine Wood",
+              "Distressed Waxed Finish",
+              "Black Color",
+              "56 kg Weight"
+            ],
+            "description": "The Vida Designs Corona Wardrobe is a 3-door cabinet designed for those seeking a stylish and functional addition to their bedroom. It is made from solid pine wood, providing a durable and long-lasting piece of furniture that can withstand the test of time. The distressed waxed finish in a sleek black color adds a unique, rustic touch to any room, making it a perfect fit for those who appreciate Mexican-style furniture. This cabinet measures 50.0 x 150.0 x 178.0 centimeters, offering ample storage space for a variety of bedroom essentials, from clothing and linens to shoes and accessories. With a weight of 56.00 kilograms, it is sturdy and well-constructed, ensuring that it will remain a steadfast presence in your home for years to come. Its dimensions and weight make it a practical choice for organizing and storing items in a spacious and organized manner, enhancing the overall functionality of your bedroom."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 7,
+          "attribute_mentions": 15,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "custom_shop": {
+        "facts_norag": {
+          "fields": {
+            "title": "Vida Designs Corona Wardrobe, 3 Door Solid Pine",
+            "short_description": "Elegant 3-door wardrobe in solid pine, perfect for bedroom storage.",
+            "description": "Crafted from solid pine wood, the Vida Designs Corona Wardrobe is a stylish addition to any bedroom. With its 3 doors and distressed waxed finish, this wardrobe exudes a warm, Mexican-inspired charm. Standing at 50.0 x 150.0 x 178.0 cm and weighing 56.00 kg, it offers ample storage space. Its robust construction and classic design make it a timeless piece for your home. Add this elegant wardrobe to your collection and enhance your bedroom's aesthetic appeal."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 8,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 29.32
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Vida Designs Corona Wardrobe, 3 Door Solid Pine",
+            "short_description": "Elegant 3-door wardrobe in solid pine, perfect for bedroom storage.",
+            "description": "Crafted from solid pine wood, the Vida Designs Corona Wardrobe is a stylish addition to any bedroom. With its 3 doors and distressed waxed finish, this wardrobe exudes a warm, Mexican-inspired charm. Standing at 50.0 x 150.0 x 178.0 cm and weighing 56.00 kg, it offers ample storage space. Its robust construction and classic design make it a timeless piece for your home. Add this elegant wardrobe to your collection and enhance your bedroom's aesthetic appeal."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 8,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 29.42
+        },
+        "full": {
+          "fields": {
+            "title": "Vida Designs Corona Wardrobe, 3 Door Solid Pine",
+            "short_description": "Elegant 3-door wardrobe in solid pine, perfect for bedroom storage.",
+            "description": "Crafted from solid pine wood, the Vida Designs Corona Wardrobe is a stylish addition to any bedroom. With its 3 doors and distressed waxed finish, this wardrobe exudes a warm, Mexican-inspired charm. Standing at 50.0 x 150.0 x 178.0 cm and weighing 56.00 kg, it offers ample storage space. Its robust construction and classic design make it a timeless piece for your home. Add this elegant wardrobe to your collection and enhance your bedroom's aesthetic appeal."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 8,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "_consistency": {
+        "facts_norag": true,
+        "full": true
+      }
+    }
+  },
+  {
+    "item": "B00NFSCYEE",
+    "result": {
+      "amazon": {
+        "facts_norag": {
+          "fields": {
+            "title": "Amazon Collection, Yellow-Gold Plated, Sterling Silver Earrings",
+            "item_highlights": "Elevate your look with these elegant yellow-gold-plated sterling silver earrings.",
+            "bullets": [
+              "Crafted from high-quality yellow-gold-plated sterling silver and Swarovski zirconia.",
+              "Lever back design ensures secure and comfortable wear.",
+              "Total diamond equivalent weight of 2 carats for a sparkling appearance.",
+              "Dimensions: 3.5 x 2.8 x 0.6 inches; Weight: 2.00 grams.",
+              "Perfect for any formal event or everyday wear."
+            ],
+            "description": "Elevate your look with these elegant yellow-gold-plated sterling silver earrings, set with round Swarovski zirconia. The lever back design ensures secure and comfortable wear, making them perfect for any formal event or everyday wear. With a total diamond equivalent weight of 2 carats, these earrings are sure to add a touch of sparkle to your outfit. Each piece is carefully crafted from high-quality materials, ensuring a timeless and elegant appearance.",
+            "search_terms": "yellow gold plated sterling silver earrings, swarovski zirconia, lever back earrings, 2 carat equivalent, elegant jewelry"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 10,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 43.3
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Amazon Collection, Yellow-Gold Plated, Sterling Silver Earrings",
+            "item_highlights": "Elevate your look with these elegant yellow-gold-plated sterling silver earrings.",
+            "bullets": [
+              "Crafted from high-quality yellow-gold-plated sterling silver and Swarovski zirconia.",
+              "Lever back design ensures secure and comfortable wear.",
+              "Total diamond equivalent weight of 2 carats for a sparkling appearance.",
+              "Dimensions: 3.5 x 2.8 x 0.6 inches; Weight: 2.00 grams.",
+              "Perfect for any formal event or everyday wear."
+            ],
+            "description": "Elevate your look with these elegant yellow-gold-plated sterling silver earrings, set with round Swarovski zirconia. The lever back design ensures secure and comfortable wear, making them perfect for any formal event or everyday wear. With a total diamond equivalent weight of 2 carats, these earrings are sure to add a touch of sparkle to your outfit. Each piece is carefully crafted from high-quality materials, ensuring a timeless and elegant appearance.",
+            "search_terms": "yellow gold plated sterling silver earrings, swarovski zirconia, lever back earrings, 2 carat equivalent, elegant jewelry"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 10,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 43.41
+        },
+        "full": {
+          "fields": {
+            "title": "Amazon Collection, Yellow-Gold Plated, Sterling Silver Earrings",
+            "item_highlights": "Elevate your look with these elegant yellow-gold-plated sterling silver earrings.",
+            "bullets": [
+              "Crafted from high-quality yellow-gold-plated sterling silver and Swarovski zirconia.",
+              "Lever back design ensures secure and comfortable wear.",
+              "Total diamond equivalent weight of 2 carats for a sparkling appearance.",
+              "Dimensions: 3.5 x 2.8 x 0.6 inches; Weight: 2.00 grams.",
+              "Perfect for any formal event or everyday wear."
+            ],
+            "description": "Elevate your look with these elegant yellow-gold-plated sterling silver earrings, set with round Swarovski zirconia. The lever back design ensures secure and comfortable wear, making them perfect for any formal event or everyday wear. With a total diamond equivalent weight of 2 carats, these earrings are sure to add a touch of sparkle to your outfit. Each piece is carefully crafted from high-quality materials, ensuring a timeless and elegant appearance.",
+            "search_terms": "yellow gold plated sterling silver earrings, swarovski zirconia, lever back earrings, 2 carat equivalent, elegant jewelry"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 10,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "walmart": {
+        "facts_norag": {
+          "fields": {
+            "title": "Amazon Collection Yellow-Gold Plated Earrings, Round Swarovski Zirconia, 2 Carat Total Weight, Fineearring Set",
+            "key_features": [
+              "Yellow-gold-plated metal",
+              "Sterling silver construction",
+              "Lever back design",
+              "Round Swarovski zirconia stones",
+              "2 carat total weight"
+            ],
+            "description": "The Amazon Collection E1936804_130_000 Yellow-gold-plated Sterling Silver Lever back Earrings feature round Swarovski zirconia stones with a total weight of 2 carats, making it a perfect choice for anyone looking to add a touch of elegance to their outfit. Crafted from sterling silver and yellow-gold-plated metal, it offers a classic and sophisticated look, ensuring that it can be worn for any formal occasion or everyday wear. With a total weight of 2.00 grams and dimensions of 3.5 x 2.8 x 0.6 inches, it is lightweight and compact, making it easy to carry and wear. The lever back design ensures secure and comfortable wear, making it a practical choice for all-day use. Each set includes a pair of earrings, making it a thoughtful gift or a personal treat for yourself. It is a versatile piece that can enhance any outfit, adding a touch of sophistication and style to your everyday look."
+          },
+          "rule_pass": true,
+          "must_fix_free": false,
+          "unsupported": 1,
+          "statements": 7,
+          "attribute_mentions": 12,
+          "attribute_conflicts": 0,
+          "score": 85,
+          "seconds": 56.76
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Amazon Collection Yellow-Gold Plated Earrings, Round Swarovski Zirconia, 2 Carat Total Weight, Fineearring Set",
+            "key_features": [
+              "Yellow-gold-plated metal",
+              "Sterling silver construction",
+              "Lever back design",
+              "Round Swarovski zirconia stones",
+              "2 carat total weight"
+            ],
+            "description": "The Amazon Collection E1936804_130_000 Yellow-gold-plated Sterling Silver Lever back Earrings feature round Swarovski zirconia stones with a total weight of 2 carats, making it a perfect choice for anyone looking to add a touch of elegance to their outfit. Crafted from sterling silver and yellow-gold-plated metal, it offers a classic and sophisticated look, ensuring that it can be worn for any formal occasion or everyday wear. With a total weight of 2.00 grams and dimensions of 3.5 x 2.8 x 0.6 inches, it is lightweight and compact, making it easy to carry and wear. The lever back design ensures secure and comfortable wear, making it a practical choice for all-day use. Each set includes a pair of earrings, making it a thoughtful gift or a personal treat for yourself. It is a versatile piece that can enhance any outfit, adding a touch of sophistication and style to your everyday look."
+          },
+          "rule_pass": true,
+          "must_fix_free": false,
+          "unsupported": 1,
+          "statements": 7,
+          "attribute_mentions": 12,
+          "attribute_conflicts": 0,
+          "score": 85,
+          "seconds": 56.87
+        },
+        "full": {
+          "fields": {
+            "title": "Amazon Collection Yellow-Gold Plated Earrings, Round Swarovski Zirconia, 2 Carat Total Weight, Fineearring Set",
+            "key_features": [
+              "Yellow-gold-plated metal",
+              "Sterling silver construction",
+              "Lever back design",
+              "Round Swarovski zirconia stones",
+              "2 carat total weight"
+            ],
+            "description": "The Amazon Collection Yellow Gold Plated Sterling Silver Lever back Earrings feature round Swarovski Zirconia stones totaling 2 carats, adding a touch of elegance to any outfit. It adds a touch of elegance for special occasions and complements any fine jewelry collection, perfect for dressing up your outfit or enhancing your jewelry display at home. It is made of metal with a yellow-gold plating, giving it a luxurious look and feel. It measures 3.5 x 2.8 x 0.6 inches and weighs 2.00 grams, making it a lightweight yet eye-catching addition to any jewelry collection. It features yellow gold plating and sterling silver, making it suitable for everyday wear. Clean it gently with a soft cloth to maintain its appearance. These earrings are perfect for daily wear and can be paired with casual outfits or dressed up for evening events. They suit a wide range of styles and are ideal for both professional and personal occasions. The lightweight design ensures all-day comfort, making them a versatile addition to any jewelry box."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 4,
+          "statements": 7,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "attempts": 1,
+          "status": "passed",
+          "seconds": 71.66
+        }
+      },
+      "custom_shop": {
+        "facts_norag": {
+          "fields": {
+            "title": "Amazon Collection Yellow Gold Plated",
+            "short_description": "Stunning yellow-gold-plated sterling silver earrings with Swarovski zirconia, perfect for any occasion.",
+            "description": "Discover the elegance of the Amazon Collection with these yellow-gold-plated sterling silver lever back earrings, set with Swarovski zirconia (2 cttw). These fineearrings are a delightful addition to any jewelry collection, offering a touch of sophistication and sparkle. Crafted from high-quality materials, these earrings are both stylish and timeless. Perfect for special occasions or everyday wear, they are a must-have in your jewelry box. Dimensions: 3.5 x 2.8 x 0.6 inches, Weight: 2.00 grams. Enjoy the beauty and charm of these exquisite earrings today."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 9,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 33.64
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Amazon Collection Yellow Gold Plated",
+            "short_description": "Stunning yellow-gold-plated sterling silver earrings with Swarovski zirconia, perfect for any occasion.",
+            "description": "Discover the elegance of the Amazon Collection with these yellow-gold-plated sterling silver lever back earrings, set with Swarovski zirconia (2 cttw). These fineearrings are a delightful addition to any jewelry collection, offering a touch of sophistication and sparkle. Crafted from high-quality materials, these earrings are both stylish and timeless. Perfect for special occasions or everyday wear, they are a must-have in your jewelry box. Dimensions: 3.5 x 2.8 x 0.6 inches, Weight: 2.00 grams. Enjoy the beauty and charm of these exquisite earrings today."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 9,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 33.76
+        },
+        "full": {
+          "fields": {
+            "title": "Amazon Collection Yellow Gold Plated",
+            "short_description": "Stunning yellow-gold-plated sterling silver earrings with Swarovski zirconia, perfect for any occasion.",
+            "description": "Discover the elegance of the Amazon Collection with these yellow-gold-plated sterling silver lever back earrings, set with Swarovski zirconia (2 cttw). These fineearrings are a delightful addition to any jewelry collection, offering a touch of sophistication and sparkle. Crafted from high-quality materials, these earrings are both stylish and timeless. Perfect for special occasions or everyday wear, they are a must-have in your jewelry box. Dimensions: 3.5 x 2.8 x 0.6 inches, Weight: 2.00 grams. Enjoy the beauty and charm of these exquisite earrings today."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 9,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "_consistency": {
+        "facts_norag": true,
+        "full": true
+      }
+    }
+  },
+  {
+    "item": "B07HK5WXQP",
+    "result": {
+      "amazon": {
+        "facts_norag": {
+          "fields": {
+            "title": "Stone & Beam Modern Chandelier, Oil-rubbed Bronze Finish",
+            "item_highlights": "Elegant modern light fixture for any room.",
+            "bullets": [
+              "Oil-rubbed bronze finish adds a touch of sophistication.",
+              "Dimensions: 4.8 x 4.8 x 7.5 inches, suitable for small to medium spaces.",
+              "Weight: 2.00 pounds, easy to install and hang.",
+              "Modern metal and glass design for a contemporary look.",
+              "Perfect for living rooms, dining areas, or home offices."
+            ],
+            "description": "Elevate your home decor with the Stone & Beam Modern Metal and Glass Hanging Ceiling Pendant Chandelier Fixture. Featuring an oil-rubbed bronze finish, this elegant light fixture is perfect for adding a touch of sophistication to any room. With dimensions of 4.8 x 4.8 x 7.5 inches and a weight of 2.00 pounds, it is easy to install and hang. The modern metal and glass design brings a contemporary look to your space, making it ideal for living rooms, dining areas, or home offices. Enhance your home's ambiance with this stylish and functional light fixture.",
+            "search_terms": "modern chandelier, oil rubbed bronze, hanging pendant light, metal glass chandelier, contemporary light fixture"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 7,
+          "statements": 9,
+          "attribute_mentions": 17,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "seconds": 48.54
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Stone & Beam Modern Chandelier, Oil-rubbed Bronze Finish",
+            "item_highlights": "Elegant modern light fixture for any room.",
+            "bullets": [
+              "Oil-rubbed bronze finish adds a touch of sophistication.",
+              "Dimensions: 4.8 x 4.8 x 7.5 inches, suitable for small to medium spaces.",
+              "Weight: 2.00 pounds, easy to install and hang.",
+              "Modern metal and glass design for a contemporary look.",
+              "Perfect for living rooms, dining areas, or home offices."
+            ],
+            "description": "Elevate your home decor with the Stone & Beam Modern Metal and Glass Hanging Ceiling Pendant Chandelier Fixture. Featuring an oil-rubbed bronze finish, this elegant light fixture is perfect for adding a touch of sophistication to any room. With dimensions of 4.8 x 4.8 x 7.5 inches and a weight of 2.00 pounds, it is easy to install and hang. The modern metal and glass design brings a contemporary look to your space, making it ideal for living rooms, dining areas, or home offices. Enhance your home's ambiance with this stylish and functional light fixture.",
+            "search_terms": "modern chandelier, oil rubbed bronze, hanging pendant light, metal glass chandelier, contemporary light fixture"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 7,
+          "statements": 9,
+          "attribute_mentions": 17,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "seconds": 48.69
+        },
+        "full": {
+          "fields": {
+            "title": "Stone & Beam Modern Chandelier, Oil-rubbed Bronze Finish",
+            "item_highlights": "Elegant modern light fixture for any room.",
+            "bullets": [
+              "Oil-rubbed bronze finish adds a touch of sophistication.",
+              "Dimensions: 4.8 x 4.8 x 7.5 inches, suitable for small to medium spaces.",
+              "Weight: 2.00 pounds, easy to install and hang.",
+              "Modern metal and glass design for a contemporary look.",
+              "Perfect for living rooms, dining areas, or home offices."
+            ],
+            "description": "Elevate your home decor with the Stone & Beam Modern Metal and Glass Hanging Ceiling Pendant Chandelier Fixture. Featuring an oil-rubbed bronze finish, this elegant light fixture is perfect for adding a touch of sophistication to any room. With dimensions of 4.8 x 4.8 x 7.5 inches and a weight of 2.00 pounds, it is easy to install and hang. The modern metal and glass design brings a contemporary look to your space, making it ideal for living rooms, dining areas, or home offices. Enhance your home's ambiance with this stylish and functional light fixture.",
+            "search_terms": "modern chandelier, oil rubbed bronze, hanging pendant light, metal glass chandelier, contemporary light fixture"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 7,
+          "statements": 9,
+          "attribute_mentions": 17,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "walmart": {
+        "facts_norag": {
+          "fields": {
+            "title": "Stone & Beam Modern Metal Chandelier, Oil-Rubbed Bronze Pendant Light, 4.8 x 4.8 x 7.5 Inches, 2.00 Pounds",
+            "key_features": [
+              "Oil-Rubbed Bronze Color",
+              "Metal Construction",
+              "4.8 x 4.8 x 7.5 Inches",
+              "2.00 Pounds",
+              "Ceiling Pendant Fixture"
+            ],
+            "description": "The Amazon Brand – Stone & Beam Modern Metal and Glass Hanging Ceiling Pendant Chandelier Fixture in Bronze adds a sleek, contemporary touch to any room, enhancing its style with its elegant design and durable construction. Perfect for modern spaces, it enhances any living room or office with its elegant bronze finish and sleek design, adding a touch of sophistication. Crafted from durable metal, it features an elegant oil-rubbed bronze finish, adding a sophisticated touch to any room. It measures 4.8 x 4.8 x 7.5 inches and weighs 2.00 pounds, fitting well in smaller spaces while providing ample light. For everyday use, it easily hangs from your ceiling, adding a modern touch to any room. Care is simple; wipe it clean with a soft cloth as needed. Ideal for daily use in modern homes, this pendant light complements both living rooms and offices, adding a touch of sophistication. Its compact size makes it perfect for smaller spaces, ensuring a stylish and functional addition. The oil-rubbed bronze finish requires minimal care, enhancing the room's aesthetic with ease."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 7,
+          "attribute_mentions": 16,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "seconds": 68.14
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Stone & Beam Modern Metal Chandelier, Oil-Rubbed Bronze Pendant Light, 4.8 x 4.8 x 7.5 Inches, 2.00 Pounds",
+            "key_features": [
+              "Oil-Rubbed Bronze Color",
+              "Metal Construction",
+              "4.8 x 4.8 x 7.5 Inches",
+              "2.00 Pounds",
+              "Ceiling Pendant Fixture"
+            ],
+            "description": "The Amazon Brand – Stone & Beam Modern Metal and Glass Hanging Ceiling Pendant Chandelier Fixture in Bronze adds a sleek, contemporary touch to any room, enhancing its style with its elegant design and durable construction. Perfect for modern spaces, it enhances any living room or office with its elegant bronze finish and sleek design, adding a touch of sophistication. Crafted from durable metal, it features an elegant oil-rubbed bronze finish, adding a sophisticated touch to any room. It measures 4.8 x 4.8 x 7.5 inches and weighs 2.00 pounds, fitting well in smaller spaces while providing ample light. For everyday use, it easily hangs from your ceiling, adding a modern touch to any room. Care is simple; wipe it clean with a soft cloth as needed. Ideal for daily use in modern homes, this pendant light complements both living rooms and offices, adding a touch of sophistication. Its compact size makes it perfect for smaller spaces, ensuring a stylish and functional addition. The oil-rubbed bronze finish requires minimal care, enhancing the room's aesthetic with ease."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 7,
+          "attribute_mentions": 16,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "seconds": 68.27
+        },
+        "full": {
+          "fields": {
+            "title": "Stone & Beam Modern Metal Chandelier, Oil-Rubbed Bronze Pendant Light, 4.8 x 4.8 x 7.5 Inches, 2.00 Pounds",
+            "key_features": [
+              "Oil-Rubbed Bronze Color",
+              "Metal Construction",
+              "4.8 x 4.8 x 7.5 Inches",
+              "2.00 Pounds",
+              "Ceiling Pendant Fixture"
+            ],
+            "description": "The Amazon Brand – Stone & Beam Modern Metal and Glass Hanging Ceiling Pendant Chandelier Fixture in Bronze adds a sleek, contemporary touch to any room, enhancing its style with its elegant design and durable construction. Perfect for modern spaces, it enhances any living room or office with its elegant bronze finish and sleek design, adding a touch of sophistication. Crafted from durable metal, it features an elegant oil-rubbed bronze finish, adding a sophisticated touch to any room. It measures 4.8 x 4.8 x 7.5 inches and weighs 2.00 pounds, fitting well in smaller spaces while providing ample light. For everyday use, it easily hangs from your ceiling, adding a modern touch to any room. Care is simple; wipe it clean with a soft cloth as needed. Ideal for daily use in modern homes, this pendant light complements both living rooms and offices, adding a touch of sophistication. Its compact size makes it perfect for smaller spaces, ensuring a stylish and functional addition. The oil-rubbed bronze finish requires minimal care, enhancing the room's aesthetic with ease."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 7,
+          "attribute_mentions": 16,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "custom_shop": {
+        "facts_norag": {
+          "fields": {
+            "title": "Stone & Beam Modern Chandelier, Oil-rubbed Bronze Pendant",
+            "short_description": "Elevate your space with the Stone & Beam Oil-rubbed Bronze Modern Metal and Glass Pendant Chandelier.",
+            "description": "Discover the perfect blend of modern elegance and timeless style with the Stone & Beam Oil-rubbed Bronze Modern Metal and Glass Pendant Chandelier. This 4.8 x 4.8 x 7.5 inches fixture adds a touch of sophistication to any room, making it a standout piece in your home decor. Crafted from metal and glass, this pendant chandelier is both durable and stylish, weighing just 2.00 pounds. Its compact size makes it easy to install and maintain, while its oil-rubbed bronze finish brings a warm, rich look to your space. Elevate your living area, dining room, or office with this beautiful and functional light fixture."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 2,
+          "statements": 3,
+          "attribute_mentions": 12,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "seconds": 33.61
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Stone & Beam Modern Chandelier, Oil-rubbed Bronze Pendant",
+            "short_description": "Elevate your space with the Stone & Beam Oil-rubbed Bronze Modern Metal and Glass Pendant Chandelier.",
+            "description": "Discover the perfect blend of modern elegance and timeless style with the Stone & Beam Oil-rubbed Bronze Modern Metal and Glass Pendant Chandelier. This 4.8 x 4.8 x 7.5 inches fixture adds a touch of sophistication to any room, making it a standout piece in your home decor. Crafted from metal and glass, this pendant chandelier is both durable and stylish, weighing just 2.00 pounds. Its compact size makes it easy to install and maintain, while its oil-rubbed bronze finish brings a warm, rich look to your space. Elevate your living area, dining room, or office with this beautiful and functional light fixture."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 2,
+          "statements": 3,
+          "attribute_mentions": 12,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "seconds": 33.72
+        },
+        "full": {
+          "fields": {
+            "title": "Stone & Beam Modern Chandelier, Oil-rubbed Bronze Pendant",
+            "short_description": "Elevate your space with the Stone & Beam Oil-rubbed Bronze Modern Metal and Glass Pendant Chandelier.",
+            "description": "Discover the perfect blend of modern elegance and timeless style with the Stone & Beam Oil-rubbed Bronze Modern Metal and Glass Pendant Chandelier. This 4.8 x 4.8 x 7.5 inches fixture adds a touch of sophistication to any room, making it a standout piece in your home decor. Crafted from metal and glass, this pendant chandelier is both durable and stylish, weighing just 2.00 pounds. Its compact size makes it easy to install and maintain, while its oil-rubbed bronze finish brings a warm, rich look to your space. Elevate your living area, dining room, or office with this beautiful and functional light fixture."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 2,
+          "statements": 3,
+          "attribute_mentions": 12,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "_consistency": {
+        "facts_norag": true,
+        "full": true
+      }
+    }
+  },
+  {
+    "item": "B07HZ782JC",
+    "result": {
+      "amazon": {
+        "facts_norag": {
+          "fields": {
+            "title": "Stone & Beam Sectional, 33W Indigo, Wooden Sofa, Kristin 3699FC-30",
+            "item_highlights": "Stylish and durable, perfect for any living room.",
+            "bullets": [
+              "33 inches wide, perfect for medium to large spaces.",
+              "Crafted from high-quality wood for a timeless look.",
+              "Indigo Navy color with a sleek, modern design.",
+              "Dimensions: 95.0 x 37.5 x 40.0 inches, weight: 138.00 pounds.",
+              "Ideal for creating a cozy and inviting living area."
+            ],
+            "description": "The Stone & Beam Kristin Sectional is a stylish and durable addition to any living room. With its 33 inches width and Indigo Navy color, this sofa brings a modern touch to your space. Crafted from high-quality wood, it offers a timeless look that will complement any decor. Perfect for creating a cozy and inviting atmosphere, this sectional is a great choice for medium to large spaces. Dimensions: 95.0 x 37.5 x 40.0 inches, weight: 138.00 pounds.",
+            "search_terms": "stone & beam sectional, 33w indigo, wooden sofa, kristin 3699fc-30, navy sofa"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 22,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 43.66
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Stone & Beam Sectional, 33W Indigo, Wooden Sofa, Kristin 3699FC-30",
+            "item_highlights": "Stylish and durable, perfect for any living room.",
+            "bullets": [
+              "33 inches wide, perfect for medium to large spaces.",
+              "Crafted from high-quality wood for a timeless look.",
+              "Indigo Navy color with a sleek, modern design.",
+              "Dimensions: 95.0 x 37.5 x 40.0 inches, weight: 138.00 pounds.",
+              "Ideal for creating a cozy and inviting living area."
+            ],
+            "description": "The Stone & Beam Kristin Sectional is a stylish and durable addition to any living room. With its 33 inches width and Indigo Navy color, this sofa brings a modern touch to your space. Crafted from high-quality wood, it offers a timeless look that will complement any decor. Perfect for creating a cozy and inviting atmosphere, this sectional is a great choice for medium to large spaces. Dimensions: 95.0 x 37.5 x 40.0 inches, weight: 138.00 pounds.",
+            "search_terms": "stone & beam sectional, 33w indigo, wooden sofa, kristin 3699fc-30, navy sofa"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 22,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 43.81
+        },
+        "full": {
+          "fields": {
+            "title": "Stone & Beam Sectional, 33W Indigo, Wooden Sofa, Kristin 3699FC-30",
+            "item_highlights": "Stylish and durable, perfect for any living room.",
+            "bullets": [
+              "33 inches wide, perfect for medium to large spaces.",
+              "Crafted from high-quality wood for a timeless look.",
+              "Indigo Navy color with a sleek, modern design.",
+              "Dimensions: 95.0 x 37.5 x 40.0 inches, weight: 138.00 pounds.",
+              "Ideal for creating a cozy and inviting living area."
+            ],
+            "description": "The Stone & Beam Kristin Sectional is a stylish and durable addition to any living room. With its 33 inches width and Indigo Navy color, this sofa brings a modern touch to your space. Crafted from high-quality wood, it offers a timeless look that will complement any decor. Perfect for creating a cozy and inviting atmosphere, this sectional is a great choice for medium to large spaces. Dimensions: 95.0 x 37.5 x 40.0 inches, weight: 138.00 pounds.",
+            "search_terms": "stone & beam sectional, 33w indigo, wooden sofa, kristin 3699fc-30, navy sofa"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 22,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "walmart": {
+        "facts_norag": {
+          "fields": {
+            "title": "Stone & Beam Kristin Sectional, 33 Inch Wide, Navy Wood Sofa, Comfortable Living Room Piece",
+            "key_features": [
+              "Wood Construction",
+              "Indigo Color",
+              "37.5 Inch Depth",
+              "40 Inch Height",
+              "138 Pounds Weight"
+            ],
+            "description": "The Amazon Brand – Stone & Beam Kristin Sectional, 33 inches wide in Indigo, offers a stylish and comfortable seating solution for your living room. Perfect for families and friends, it offers ample seating for gatherings. Ideal for living rooms, it adds a cozy corner to relax and enjoy movies. Crafted from wood, it offers a durable and warm feel. Its indigo navy color adds a sophisticated touch, perfect for any living space. Measuring 95.0 x 37.5 x 40.0 inches, it provides ample seating while staying compact enough for many living rooms. At 138.00 pounds, it's substantial yet manageable for most to handle during setup. For everyday use, it provides comfortable seating with a stylish indigo color. Easy to maintain, it requires occasional vacuuming to keep its appearance. Ideal for daily family gatherings and movie nights, this sectional offers a cozy retreat. Perfect for those seeking a durable, stylish sofa without excessive maintenance, it enhances any living space with its sophisticated indigo hue."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 2,
+          "statements": 7,
+          "attribute_mentions": 15,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "seconds": 74.79
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Stone & Beam Kristin Sectional, 33 Inch Wide, Navy Wood Sofa, Comfortable Living Room Piece",
+            "key_features": [
+              "Wood Construction",
+              "Indigo Color",
+              "37.5 Inch Depth",
+              "40 Inch Height",
+              "138 Pounds Weight"
+            ],
+            "description": "The Amazon Brand – Stone & Beam Kristin Sectional, 33 inches wide in Indigo, offers a stylish and comfortable seating solution for your living room. Perfect for families and friends, it offers ample seating for gatherings. Ideal for living rooms, it adds a cozy corner to relax and enjoy movies. Crafted from wood, it offers a durable and warm feel. Its indigo navy color adds a sophisticated touch, perfect for any living space. Measuring 95.0 x 37.5 x 40.0 inches, it provides ample seating while staying compact enough for many living rooms. At 138.00 pounds, it's substantial yet manageable for most to handle during setup. For everyday use, it provides comfortable seating with a stylish indigo color. Easy to maintain, it requires occasional vacuuming to keep its appearance. Ideal for daily family gatherings and movie nights, this sectional offers a cozy retreat. Perfect for those seeking a durable, stylish sofa without excessive maintenance, it enhances any living space with its sophisticated indigo hue."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 2,
+          "statements": 7,
+          "attribute_mentions": 15,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "seconds": 74.95
+        },
+        "full": {
+          "fields": {
+            "title": "Stone & Beam Kristin Sectional, 33 Inch Wide, Navy Wood Sofa, Comfortable Living Room Piece",
+            "key_features": [
+              "Wood Construction",
+              "Indigo Color",
+              "37.5 Inch Depth",
+              "40 Inch Height",
+              "138 Pounds Weight"
+            ],
+            "description": "The Amazon Brand – Stone & Beam Kristin Sectional, 33 inches wide in Indigo, offers a stylish and comfortable seating solution for your living room. Perfect for families and friends, it offers ample seating for gatherings. Ideal for living rooms, it adds a cozy corner to relax and enjoy movies. Crafted from wood, it offers a durable and warm feel. Its indigo navy color adds a sophisticated touch, perfect for any living space. Measuring 95.0 x 37.5 x 40.0 inches, it provides ample seating while staying compact enough for many living rooms. At 138.00 pounds, it's substantial yet manageable for most to handle during setup. For everyday use, it provides comfortable seating with a stylish indigo color. Easy to maintain, it requires occasional vacuuming to keep its appearance. Ideal for daily family gatherings and movie nights, this sectional offers a cozy retreat. Perfect for those seeking a durable, stylish sofa without excessive maintenance, it enhances any living space with its sophisticated indigo hue."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 2,
+          "statements": 7,
+          "attribute_mentions": 15,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "custom_shop": {
+        "facts_norag": {
+          "fields": {
+            "title": "Stone & Beam Kristin Sectional, 33\" Indigo Sofa",
+            "short_description": "Elegant 33\" Indigo sectional from Stone & Beam, perfect for any living room.",
+            "description": "Introducing the Stone & Beam Kristin Sectional, a stunning 33\" Indigo sofa that adds a touch of elegance to your living space. Crafted from high-quality wood, this sectional is designed to be both stylish and comfortable. With its navy color and dimensions of 95.0 x 37.5 x 40.0 inches, it fits perfectly into any room. Weighing 138.00 pounds, it's a sturdy addition to your furniture collection. Enjoy the warmth and comfort of this beautiful sectional from the Stone & Beam brand."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 33.6
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "Stone & Beam Kristin Sectional, 33\" Indigo Sofa",
+            "short_description": "Elegant 33\" Indigo sectional from Stone & Beam, perfect for any living room.",
+            "description": "Introducing the Stone & Beam Kristin Sectional, a stunning 33\" Indigo sofa that adds a touch of elegance to your living space. Crafted from high-quality wood, this sectional is designed to be both stylish and comfortable. With its navy color and dimensions of 95.0 x 37.5 x 40.0 inches, it fits perfectly into any room. Weighing 138.00 pounds, it's a sturdy addition to your furniture collection. Enjoy the warmth and comfort of this beautiful sectional from the Stone & Beam brand."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 33.74
+        },
+        "full": {
+          "fields": {
+            "title": "Stone & Beam Kristin Sectional, 33\" Indigo Sofa",
+            "short_description": "Elegant 33\" Indigo sectional from Stone & Beam, perfect for any living room.",
+            "description": "Introducing the Stone & Beam Kristin Sectional, a stunning 33\" Indigo sofa that adds a touch of elegance to your living space. Crafted from high-quality wood, this sectional is designed to be both stylish and comfortable. With its navy color and dimensions of 95.0 x 37.5 x 40.0 inches, it fits perfectly into any room. Weighing 138.00 pounds, it's a sturdy addition to your furniture collection. Enjoy the warmth and comfort of this beautiful sectional from the Stone & Beam brand."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "_consistency": {
+        "facts_norag": true,
+        "full": true
+      }
+    }
+  },
+  {
+    "item": "B07K91GV6N",
+    "result": {
+      "amazon": {
+        "facts_norag": {
+          "fields": {
+            "title": "AmazonBasics, Heavy Duty, Plastic Folder, Letter Size, 12 Pack",
+            "item_highlights": "Organize documents with ease in these durable, letter-sized folders.",
+            "bullets": [
+              "Durable plastic construction for long-lasting use.",
+              "12 folders in an assorted color pack.",
+              "Perfect for organizing letter-sized documents and papers.",
+              "Compact design with two pockets for easy access.",
+              "Ideal for home, office, or school use."
+            ],
+            "description": "Organize your documents efficiently with the AmazonBasics Heavy Duty Plastic 2 Pocket Folder for Letter Size Paper. Durable plastic construction ensures these folders will last through frequent use. Each pack includes 12 folders in an assorted color, making it easy to differentiate between various documents. The compact design with two pockets provides easy access to your files. These folders are perfect for home, office, or school use, helping you stay organized and productive.",
+            "search_terms": "amazonbasics, heavy duty, plastic folder, letter size, 12 pack"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 9,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 40.89
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "AmazonBasics, Heavy Duty, Plastic Folder, Letter Size, 12 Pack",
+            "item_highlights": "Organize documents with ease in these durable, letter-sized folders.",
+            "bullets": [
+              "Durable plastic construction for long-lasting use.",
+              "12 folders in an assorted color pack.",
+              "Perfect for organizing letter-sized documents and papers.",
+              "Compact design with two pockets for easy access.",
+              "Ideal for home, office, or school use."
+            ],
+            "description": "Organize your documents efficiently with the AmazonBasics Heavy Duty Plastic 2 Pocket Folder for Letter Size Paper. Durable plastic construction ensures these folders will last through frequent use. Each pack includes 12 folders in an assorted color, making it easy to differentiate between various documents. The compact design with two pockets provides easy access to your files. These folders are perfect for home, office, or school use, helping you stay organized and productive.",
+            "search_terms": "amazonbasics, heavy duty, plastic folder, letter size, 12 pack"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 9,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 41.0
+        },
+        "full": {
+          "fields": {
+            "title": "AmazonBasics, Heavy Duty, Plastic Folder, Letter Size, 12 Pack",
+            "item_highlights": "Organize documents with ease in these durable, letter-sized folders.",
+            "bullets": [
+              "Durable plastic construction for long-lasting use.",
+              "12 folders in an assorted color pack.",
+              "Perfect for organizing letter-sized documents and papers.",
+              "Compact design with two pockets for easy access.",
+              "Ideal for home, office, or school use."
+            ],
+            "description": "Organize your documents efficiently with the AmazonBasics Heavy Duty Plastic 2 Pocket Folder for Letter Size Paper. Durable plastic construction ensures these folders will last through frequent use. Each pack includes 12 folders in an assorted color, making it easy to differentiate between various documents. The compact design with two pockets provides easy access to your files. These folders are perfect for home, office, or school use, helping you stay organized and productive.",
+            "search_terms": "amazonbasics, heavy duty, plastic folder, letter size, 12 pack"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 9,
+          "attribute_mentions": 9,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "walmart": {
+        "facts_norag": {
+          "fields": {
+            "title": "AmazonBasics Heavy Duty Folder, 2 Pocket Letter Size, Assorted Color Pack, 12 Piece Set, Paper Material",
+            "key_features": [
+              "2 Pocket Design",
+              "Letter Size Compatibility",
+              "Heavy Duty Construction",
+              "Assorted Color Options",
+              "12 Piece Pack"
+            ],
+            "description": "The AmazonBasics Heavy Duty Plastic 2 Pocket Folder for Letter Size Paper, Pack of 12, offers robust protection for important documents, making it easy to organize and store your paperwork efficiently. Ideal for organizing bills, receipts, and documents, it fits neatly on a desk or in a filing cabinet, keeping your workspace tidy and efficient. It comes in an assorted color palette, providing a visually appealing look, and is made from paper, ensuring it's lightweight and easy to handle. It measures 9.4 x 11.6 x 2.8 inches and weighs 1.90 pounds, making it compact and portable for easy filing and organization. This heavy-duty plastic folder is perfect for organizing letter-size paper, with two pockets for easy sorting and storage. It's durable and long-lasting, making it ideal for everyday use. Ideal for home and office use, it simplifies daily paperwork management. Its compact size and durable construction make it perfect for frequent use, ensuring your documents stay organized and protected throughout the day."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 5,
+          "statements": 7,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "seconds": 76.89
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "AmazonBasics Heavy Duty Folder, 2 Pocket Letter Size, Assorted Color Pack, 12 Piece Set, Paper Material",
+            "key_features": [
+              "2 Pocket Design",
+              "Letter Size Compatibility",
+              "Heavy Duty Construction",
+              "Assorted Color Options",
+              "12 Piece Pack"
+            ],
+            "description": "The AmazonBasics Heavy Duty Plastic 2 Pocket Folder for Letter Size Paper, Pack of 12, offers robust protection for important documents, making it easy to organize and store your paperwork efficiently. Ideal for organizing bills, receipts, and documents, it fits neatly on a desk or in a filing cabinet, keeping your workspace tidy and efficient. It comes in an assorted color palette, providing a visually appealing look, and is made from paper, ensuring it's lightweight and easy to handle. It measures 9.4 x 11.6 x 2.8 inches and weighs 1.90 pounds, making it compact and portable for easy filing and organization. This heavy-duty plastic folder is perfect for organizing letter-size paper, with two pockets for easy sorting and storage. It's durable and long-lasting, making it ideal for everyday use. Ideal for home and office use, it simplifies daily paperwork management. Its compact size and durable construction make it perfect for frequent use, ensuring your documents stay organized and protected throughout the day."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 5,
+          "statements": 7,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "seconds": 77.02
+        },
+        "full": {
+          "fields": {
+            "title": "AmazonBasics Heavy Duty Folder, 2 Pocket Letter Size, Assorted Color Pack, 12 Piece Set, Paper Material",
+            "key_features": [
+              "2 Pocket Design",
+              "Letter Size Compatibility",
+              "Heavy Duty Construction",
+              "Assorted Color Options",
+              "12 Piece Pack"
+            ],
+            "description": "The AmazonBasics Heavy Duty Plastic 2 Pocket Folder for Letter Size Paper, Pack of 12, offers robust protection for important documents, making it easy to organize and store your paperwork efficiently. Ideal for organizing bills, receipts, and documents, it fits neatly on a desk or in a filing cabinet, keeping your workspace tidy and efficient. It comes in an assorted color palette, providing a visually appealing look, and is made from paper, ensuring it's lightweight and easy to handle. It measures 9.4 x 11.6 x 2.8 inches and weighs 1.90 pounds, making it compact and portable for easy filing and organization. This heavy-duty plastic folder is perfect for organizing letter-size paper, with two pockets for easy sorting and storage. It's durable and long-lasting, making it ideal for everyday use. Ideal for home and office use, it simplifies daily paperwork management. Its compact size and durable construction make it perfect for frequent use, ensuring your documents stay organized and protected throughout the day."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 5,
+          "statements": 7,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "custom_shop": {
+        "facts_norag": {
+          "fields": {
+            "title": "AmazonBasics Heavy Duty Folder, 2 Pocket Letter Size",
+            "short_description": "12 heavy duty plastic folders for letter size paper, perfect for organizing documents.",
+            "description": "Organize your documents with ease using the AmazonBasics Heavy Duty Plastic 2 Pocket Folder. These folders are designed to hold letter size paper and come in an assorted color pack, making them a stylish addition to any office or home. With 12 folders in total, you'll have plenty of space to keep your documents well-organized. The durable plastic construction ensures these folders will last through daily use, making them a reliable choice for any workspace."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 8,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 20.22
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "AmazonBasics Heavy Duty Folder, 2 Pocket Letter Size",
+            "short_description": "12 heavy duty plastic folders for letter size paper, perfect for organizing documents.",
+            "description": "Organize your documents with ease using the AmazonBasics Heavy Duty Plastic 2 Pocket Folder. These folders are designed to hold letter size paper and come in an assorted color pack, making them a stylish addition to any office or home. With 12 folders in total, you'll have plenty of space to keep your documents well-organized. The durable plastic construction ensures these folders will last through daily use, making them a reliable choice for any workspace."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 8,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 20.31
+        },
+        "full": {
+          "fields": {
+            "title": "AmazonBasics Heavy Duty Folder, 2 Pocket Letter Size",
+            "short_description": "12 heavy duty plastic folders for letter size paper, perfect for organizing documents.",
+            "description": "Organize your documents with ease using the AmazonBasics Heavy Duty Plastic 2 Pocket Folder. These folders are designed to hold letter size paper and come in an assorted color pack, making them a stylish addition to any office or home. With 12 folders in total, you'll have plenty of space to keep your documents well-organized. The durable plastic construction ensures these folders will last through daily use, making them a reliable choice for any workspace."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 3,
+          "attribute_mentions": 8,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "_consistency": {
+        "facts_norag": true,
+        "full": true
+      }
+    }
+  },
+  {
+    "item": "B07Q2GDZY8",
+    "result": {
+      "amazon": {
+        "facts_norag": {
+          "fields": {
+            "title": "AmazonBasics Commercial Carpet, 4x8 Beige Mat, Rubber Backed",
+            "item_highlights": "Ideal for commercial spaces, easy to clean and maintain.",
+            "bullets": [
+              "4x8 Beige Cut-Pile Polypropylene Mat",
+              "Rubber backing for durability and stability",
+              "Vinyl-backed for added protection and longevity",
+              "Perfect for commercial areas like offices, schools, and retail spaces",
+              "Easy to clean and maintain for busy environments"
+            ],
+            "description": "The AmazonBasics Commercial Carpet Mat, 4x8 Beige, is designed for use in commercial settings such as offices, schools, and retail spaces. Featuring a rubber backing and vinyl construction, this mat offers durability and stability. Its cut-pile polypropylene material ensures easy cleaning and maintenance, making it ideal for high-traffic areas. The mat is perfect for enhancing the appearance and functionality of any commercial space.",
+            "search_terms": "commercial carpet mat, 4x8 beige, rubber backed mat, vinyl backed mat, office carpet, school mat, retail mat"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 2,
+          "statements": 9,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "seconds": 39.94
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "AmazonBasics Commercial Carpet, 4x8 Beige Mat, Rubber Backed",
+            "item_highlights": "Ideal for commercial spaces, easy to clean and maintain.",
+            "bullets": [
+              "4x8 Beige Cut-Pile Polypropylene Mat",
+              "Rubber backing for durability and stability",
+              "Vinyl-backed for added protection and longevity",
+              "Perfect for commercial areas like offices, schools, and retail spaces",
+              "Easy to clean and maintain for busy environments"
+            ],
+            "description": "The AmazonBasics Commercial Carpet Mat, 4x8 Beige, is designed for use in commercial settings such as offices, schools, and retail spaces. Featuring a rubber backing and vinyl construction, this mat offers durability and stability. Its cut-pile polypropylene material ensures easy cleaning and maintenance, making it ideal for high-traffic areas. The mat is perfect for enhancing the appearance and functionality of any commercial space.",
+            "search_terms": "commercial carpet mat, 4x8 beige, rubber backed mat, vinyl backed mat, office carpet, school mat, retail mat"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 2,
+          "statements": 9,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "seconds": 40.07
+        },
+        "full": {
+          "fields": {
+            "title": "AmazonBasics Commercial Carpet, 4x8 Beige Mat, Rubber Backed",
+            "item_highlights": "Ideal for commercial spaces, easy to clean and maintain.",
+            "bullets": [
+              "4x8 Beige Cut-Pile Polypropylene Mat",
+              "Rubber backing for durability and stability",
+              "Vinyl-backed for added protection and longevity",
+              "Perfect for commercial areas like offices, schools, and retail spaces",
+              "Easy to clean and maintain for busy environments"
+            ],
+            "description": "The AmazonBasics Commercial Carpet Mat, 4x8 Beige, is designed for use in commercial settings such as offices, schools, and retail spaces. Featuring a rubber backing and vinyl construction, this mat offers durability and stability. Its cut-pile polypropylene material ensures easy cleaning and maintenance, making it ideal for high-traffic areas. The mat is perfect for enhancing the appearance and functionality of any commercial space.",
+            "search_terms": "commercial carpet mat, 4x8 beige, rubber backed mat, vinyl backed mat, office carpet, school mat, retail mat"
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 2,
+          "statements": 9,
+          "attribute_mentions": 11,
+          "attribute_conflicts": 0,
+          "score": 90,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "walmart": {
+        "facts_norag": {
+          "fields": {
+            "title": "AmazonBasics Commercial Carpet Mat",
+            "key_features": [
+              "Rubber backing for durability",
+              "4x8 size for large areas",
+              "Beige color for versatile settings",
+              "Polypropylene cut-pile construction",
+              "Vinyl backing ensures longevity"
+            ],
+            "description": "The AmazonBasics Cut-Pile Polypropylene Commercial Carpet Vinyl-Backed Mat is a durable 4x8 Beige mat ideal for commercial spaces, providing easy cleaning and slip resistance. Ideal for offices, it provides a durable and easy-to-clean solution under desks or in break rooms, enhancing the professional appearance of any commercial space. It features a rubber backing for durability and easy installation, and its beige color provides a neutral look suitable for various commercial settings. It measures 96.0 x 48.0 inches, suitable for small to medium-sized commercial spaces, and weighs 22.00 pounds, making it manageable for easy installation. Ideal for high-traffic areas, it provides durable and easy-to-clean coverage, making it perfect for busy commercial spaces. This mat is perfect for daily use in busy offices, where it can be easily cleaned and maintained, enhancing the professional look of the workspace. Its rubber backing ensures it stays firmly in place, even under the weight of frequent foot traffic. The neutral beige color blends well with most office decor, making it a versatile choice for various commercial environments. The manageable weight and size make it easy to install and relocate as needed."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 7,
+          "attribute_mentions": 9,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 73.93
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "AmazonBasics Commercial Carpet Mat",
+            "key_features": [
+              "Rubber backing for durability",
+              "4x8 size for large areas",
+              "Beige color for versatile settings",
+              "Polypropylene cut-pile construction",
+              "Vinyl backing ensures longevity"
+            ],
+            "description": "The AmazonBasics Cut-Pile Polypropylene Commercial Carpet Vinyl-Backed Mat is a durable 4x8 Beige mat ideal for commercial spaces, providing easy cleaning and slip resistance. Ideal for offices, it provides a durable and easy-to-clean solution under desks or in break rooms, enhancing the professional appearance of any commercial space. It features a rubber backing for durability and easy installation, and its beige color provides a neutral look suitable for various commercial settings. It measures 96.0 x 48.0 inches, suitable for small to medium-sized commercial spaces, and weighs 22.00 pounds, making it manageable for easy installation. Ideal for high-traffic areas, it provides durable and easy-to-clean coverage, making it perfect for busy commercial spaces. This mat is perfect for daily use in busy offices, where it can be easily cleaned and maintained, enhancing the professional look of the workspace. Its rubber backing ensures it stays firmly in place, even under the weight of frequent foot traffic. The neutral beige color blends well with most office decor, making it a versatile choice for various commercial environments. The manageable weight and size make it easy to install and relocate as needed."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 7,
+          "attribute_mentions": 9,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "seconds": 74.05
+        },
+        "full": {
+          "fields": {
+            "title": "AmazonBasics Commercial Carpet Mat",
+            "key_features": [
+              "Rubber backing for durability",
+              "4x8 size for large areas",
+              "Beige color for versatile settings",
+              "Polypropylene cut-pile construction",
+              "Vinyl backing ensures longevity"
+            ],
+            "description": "The AmazonBasics Cut-Pile Polypropylene Commercial Carpet Vinyl-Backed Mat is a durable 4x8 Beige mat ideal for commercial spaces, providing easy cleaning and slip resistance. Ideal for offices, it provides a durable and easy-to-clean solution under desks or in break rooms, enhancing the professional appearance of any commercial space. It features a rubber backing for durability and easy installation, and its beige color provides a neutral look suitable for various commercial settings. It measures 96.0 x 48.0 inches, suitable for small to medium-sized commercial spaces, and weighs 22.00 pounds, making it manageable for easy installation. Ideal for high-traffic areas, it provides durable and easy-to-clean coverage, making it perfect for busy commercial spaces. This mat is perfect for daily use in busy offices, where it can be easily cleaned and maintained, enhancing the professional look of the workspace. Its rubber backing ensures it stays firmly in place, even under the weight of frequent foot traffic. The neutral beige color blends well with most office decor, making it a versatile choice for various commercial environments. The manageable weight and size make it easy to install and relocate as needed."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 0,
+          "statements": 7,
+          "attribute_mentions": 9,
+          "attribute_conflicts": 0,
+          "score": 100,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "custom_shop": {
+        "facts_norag": {
+          "fields": {
+            "title": "AmazonBasics Commercial Carpet, 4x8 Beige Mat",
+            "short_description": "Beige rubber-backed vinyl mat for commercial use, perfect for entryways or high-traffic areas.",
+            "description": "Enhance your commercial space with the AmazonBasics Cut-Pile Polypropylene Commercial Carpet Vinyl-Backed Mat. This 4x8 Beige mat is designed for durability and ease of maintenance, making it ideal for entryways, hallways, or any high-traffic area. The rubber-backed vinyl ensures a secure grip, preventing slips and providing long-lasting performance. With its beige color, this mat seamlessly blends into various environments, adding a touch of warmth and sophistication to your space. Ideal for businesses looking to maintain a clean and professional appearance."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 3,
+          "attribute_mentions": 8,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "seconds": 29.63
+        },
+        "facts_rag": {
+          "fields": {
+            "title": "AmazonBasics Commercial Carpet, 4x8 Beige Mat",
+            "short_description": "Beige rubber-backed vinyl mat for commercial use, perfect for entryways or high-traffic areas.",
+            "description": "Enhance your commercial space with the AmazonBasics Cut-Pile Polypropylene Commercial Carpet Vinyl-Backed Mat. This 4x8 Beige mat is designed for durability and ease of maintenance, making it ideal for entryways, hallways, or any high-traffic area. The rubber-backed vinyl ensures a secure grip, preventing slips and providing long-lasting performance. With its beige color, this mat seamlessly blends into various environments, adding a touch of warmth and sophistication to your space. Ideal for businesses looking to maintain a clean and professional appearance."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 3,
+          "attribute_mentions": 8,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "seconds": 29.72
+        },
+        "full": {
+          "fields": {
+            "title": "AmazonBasics Commercial Carpet, 4x8 Beige Mat",
+            "short_description": "Beige rubber-backed vinyl mat for commercial use, perfect for entryways or high-traffic areas.",
+            "description": "Enhance your commercial space with the AmazonBasics Cut-Pile Polypropylene Commercial Carpet Vinyl-Backed Mat. This 4x8 Beige mat is designed for durability and ease of maintenance, making it ideal for entryways, hallways, or any high-traffic area. The rubber-backed vinyl ensures a secure grip, preventing slips and providing long-lasting performance. With its beige color, this mat seamlessly blends into various environments, adding a touch of warmth and sophistication to your space. Ideal for businesses looking to maintain a clean and professional appearance."
+          },
+          "rule_pass": true,
+          "must_fix_free": true,
+          "unsupported": 1,
+          "statements": 3,
+          "attribute_mentions": 8,
+          "attribute_conflicts": 0,
+          "score": 95,
+          "attempts": 0,
+          "status": "passed",
+          "seconds": 0.0
+        }
+      },
+      "_consistency": {
+        "facts_norag": true,
+        "full": true
+      }
+    }
+  }
+]

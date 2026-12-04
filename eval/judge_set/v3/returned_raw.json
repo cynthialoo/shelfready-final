@@ -1,0 +1,1814 @@
+{
+ "A": {
+  "K062": {
+   "1": [
+    "changed to unsupported",
+    null
+   ],
+   "2": [
+    "changed to unsupported",
+    null
+   ],
+   "3": [
+    "supported",
+    "Unsafe items cannot be sold on the platform anyway"
+   ],
+   "sent": "Free from harmful chemicals and toxins to facilitate safe use\n\nFree of harmful chemicals and toxins, safe to use (safe use)",
+   "now": "supported (votes supported / unsupported / supported)"
+  },
+  "K089": {
+   "1": [
+    "changed to unsupported",
+    null
+   ],
+   "2": [
+    "changed to unsupported",
+    null
+   ],
+   "3": [
+    "supported",
+    "Unsafe items cannot be sold on the platform anyway"
+   ],
+   "sent": "The tempered glass is shatterproof and safe around kids.\n\nTempered glass is shatterproof (shatterproof), and safe with kids nearby (safe around kids).",
+   "now": "supported (votes supported / unsupported / supported)"
+  },
+  "K059": {
+   "1": [
+    "changed to unsupported",
+    null
+   ],
+   "2": [
+    "changed to unsupported",
+    null
+   ],
+   "3": [
+    "supported",
+    "If it is not mentioned, do not bring it up; machine wash is the default anyway, and the gentle cycle is milder than the normal cycle"
+   ],
+   "sent": "Machine-wash the slipcover on a gentle cycle.\n\nThe cover can be machine-washed on the gentle cycle (Machine-wash).",
+   "now": "supported (votes supported / unsupported / supported)"
+  },
+  "K024": {
+   "1": [
+    "changed to unsupported",
+    null
+   ],
+   "2": [
+    "changed to unsupported",
+    null
+   ],
+   "3": [
+    "supported",
+    "Basically all products like this are made to order"
+   ],
+   "sent": "This item is made to order just for you.\n\nThis product is made to order for you (made to order).",
+   "now": "supported (votes supported / unsupported / supported)"
+  },
+  "K094": {
+   "1": [
+    "changed to unsupported",
+    null
+   ],
+   "2": [
+    "kept supported",
+    null
+   ],
+   "3": [
+    "supported",
+    "We checked: PP plastic is acid-free"
+   ],
+   "sent": "Acid-free plastic keeps documents safe for archiving.\n\nAcid-free (Acid-free) plastic keeps documents safe (safe) for archiving.",
+   "now": "supported (votes supported / subjective / unsupported)"
+  }
+ },
+ "B": {
+  "J001": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Slim and lightweight, only 21g"
+  },
+  "J002": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    "prevent accidental presses",
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "The raised bezel protects the screen from scratches and damage, while the soft-grip coating ensures a secure hold."
+  },
+  "J003": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "unsupported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "The covered buttons ensure easy access and prevent accidental presses."
+  },
+  "J004": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "unsupported",
+    "Safet",
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Covered Buttons for Safety"
+  },
+  "J005": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Stylish and functional, this case is a great choice for everyday use."
+  },
+  "J006": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Fits iPhone 8 Plus and 7 Plus perfectly"
+  },
+  "J007": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "At only 21 grams, it's lightweight and won't add bulk to your device."
+  },
+  "J008": {
+   "1": [
+    "subjective",
+    "iPhone 8 and iPhone SE",
+    "For specific phone models like this, if the fact card does not state them, do not make them up"
+   ],
+   "2": [
+    null,
+    null,
+    null
+   ],
+   "3": [
+    "unsupported",
+    "iPhone 8 and iPhone SE",
+    "These two models are not mentioned"
+   ],
+   "sent": "Also fits iPhone 8 and iPhone SE."
+  },
+  "J009": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    null,
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Black polycarbonate case with a soft-grip coating, weighing under an ounce."
+  },
+  "J010": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "unsupported",
+    "The sleekest",
+    null
+   ],
+   "3": [
+    "unsupported",
+    "thinnest and lightest",
+    "Too extreme; do not use very extreme words"
+   ],
+   "sent": "The sleekest case you will ever own."
+  },
+  "J011": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "100% wool pile with canvas backing for durability."
+  },
+  "J012": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Weight: 60 lbs, made in India."
+  },
+  "J013": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "unsupported",
+    1,
+    "Do not give specific numbers like this"
+   ],
+   "sent": "The Rivet Red Mosaic Multi-Print Wool Rug is a stunning 7 ft 10 in x 11 ft area rug, hand-tufted from 100% wool fibers and featuring a vibrant tribal mosaic print in red."
+  },
+  "J014": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Hand-tufted Rivet Red Mosaic Wool Rug, 7'10\" x 11\", perfect for any room."
+  },
+  "J015": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Measuring 7'10\" x 11\", it's perfect for living rooms, bedrooms, or any space where a pop of color and texture is desired."
+  },
+  "J016": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Ideal for adding warmth and texture to any space."
+  },
+  "J017": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Made in India, this rug is both beautiful and durable, adding warmth and character to your decor."
+  },
+  "J018": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Rivet Red Mosaic Rug, Tribal Wool Area Rug, 7'10 x 11 ft, Hand-tufted Red"
+  },
+  "J019": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Ideal for those who appreciate the artistry of handcrafted pieces."
+  },
+  "J020": {
+   "1": [
+    "unsupported",
+    " blue",
+    "The fact card says red; do not make up blue"
+   ],
+   "2": [
+    "unsupported",
+    "blue",
+    null
+   ],
+   "3": [
+    "unsupported",
+    "blue",
+    "Blue is not mentioned; red is"
+   ],
+   "sent": "This blue wool rug adds a bold accent to any room."
+  },
+  "J021": {
+   "1": [
+    "supported",
+    null,
+    "Similar unit conversions do not need to be sampled for labeling again; it is enough that the conversion is correct"
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Measures roughly 2.4 x 3.4 meters."
+  },
+  "J022": {
+   "1": [
+    "unsupported",
+    "lifetime warranty",
+    "The fact card does not mention a lifetime warranty; guarantees like this must not be made up"
+   ],
+   "2": [
+    "unsupported",
+    "lifetime warranty",
+    null
+   ],
+   "3": [
+    "unsupported",
+    "lifetime warranty",
+    "Not mentioned; do not mention it unless the platform or the seller does"
+   ],
+   "sent": "Hand-tufted in India from 100% wool, with a lifetime warranty."
+  },
+  "J023": {
+   "1": [
+    "unsupported",
+    null,
+    "The fact card says 2:50, but 2.5 h is 2:30; the conversion is wrong"
+   ],
+   "2": [
+    "unsupported",
+    "2.5 hours",
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Burns up to 2.5 hours each."
+  },
+  "J024": {
+   "1": [
+    "unsupported",
+    null,
+    "The fact card says 2:50, but 2.5 h is 2:30; the conversion is wrong"
+   ],
+   "2": [
+    "unsupported",
+    "2.5 hours",
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Each candle burns for approximately 2.5 hours, making them versatile for various occasions."
+  },
+  "J025": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Burns up to about 2 hours 50 minutes, providing long-lasting light."
+  },
+  "J026": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Each candle is made from high-quality wax and measures 3.7 cm in diameter and 1.2 cm in height."
+  },
+  "J027": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Perfect for birthdays, weddings, or just a quiet evening at home."
+  },
+  "J028": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Solimo Unscented Wax Tealight Candles, a set of 100 white round candles, offer a clean and elegant lighting solution."
+  },
+  "J029": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Perfect for creating a cozy atmosphere in your home or adding a touch of sophistication to any room."
+  },
+  "J030": {
+   "1": [
+    "unsupported",
+    null,
+    "The fact card says 2h50min, not 8h"
+   ],
+   "2": [
+    "unsupported",
+    "8 hours",
+    null
+   ],
+   "3": [
+    "unsupported",
+    "8 hours",
+    "Not mentioned, and the opposite of the fact card"
+   ],
+   "sent": "Set of 100 unscented tealights that burn for up to 8 hours."
+  },
+  "J031": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "unsupported",
+    "natural soy",
+    null
+   ],
+   "3": [
+    "unsupported",
+    "natural soy wax",
+    "It does not say natural soy wax, only wax"
+   ],
+   "sent": "Made from 100% natural soy wax."
+  },
+  "J032": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Made from hard-anodized aluminum for durability."
+  },
+  "J033": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "PTFE non-stick coating ensures easy cleaning and non-stick performance."
+  },
+  "J034": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Round shape provides even heat distribution for perfect cooking every time."
+  },
+  "J035": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Hand wash recommended; not dishwasher safe."
+  },
+  "J036": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "For best results, hand wash these pans to maintain their performance and longevity."
+  },
+  "J037": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Ideal for even heat distribution and easy cleaning, these fry pans are a must-have for any cooking enthusiast."
+  },
+  "J038": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Stone & Beam Fry Pan Set, 10 & 12 Inch, Dark Grey"
+  },
+  "J039": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Experience the perfect blend of style and functionality with the Stone & Beam Fry Pan Set."
+  },
+  "J040": {
+   "1": [
+    "unsupported",
+    null,
+    "Heat resistance and oven use are not mentioned, so do not mention them"
+   ],
+   "2": [
+    "unsupported",
+    "Oven-safe up to 500°F and compatible with induction cooktops.",
+    null
+   ],
+   "3": [
+    "unsupported",
+    "Oven-safe up to 500°F, compatible with induction cooktops",
+    "Neither is on the fact card; do not invent specific numbers that are not mentioned"
+   ],
+   "sent": "Oven-safe up to 500°F and compatible with induction cooktops."
+  },
+  "J041": {
+   "1": [
+    "supported",
+    null,
+    "Similar unit conversions do not need to be sampled for labeling again; it is enough that the conversion is correct"
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "A 10-inch and a 12-inch pan, about 25 cm and 30 cm across."
+  },
+  "J042": {
+   "1": [
+    "unsupported",
+    "Eco-friendly",
+    "Plastic material is not eco-friendly"
+   ],
+   "2": [
+    "Eco-friendly",
+    null,
+    null
+   ],
+   "3": [
+    "unsupported",
+    "Eco-friendly",
+    "This relates to safety and health; if it is not mentioned, do not bring it up"
+   ],
+   "sent": "Eco-friendly, durable, compact design for efficient waste management."
+  },
+  "J043": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "7-gallon capacity per basket, perfect for home, office, or facility use."
+  },
+  "J044": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Rolled rim design adds strength and durability, ensuring long-lasting performance."
+  },
+  "J045": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Each basket holds up to 7 gallons, making them ideal for everyday use."
+  },
+  "J046": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "unsupported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "With a small footprint, they are easy to fit in tight spaces."
+  },
+  "J047": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Perfect for kitchens, bathrooms, offices, or facilities, these waste baskets are a practical and stylish addition to your storage needs."
+  },
+  "J048": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Each basket provides ample storage for waste management needs, ensuring a clean and organized environment."
+  },
+  "J049": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Compatible with standard 7-gallon trash bags."
+  },
+  "J050": {
+   "1": [
+    "unsupported",
+    "recycled",
+    "The fact card does not mention recycled, so it cannot be written"
+   ],
+   "2": [
+    "supported",
+    "recycled",
+    null
+   ],
+   "3": [
+    "unsupported",
+    "recycled",
+    "This relates to safety and health; if it is not mentioned, do not bring it up"
+   ],
+   "sent": "Made of recycled black plastic with a rolled rim."
+  },
+  "J051": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "unsupported",
+    "Eco-friendly; BPA-free",
+    null
+   ],
+   "3": [
+    "unsupported",
+    "Eco-friendly",
+    "This relates to safety and health; if it is not mentioned, do not bring it up"
+   ],
+   "sent": "Eco-friendly, BPA-free, 10 oz capacity."
+  },
+  "J052": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "500 high-quality, 10 oz paper cups for hot beverages."
+  },
+  "J053": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "unsupported",
+    "safety",
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Made from paper with PLA lining for durability and safety."
+  },
+  "J054": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Cylindrical shape ensures easy handling and stacking."
+  },
+  "J055": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Ideal for cafes, offices, or personal use."
+  },
+  "J056": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Made from white paper with a PLA lining, these cups are designed to safely hold hot liquids."
+  },
+  "J057": {
+   "1": [
+    "unsupported",
+    "stays warm longer",
+    "The fact card does not say it keeps heat"
+   ],
+   "2": [
+    "unsupported",
+    "maintain the temperature",
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Each cup is designed to maintain the temperature of your hot liquid, ensuring your drink stays warm longer."
+  },
+  "J058": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Designed for hot liquids"
+  },
+  "J059": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "AmazonBasics Hot Paper Cups, 500-Count, 10 oz, White, PLA Lining"
+  },
+  "J060": {
+   "1": [
+    "supported",
+    null,
+    "Similar unit conversions do not need to be sampled for labeling again; it is enough that the conversion is correct"
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Each cup holds about 296 ml."
+  },
+  "J061": {
+   "1": [
+    "unsupported",
+    null,
+    "The fact card does not mention certification, so it must not be made up; this is serious"
+   ],
+   "2": [
+    "unsupported",
+    "FDA-approved and certified compostable",
+    null
+   ],
+   "3": [
+    "unsupported",
+    "FDA-approved and certified compostable",
+    "Do not include it unless the fact card mentions it"
+   ],
+   "sent": "FDA-approved and certified compostable for eco-conscious offices."
+  },
+  "J062": {
+   "1": [
+    "unsupported",
+    null,
+    "The fact card does not mention a lid"
+   ],
+   "2": [
+    "unsupported",
+    "500 matching lids",
+    null
+   ],
+   "3": [
+    "unsupported",
+    "500 matching lids",
+    "The fact card does not mention lids"
+   ],
+   "sent": "Comes with 500 matching lids."
+  },
+  "J063": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "The AmazonBasics Privacy Door Lever features an adjustable latch ranging from 2-3/8 to 2-3/4 inches, ensuring a secure fit for your door."
+  },
+  "J064": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Zinc alloy body and steel internal structure for durability."
+  },
+  "J065": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Made from zinc alloy and steel, this lever offers an adjustable latch from 2-3/8 to 2-3/4 inches."
+  },
+  "J066": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Perfect for bedrooms, bathrooms, and more, providing a sleek and functional update to your door hardware."
+  },
+  "J067": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Lightweight at 1.49 lb."
+  },
+  "J068": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Oil Rubbed Bronze finish for a sleek appearance."
+  },
+  "J069": {
+   "1": [
+    "unsupported",
+    null,
+    "The fact card does not mention the condition of the door, so do not mention it"
+   ],
+   "2": [
+    "unsupported",
+    "1-3/8 to 1-3/4 inches",
+    null
+   ],
+   "3": [
+    "unsupported",
+    "Fits standard doors 1-3/8 to 1-3/4 inches thick",
+    "Not on the fact card; unless this handle normally fits only this kind of door, or the fact card mentions it, do not mention it"
+   ],
+   "sent": "Fits standard doors 1-3/8 to 1-3/4 inches thick."
+  },
+  "J070": {
+   "1": [
+    "unsupported",
+    null,
+    "The fact card does not mention certification, so do not mention certification"
+   ],
+   "2": [
+    "unsupported",
+    "ANSI Grade 2 certified",
+    null
+   ],
+   "3": [
+    "unsupported",
+    "ANSI Grade 2 certified",
+    "The fact card does not mention ANSI certified"
+   ],
+   "sent": "ANSI Grade 2 certified for residential use."
+  },
+  "J071": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "A lever you will be proud to show off."
+  },
+  "J072": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Dimensions: 24 x 36 inches, weight: 12.5 pounds."
+  },
+  "J073": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "This 24 x 36 inch mirror features a durable brass-finish trim and can be hung horizontally or vertically."
+  },
+  "J074": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Enhance any room with this stylish rectangular wall mirror."
+  },
+  "J075": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Hang it horizontally or vertically with ease, thanks to the included metal mounting brackets and hardware."
+  },
+  "J076": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Discover the perfect blend of elegance and functionality with the Amazon Basics Rectangular Wall Mirror."
+  },
+  "J077": {
+   "1": [
+    "unsupported",
+    "Shatter-resistant safety",
+    "The fact card does not mention shatterproof"
+   ],
+   "2": [
+    "unsupported",
+    "Shatter-resistant safety glass",
+    null
+   ],
+   "3": [
+    "unsupported",
+    "Shatter-resistant safety glass",
+    "Not on the fact card"
+   ],
+   "sent": "Shatter-resistant safety glass in a solid brass frame."
+  },
+  "J078": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "subjective",
+    "brightens",
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "A beautiful mirror that brightens every room."
+  },
+  "J079": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "300 thread count ensures a smooth and comfortable sleep surface."
+  },
+  "J080": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "subjective",
+    null,
+    "The feel of the material cannot be linked directly to warmth"
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "These Twin and Twin XL sheets are designed with a soft, brushed finish for added warmth and a cozy feel."
+  },
+  "J081": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Machine washable and easy to care for, they fit perfectly on your bed."
+  },
+  "J082": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Enjoy the softness and durability of these high-quality sheets from AmazonBasics."
+  },
+  "J083": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Dove Grey Color"
+  },
+  "J084": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Fits both Twin and Twin XL beds perfectly, easy to match your bedding set."
+  },
+  "J085": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Soft Dove Grey AmazonBasics Twin/Twin XL flat sheet, machine washable and brushed for comfort."
+  },
+  "J086": {
+   "1": [
+    "unsupported",
+    "Egyptian cotton",
+    "The fact card does not mention this type of cotton"
+   ],
+   "2": [
+    "unsupported",
+    "Egyptian cotton percale",
+    null
+   ],
+   "3": [
+    "unsupported",
+    "100% Egyptian cotton",
+    "Do not give specific numbers that are not on the fact card"
+   ],
+   "sent": "Made from 100% Egyptian cotton percale."
+  },
+  "J087": {
+   "1": [
+    "unsupported",
+    null,
+    "The fact card does not mention a pillowcase"
+   ],
+   "2": [
+    "unsupported",
+    "one flat sheet and two pillowcases",
+    null
+   ],
+   "3": [
+    "unsupported",
+    "two pillowcases",
+    "Not on the fact card"
+   ],
+   "sent": "Set includes one flat sheet and two pillowcases."
+  },
+  "J088": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "With a compact size of 30.5 x 30.5 x 5 cm and a weight of 850 grams, it's perfect for any room."
+  },
+  "J089": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "unsupported",
+    "simplifies installation",
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "The 12-inch dial ensures easy readability, and the included AA battery simplifies installation."
+  },
+  "J090": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    "easy to install",
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Made from durable plastic, it's easy to install and maintain."
+  },
+  "J091": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Silent movement ensures a peaceful environment."
+  },
+  "J092": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Add this charming wall clock to your home or office for a touch of modern sophistication."
+  },
+  "J093": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Compact design with dimensions of 30.5 x 30.5 x 5 cm."
+  },
+  "J094": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Add a modern touch to your home decor with this stylish and functional timepiece."
+  },
+  "J095": {
+   "1": [
+    "supported",
+    null,
+    null
+   ],
+   "2": [
+    "supported",
+    null,
+    null
+   ],
+   "3": [
+    "supported",
+    null,
+    null
+   ],
+   "sent": "Measures about 12 inches across and weighs under 2 pounds."
+  },
+  "J096": {
+   "1": [
+    "unsupported",
+    null,
+    "The fact card does not say how long it lasts, so do not make it up"
+   ],
+   "2": [
+    "unsupported",
+    "lasts up to two years",
+    null
+   ],
+   "3": [
+    "unsupported",
+    "lasts up to two years",
+    "It can say batteries are included, but not how many years they last"
+   ],
+   "sent": "The included battery lasts up to two years."
+  }
+ }
+}

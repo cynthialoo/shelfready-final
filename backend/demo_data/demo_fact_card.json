@@ -1,0 +1,21 @@
+{
+  "product_name": {"value": "Insulated Stainless Steel Tumbler with Lid and Straw", "source": "photo", "confirmed": true},
+  "color": {"value": "Sage Green", "source": "photo", "confirmed": true},
+  "material": {"value": "Stainless Steel", "source": "photo", "confirmed": false, "note": "Read from the photo. Please confirm the material before it is used in copy."},
+  "shape": {"value": "Tapered cylinder with handle", "source": "photo", "confirmed": true},
+  "pattern": {"value": "Solid matte finish", "source": "photo", "confirmed": true},
+  "category": {"value": "Kitchen & Dining > Travel Mugs & Tumblers", "source": "inferred", "confirmed": false},
+  "target_audience": {"value": "Commuters, students and office workers", "source": "inferred", "confirmed": false},
+  "use_scenarios": {"value": "Car cup holder, office desk, gym", "source": "inferred", "confirmed": false},
+  "brand": {"value": "DemoBrand", "source": "sample", "confirmed": true},
+  "model": {"value": "DB-40", "source": "sample", "confirmed": true},
+  "dimensions": {"value": "4 x 4 x 12 in", "source": "sample", "confirmed": false},
+  "weight": {"value": "1.2 lb", "source": "sample", "confirmed": false},
+  "capacity": {"value": "40 oz", "source": "sample", "confirmed": false},
+  "key_features": [
+    {"text": "Double-wall vacuum insulation", "source": "photo", "confirmed": true},
+    {"text": "Leak-resistant lid with straw", "source": "photo", "confirmed": true},
+    {"text": "Fits most car cup holders", "source": "photo", "confirmed": false},
+    {"text": "Comfort-grip handle", "source": "photo", "confirmed": true}
+  ]
+}

@@ -1,0 +1,1388 @@
+[
+  {
+    "item": "B07LC8L9V5",
+    "leaf": "Beds",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.7056,
+        "centered_sim": -0.0033,
+        "jaccard3_mean": 0.0005,
+        "jaccard3_max": 0.0096,
+        "shared_3gram_share": 0.0208,
+        "generic_share": 0.8,
+        "rare_facts": 3,
+        "rare_visible_share": 0.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Amazon Brand - Solimo, Engineered Wood Single Bed, Caramel Mahogany Finish",
+          "item_highlights": "Sturdy engineered wood, elegant caramel finish.",
+          "bullets": [
+            "Engineered wood construction for durability and ease of setup.",
+            "Caramel Mahogany finish adds a warm, elegant touch to any bedroom.",
+            "Dimensions: 1150mm x 1030mm x 130mm, suitable for standard single mattresses.",
+            "Lightweight at 47kg, easy to move and assemble.",
+            "Ideal for modern bedrooms, enhancing any decor with its warm tones."
+          ],
+          "description": "The Amazon Brand - Solimo Antares Engineered Wood Single Bed features a Caramel Mahogany finish that brings warmth and elegance to your bedroom. Made from durable engineered wood, this bed is easy to set up and maintain. With dimensions of 1150mm x 1030mm x 130mm, it fits standard single mattresses. At 47kg, it's lightweight yet sturdy, making it a practical choice for any space. Perfect for modern bedrooms, this bed enhances any decor with its warm, caramel tones.",
+          "search_terms": "amazon brand solimo, engineered wood bed, caramel mahogany finish, sienna cherry, single bed"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.7068,
+        "centered_sim": -0.0024,
+        "jaccard3_mean": 0.0005,
+        "jaccard3_max": 0.0091,
+        "shared_3gram_share": 0.0187,
+        "generic_share": 0.6,
+        "rare_facts": 3,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Amazon Brand - Solimo, Engineered Wood Single Bed, Caramel Mahogany Finish",
+          "item_highlights": "Sturdy engineered wood, elegant caramel finish.",
+          "bullets": [
+            "Engineered wood construction for durability and ease of setup.",
+            "Sienna Cherry color adds a warm, elegant touch to any bedroom.",
+            "Dimensions: 1150.0 x 1030.0 x 130.0 millimeters, suitable for standard single mattresses.",
+            "Weight: 47000.00 grams, easy to move and assemble.",
+            "Ideal for modern bedrooms, enhancing any decor with its warm tones."
+          ],
+          "description": "The Amazon Brand - Solimo Antares Engineered Wood Single Bed features a Caramel Mahogany finish that brings warmth and elegance to your bedroom. Made from durable engineered wood, this bed is easy to set up and maintain. With dimensions of 1150mm x 1030mm x 130mm, it fits standard single mattresses. At 47kg, it's lightweight yet sturdy, making it a practical choice for any space. Perfect for modern bedrooms, this bed enhances any decor with its warm, caramel tones.",
+          "search_terms": "amazon brand solimo, engineered wood bed, caramel mahogany finish, sienna cherry, single bed"
+        }
+      }
+    }
+  },
+  {
+    "item": "B07B3XXD3P",
+    "leaf": "Bedroom Armoires",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.7576,
+        "centered_sim": -0.0054,
+        "jaccard3_mean": 0.0036,
+        "jaccard3_max": 0.0068,
+        "shared_3gram_share": 0.0303,
+        "generic_share": 0.2,
+        "rare_facts": 3,
+        "rare_visible_share": 0.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Vida Designs Corona Wardrobe, 3 Door Solid Pine, Distressed Waxed Pine",
+          "item_highlights": "Sturdy, distressed pine wardrobe for your bedroom.",
+          "bullets": [
+            "Crafted from solid pine wood for durability and strength.",
+            "3-door design offers ample storage space for your wardrobe essentials.",
+            "Distressed wax finish adds a rustic, vintage look to your room.",
+            "Dimensions: 50.0 x 150.0 x 178.0 cm, weight: 56.00 kg.",
+            "Perfect for bedrooms, providing both style and functionality."
+          ],
+          "description": "The Vida Designs Corona Wardrobe is a beautifully crafted 3-door wardrobe made from solid pine wood. Its distressed wax finish gives it a rustic, vintage look that adds character to any bedroom. With ample storage space, this wardrobe is perfect for organizing your wardrobe essentials. Dimensions: 50.0 x 150.0 x 178.0 cm, and it weighs 56.00 kg. It's a stylish and functional addition to your home.",
+          "search_terms": "vida designs wardrobe, 3 door wardrobe, solid pine wardrobe, distressed pine wardrobe, bedroom storage cabinet"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.7447,
+        "centered_sim": -0.0046,
+        "jaccard3_mean": 0.0032,
+        "jaccard3_max": 0.0068,
+        "shared_3gram_share": 0.02,
+        "generic_share": 0.2,
+        "rare_facts": 3,
+        "rare_visible_share": 0.333,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Vida Designs Corona Wardrobe, 3 Door Solid Pine, Distressed Waxed Pine",
+          "item_highlights": "Sturdy, distressed pine wardrobe for your bedroom.",
+          "bullets": [
+            "Vida Designs Corona Wardrobe - 3-door, solid pine wood, black",
+            "Dimensions: 50.0 x 150.0 x 178.0 cm, weight: 56.00 kg",
+            "3-door design offers ample storage space for your wardrobe essentials",
+            "Distressed wax finish adds a rustic, vintage look to your room",
+            "Perfect for bedrooms, providing both style and functionality"
+          ],
+          "description": "The Vida Designs Corona Wardrobe is a beautifully crafted 3-door wardrobe made from solid pine wood. Its distressed wax finish gives it a rustic, vintage look that adds character to any bedroom. With ample storage space, this wardrobe is perfect for organizing your wardrobe essentials. Dimensions: 50.0 x 150.0 x 178.0 cm, and it weighs 56.00 kg. It's a stylish and functional addition to your home.",
+          "search_terms": "vida designs wardrobe, 3 door wardrobe, solid pine wardrobe, distressed pine wardrobe, bedroom storage cabinet"
+        }
+      }
+    }
+  },
+  {
+    "item": "B0744P71Y9",
+    "leaf": "Tea Lights",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.8204,
+        "centered_sim": -0.0165,
+        "jaccard3_mean": 0.0026,
+        "jaccard3_max": 0.01,
+        "shared_3gram_share": 0.0556,
+        "generic_share": 0.6,
+        "rare_facts": 2,
+        "rare_visible_share": 0.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 6,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Amazon Brand Solimo Wax Tealight Candles, Set of 100 Unscented",
+          "item_highlights": "100 unscented white wax candles for home decor",
+          "bullets": [
+            "Set of 100 unscented wax tealight candles",
+            "White wax candles, 19.2 x 5.4 x 19.2 cm",
+            "Perfect for home decor and ambiance",
+            "Lead-free cotton wick for clean burn",
+            "Safe and smokeless, ideal for bedrooms and living rooms"
+          ],
+          "description": "Amazon Brand Solimo Wax Tealight Candles offer a clean and safe burn with their lead-free cotton wick. These 100 unscented white wax candles are perfect for enhancing the ambiance in your home. Each candle measures 19.2 x 5.4 x 19.2 cm and is ideal for use in bedrooms, living rooms, and other spaces where a soft, warm glow is desired. The set is easy to store and transport, making it a versatile addition to any home decor collection.",
+          "search_terms": "100 unscented wax candles, white wax tealights, home decor candles, lead-free cotton wick candles, ambiance candles"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.8091,
+        "centered_sim": -0.0142,
+        "jaccard3_mean": 0.0026,
+        "jaccard3_max": 0.0101,
+        "shared_3gram_share": 0.0568,
+        "generic_share": 0.6,
+        "rare_facts": 2,
+        "rare_visible_share": 0.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Amazon Brand Solimo Wax Tealight Candles, Set of 100 Unscented",
+          "item_highlights": "100 unscented white wax candles for home decor",
+          "bullets": [
+            "Amazon Brand - Solimo Set of 100 Unscented Wax Tealight Candles",
+            "Dimensions: 19.2 x 5.4 x 19.2 cm, Weight: 1.20 kg",
+            "Wax candles for a clean and safe burn",
+            "Ideal for bedrooms and living rooms",
+            "Perfect for home decor and ambiance"
+          ],
+          "description": "Amazon Brand - Solimo Wax Tealight Candles offer a clean and safe burn. These 100 unscented white wax candles are perfect for enhancing the ambiance in your home. Each candle measures 19.2 x 5.4 x 19.2 cm and is ideal for use in bedrooms, living rooms, and other spaces where a soft, warm glow is desired. The set is easy to store and transport, making it a versatile addition to any home decor collection.",
+          "search_terms": "100 unscented wax candles, white wax tealights, home decor candles, ambiance candles"
+        }
+      }
+    }
+  },
+  {
+    "item": "B084T7TZDG",
+    "leaf": "Chairs",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.7288,
+        "centered_sim": 0.0016,
+        "jaccard3_mean": 0.0,
+        "jaccard3_max": 0.0,
+        "shared_3gram_share": 0.0,
+        "generic_share": 0.6,
+        "rare_facts": 4,
+        "rare_visible_share": 0.75,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 2,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Stone & Beam Classic Wishbone Chair, Black Beech Dining Seat",
+          "item_highlights": "Elegant black beech dining chair, perfect for any table.",
+          "bullets": [
+            "Crafted from durable beech wood, this classic wishbone chair adds a touch of elegance to your dining space.",
+            "Dimensions: 22.8 x 22.4 x 28.8 inches, weight: 10.91 pounds.",
+            "Sturdy and comfortable, designed for long-lasting use in your home.",
+            "Perfect for formal dining rooms or casual family meals, this chair complements any decor.",
+            "Easy to clean and maintain, ensuring your chair stays looking great for years."
+          ],
+          "description": "The Stone & Beam Classic Wishbone Dining Chair is a timeless addition to any dining table. Made from high-quality beech wood, this chair features a classic wishbone design that is both elegant and comfortable. With a sleek black finish, it seamlessly blends into any dining room setting. The chair measures 22.8 x 22.4 x 28.8 inches and weighs 10.91 pounds, providing a sturdy and reliable seating option. Its durable construction ensures it will withstand daily use, making it perfect for both formal dining and casual family gatherings. Easy to clean and maintain, this chair will enhance the look and feel of your dining area for years to come.",
+          "search_terms": "stone & beam, classic wishbone chair, black beech, dining chair, 22.8 in x 22.4 in x 28.8 in, 10.91 lbs"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.7218,
+        "centered_sim": 0.0018,
+        "jaccard3_mean": 0.0,
+        "jaccard3_max": 0.0,
+        "shared_3gram_share": 0.0,
+        "generic_share": 1.0,
+        "rare_facts": 4,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 2,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Stone & Beam Classic Wishbone Chair, Black Beech Dining Seat",
+          "item_highlights": "Elegant black beech dining chair, perfect for any table.",
+          "bullets": [
+            "Stone & Beam Classic Wishbone Dining Chair, 22.8 x 22.4 x 28.8 inches, Black/Black",
+            "Crafted from durable beech wood, this chair features a timeless design.",
+            "Dimensions: 22.8 x 22.4 x 28.8 inches, weight: 10.91 pounds",
+            "Sturdy and comfortable, perfect for formal dining rooms or casual family meals",
+            "Elegant and versatile, this chair complements any decor"
+          ],
+          "description": "The Stone & Beam Classic Wishbone Dining Chair is a timeless addition to any dining table. Made from high-quality beech wood, this chair features a classic wishbone design that is both elegant and comfortable. With a sleek black finish, it seamlessly blends into any dining room setting. The chair measures 22.8 x 22.4 x 28.8 inches and weighs 10.91 pounds, providing a sturdy and reliable seating option. Its durable construction ensures it will withstand daily use, making it perfect for both formal dining and casual family gatherings. Easy to clean and maintain, this chair will enhance the look and feel of your dining area for years to come.",
+          "search_terms": "stone & beam, classic wishbone chair, black beech, dining chair, 22.8 in x 22.4 in x 28.8 in, 10.91 lbs"
+        }
+      }
+    }
+  },
+  {
+    "item": "B08F2G7JMZ",
+    "leaf": "Chairs",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.7663,
+        "centered_sim": 0.0059,
+        "jaccard3_mean": 0.0019,
+        "jaccard3_max": 0.0123,
+        "shared_3gram_share": 0.0706,
+        "generic_share": 0.4,
+        "rare_facts": 4,
+        "rare_visible_share": 0.5,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Rivet Julie Mid-Century Modern Dining Chair, Light Grey Textile",
+          "item_highlights": "Elevate your dining space with Mid-Century Modern charm.",
+          "bullets": [
+            "Mid-Century Modern design with elegant armrests.",
+            "Light Grey textile for a sophisticated look.",
+            "Dimensions: 24 in x 24 in x 32 in, 18.7 lbs.",
+            "Perfect for dining rooms, living rooms, or any accent area.",
+            "Sturdy construction for lasting comfort and style."
+          ],
+          "description": "Elevate your dining space with the Rivet Julie Mid-Century Modern Dining Room Accent Chair. Featuring a light grey textile upholstery and elegant armrests, this chair adds a touch of sophistication to any room. With dimensions of 24 in x 24 in x 32 in and a weight of 18.7 lbs, it is perfect for dining rooms, living rooms, or any accent area. The sturdy construction ensures lasting comfort and style, making it a valuable addition to your home decor.",
+          "search_terms": "mid century modern dining chair, light grey textile, accent chair, 32 inch high, rivet julie"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.77,
+        "centered_sim": 0.006,
+        "jaccard3_mean": 0.0018,
+        "jaccard3_max": 0.0118,
+        "shared_3gram_share": 0.0645,
+        "generic_share": 0.6,
+        "rare_facts": 4,
+        "rare_visible_share": 0.5,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Rivet Julie Mid-Century Modern Dining Chair, Light Grey Textile",
+          "item_highlights": "Elevate your dining space with Mid-Century Modern charm.",
+          "bullets": [
+            "Textile upholstery for a soft, comfortable seat.",
+            "Dimensions: 24 in x 24 in x 32 in, 18.7 lbs.",
+            "Mid-Century Modern design with elegant armrests.",
+            "Perfect for dining rooms, offering stylish comfort.",
+            "Sturdy construction for lasting comfort and style."
+          ],
+          "description": "Elevate your dining space with the Rivet Julie Mid-Century Modern Dining Room Accent Chair. Featuring a light grey textile upholstery and elegant armrests, this chair adds a touch of sophistication to any room. With dimensions of 24 in x 24 in x 32 in and a weight of 18.7 lbs, it is perfect for dining rooms, living rooms, or any accent area. The sturdy construction ensures lasting comfort and style, making it a valuable addition to your home decor.",
+          "search_terms": "mid century modern dining chair, light grey textile, accent chair, 32 inch high, rivet julie"
+        }
+      }
+    }
+  },
+  {
+    "item": "B07B4MD55M",
+    "leaf": "Recliners",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.7356,
+        "centered_sim": -0.0213,
+        "jaccard3_mean": 0.0012,
+        "jaccard3_max": 0.0065,
+        "shared_3gram_share": 0.0241,
+        "generic_share": 0.0,
+        "rare_facts": 2,
+        "rare_visible_share": 0.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Stone & Beam Traditional Leather Recliner, 30 Inch Wide, Driftwood Finish",
+          "item_highlights": "Traditional style leather recliner for relaxation",
+          "bullets": [
+            "30 inch wide seat for comfort",
+            "Driftwood finish with traditional design",
+            "Weight 88 pounds, sturdy construction",
+            "Dimensions: 33 x 44 x 39 inches",
+            "Ideal for home living rooms"
+          ],
+          "description": "Experience the warmth and comfort of the Stone & Beam Edmunds Traditional Leather Recliner. Designed with a 30 inch wide seat and a driftwood finish, this recliner offers a traditional style that fits any home decor. With a weight of 88 pounds and dimensions of 33 x 44 x 39 inches, it provides ample space for relaxation. Perfect for your living room, this recliner is a stylish addition to your home.",
+          "search_terms": "stone & beam leather recliner, traditional leather recliner, 30 inch wide recliner, driftwood finish recliner, stone & beam chair"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.7352,
+        "centered_sim": -0.0214,
+        "jaccard3_mean": 0.0011,
+        "jaccard3_max": 0.0061,
+        "shared_3gram_share": 0.0213,
+        "generic_share": 0.0,
+        "rare_facts": 2,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Stone & Beam Traditional Leather Recliner, 30 Inch Wide, Driftwood Finish",
+          "item_highlights": "Traditional style leather recliner for relaxation",
+          "bullets": [
+            "Dimensions: 33.0 x 44.0 x 39.0 inches",
+            "Weight: 88.00 pounds, sturdy construction",
+            "30-inch wide seat for comfort",
+            "Driftwood finish with traditional design",
+            "Ideal for home living rooms"
+          ],
+          "description": "Experience the warmth and comfort of the Stone & Beam Edmunds Traditional Leather Recliner. Designed with a 30 inch wide seat and a driftwood finish, this recliner offers a traditional style that fits any home decor. With a weight of 88 pounds and dimensions of 33 x 44 x 39 inches, it provides ample space for relaxation. Perfect for your living room, this recliner is a stylish addition to your home.",
+          "search_terms": "stone & beam leather recliner, traditional leather recliner, 30 inch wide recliner, driftwood finish recliner, stone & beam chair"
+        }
+      }
+    }
+  },
+  {
+    "item": "B073P648NH",
+    "leaf": "Wall Art",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.6761,
+        "centered_sim": 0.0067,
+        "jaccard3_mean": 0.001,
+        "jaccard3_max": 0.0105,
+        "shared_3gram_share": 0.0494,
+        "generic_share": 0.0,
+        "rare_facts": 3,
+        "rare_visible_share": 0.333,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Stone & Beam Modern Wall Art, 9-Piece Geometric Print, 48x48 Inches",
+          "item_highlights": "Elevate your space with modern geometric art.",
+          "bullets": [
+            "9-piece modern geometric print wall art mural",
+            "Crafted from durable wood, 48x48 inches",
+            "Multi-color design adds vibrant style to any room",
+            "Easy to hang, perfect for living rooms, bedrooms, or offices",
+            "Sturdy construction ensures lasting beauty"
+          ],
+          "description": "Enhance your home or office with the Stone & Beam Modern 9-Piece Geometric Print Wall Art Mural on Wood. This 48x48 inch multi-color design brings a contemporary touch to any space. Made from durable wood, this wall art is easy to hang and perfect for living rooms, bedrooms, or offices. Its modern geometric print adds vibrant style and lasting beauty to your walls.",
+          "search_terms": "modern wall art, geometric print, 48x48 inch, wooden mural, multi color"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.6733,
+        "centered_sim": 0.0068,
+        "jaccard3_mean": 0.0009,
+        "jaccard3_max": 0.0102,
+        "shared_3gram_share": 0.0455,
+        "generic_share": 0.2,
+        "rare_facts": 3,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Stone & Beam Modern Wall Art, 9-Piece Geometric Print, 48x48 Inches",
+          "item_highlights": "Elevate your space with modern geometric art.",
+          "bullets": [
+            "9-piece modern geometric print wall art mural",
+            "Dimensions: 48.0 x 0.5 x 48.0 inches",
+            "Weight: 26.00 pounds",
+            "Crafted from durable wood, 48x48 inches",
+            "Multi-color design adds vibrant style to any room"
+          ],
+          "description": "Enhance your home or office with the Stone & Beam Modern 9-Piece Geometric Print Wall Art Mural on Wood. This 48x48 inch multi-color design brings a contemporary touch to any space. Made from durable wood, this wall art is easy to hang and perfect for living rooms, bedrooms, or offices. Its modern geometric print adds vibrant style and lasting beauty to your walls.",
+          "search_terms": "modern wall art, geometric print, 48x48 inch, wooden mural, multi color"
+        }
+      }
+    }
+  },
+  {
+    "item": "B07SX8KYL3",
+    "leaf": "Flat Sheets",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.791,
+        "centered_sim": 0.0005,
+        "jaccard3_mean": 0.0055,
+        "jaccard3_max": 0.015,
+        "shared_3gram_share": 0.1098,
+        "generic_share": 0.2,
+        "rare_facts": 3,
+        "rare_visible_share": 0.333,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "AmazonBasics Ultra-Soft Flat Sheet, Dove Grey, Cotton Twin/Twin XL",
+          "item_highlights": "Breathable, easy to wash, soft cotton flat sheet.",
+          "bullets": [
+            "Made from 100% cotton for a soft, comfortable sleep.",
+            "Dove Grey color with a classic, understated look.",
+            "Breathable design keeps you cool and comfortable.",
+            "Easy to wash and care for, perfect for busy households.",
+            "Twin/Twin XL size, fits standard and extra-long twin beds."
+          ],
+          "description": "Experience the comfort of AmazonBasics' ultra-soft flat sheet in Dove Grey. Made from 100% cotton, this flat sheet is designed for a cozy and breathable sleep. Its easy-care properties make it perfect for busy households. The Twin/Twin XL size fits standard and extra-long twin beds, ensuring a good fit for your bedding setup. Enjoy the soft, comfortable feel of this flat sheet from AmazonBasics.",
+          "search_terms": "amazonbasics flat sheet, dove grey, cotton flat sheet, twin/twin xl, ultra soft flat sheet"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.7881,
+        "centered_sim": -0.0003,
+        "jaccard3_mean": 0.0042,
+        "jaccard3_max": 0.0121,
+        "shared_3gram_share": 0.0745,
+        "generic_share": 0.4,
+        "rare_facts": 3,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "AmazonBasics Ultra-Soft Flat Sheet, Dove Grey, Cotton Twin/Twin XL",
+          "item_highlights": "Breathable, easy to wash, soft cotton flat sheet.",
+          "bullets": [
+            "Dove Grey color with a classic, understated look.",
+            "100% Cotton for a soft, comfortable sleep.",
+            "Dimensions: 9.0 x 2.0 x 11.0 inches, fits standard and extra-long twin beds.",
+            "Weight: 0.85 pounds, easy to handle and store.",
+            "Breathable design keeps you cool and comfortable."
+          ],
+          "description": "Experience the comfort of AmazonBasics' ultra-soft flat sheet in Dove Grey. Made from 100% cotton, this flat sheet is designed for a cozy and breathable sleep. Its easy-care properties make it perfect for busy households. The Twin/Twin XL size fits standard and extra-long twin beds, ensuring a good fit for your bedding setup. Enjoy the soft, comfortable feel of this flat sheet from AmazonBasics.",
+          "search_terms": "amazonbasics flat sheet, dove grey, cotton flat sheet, twin/twin xl, ultra soft flat sheet"
+        }
+      }
+    }
+  },
+  {
+    "item": "B08GL2HM1Z",
+    "leaf": "Wall Clocks",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.789,
+        "centered_sim": -0.003,
+        "jaccard3_mean": 0.008,
+        "jaccard3_max": 0.03,
+        "shared_3gram_share": 0.0886,
+        "generic_share": 0.0,
+        "rare_facts": 3,
+        "rare_visible_share": 0.333,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Amazon Brand Solimo 12-Inch Wall Clock, Black Plastic Silent Movement",
+          "item_highlights": "Elegant black wall clock with silent movement.",
+          "bullets": [
+            "12-inch black wall clock with silent movement.",
+            "Made of durable plastic with a sleek black frame.",
+            "Dimensions: 305x305x50mm, weight: 850 grams.",
+            "Ideal for living rooms, kitchens, and offices.",
+            "Easy to install and maintain."
+          ],
+          "description": "The Amazon Brand Solimo 12-inch wall clock is a stylish addition to any home decor. With its sleek black frame and silent movement, this clock is perfect for those who appreciate a quiet and elegant timepiece. Measuring 305x305x50mm and weighing 850 grams, it fits seamlessly into various rooms. Ideal for living rooms, kitchens, and offices, this clock enhances the aesthetic of any space with its modern design.",
+          "search_terms": "12 inch wall clock, black wall clock, silent movement, plastic wall clock, home decor clock"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.7868,
+        "centered_sim": -0.0027,
+        "jaccard3_mean": 0.0076,
+        "jaccard3_max": 0.0278,
+        "shared_3gram_share": 0.0805,
+        "generic_share": 0.0,
+        "rare_facts": 3,
+        "rare_visible_share": 0.667,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Amazon Brand Solimo 12-Inch Wall Clock, Black Plastic Silent Movement",
+          "item_highlights": "Elegant black wall clock with silent movement.",
+          "bullets": [
+            "12-inch black wall clock with silent movement.",
+            "Dimensions: 305.0 x 305.0 x 50.0 mm, weight: 850.00 grams.",
+            "Made of durable plastic with a sleek black frame.",
+            "Ideal for living rooms, kitchens, and offices.",
+            "Easy to install and maintain."
+          ],
+          "description": "The Amazon Brand Solimo 12-inch wall clock is a stylish addition to any home decor. With its sleek black frame and silent movement, this clock is perfect for those who appreciate a quiet and elegant timepiece. Measuring 305x305x50mm and weighing 850 grams, it fits seamlessly into various rooms. Ideal for living rooms, kitchens, and offices, this clock enhances the aesthetic of any space with its modern design.",
+          "search_terms": "12 inch wall clock, black wall clock, silent movement, plastic wall clock, home decor clock"
+        }
+      }
+    }
+  },
+  {
+    "item": "B07B4WGHF2",
+    "leaf": "Area Rugs",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.772,
+        "centered_sim": -0.0002,
+        "jaccard3_mean": 0.0014,
+        "jaccard3_max": 0.0075,
+        "shared_3gram_share": 0.0476,
+        "generic_share": 0.4,
+        "rare_facts": 4,
+        "rare_visible_share": 0.5,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 3,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Rivet Modern Geometric Wool Rug, 8 x 10 Foot, Blue, Grey, Brown",
+          "item_highlights": "Handmade, durable, stylish geometric design",
+          "bullets": [
+            "8 x 10 Foot, perfect for living rooms or entryways",
+            "Made from 100% wool for durability and warmth",
+            "Available in Blue, Grey, and Brown",
+            "Geometric pattern adds modern style to any space",
+            "Ideal for high-traffic areas and pet-friendly homes"
+          ],
+          "description": "The Rivet Modern Geometric Wool Area Rug is a stylish addition to any home. Made from 100% wool, this rug offers durability and warmth. Available in a modern geometric design with Blue, Grey, and Brown tones, it's perfect for living rooms or entryways. The 8 x 10 Foot size makes it ideal for high-traffic areas and pet-friendly homes, adding a touch of contemporary style to any space.",
+          "search_terms": "geometric wool rug, modern area rug, blue grey brown, 8x10 foot rug, durable wool rug"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.7674,
+        "centered_sim": -0.0008,
+        "jaccard3_mean": 0.0013,
+        "jaccard3_max": 0.0073,
+        "shared_3gram_share": 0.0444,
+        "generic_share": 0.2,
+        "rare_facts": 4,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 2,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Rivet Modern Geometric Wool Rug, 8 x 10 Foot, Blue, Grey, Brown",
+          "item_highlights": "Handmade, durable, stylish geometric design",
+          "bullets": [
+            "8 x 10 Foot, perfect for living rooms or entryways",
+            "Made from 100% wool for durability and warmth",
+            "Available in Blue, Grey, and Brown",
+            "Dimensions: 96.0 x 120.0 x 0.3 inches",
+            "Weight: 40.00 pounds"
+          ],
+          "description": "The Rivet Modern Geometric Wool Area Rug is a stylish addition to any home. Made from 100% wool, this rug offers durability and warmth. Available in a modern geometric design with Blue, Grey, and Brown tones, it's perfect for living rooms or entryways. The 8 x 10 Foot size makes it ideal for high-traffic areas and pet-friendly homes, adding a touch of contemporary style to any space.",
+          "search_terms": "geometric wool rug, modern area rug, blue grey brown, 8x10 foot rug, durable wool rug"
+        }
+      }
+    }
+  },
+  {
+    "item": "B07B4SC7VT",
+    "leaf": "Headboards",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.7661,
+        "centered_sim": 0.0028,
+        "jaccard3_mean": 0.0006,
+        "jaccard3_max": 0.0087,
+        "shared_3gram_share": 0.0204,
+        "generic_share": 0.2,
+        "rare_facts": 3,
+        "rare_visible_share": 0.667,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Stone & Beam Queen Headboard, 66W Cream Herringbone",
+          "item_highlights": "Enhance your bedroom with a stylish slipcover headboard.",
+          "bullets": [
+            "66 inches wide, perfect for queen beds.",
+            "Cream herringbone pattern in performance beige.",
+            "Sturdy slipcover design for easy cleaning and maintenance.",
+            "Dimensions: 66.0 x 4.0 x 52.0 inches, 72.00 pounds.",
+            "Versatile style that complements modern and traditional decor."
+          ],
+          "description": "Elevate your bedroom with the Stone & Beam Katama Slipcover Queen Headboard. Featuring a 66-inch wide cream herringbone pattern in performance beige, this slipcover headboard is designed to enhance any queen-sized bed. Made from durable materials, it offers easy cleaning and maintenance. With dimensions of 66.0 x 4.0 x 52.0 inches and weighing 72.00 pounds, this headboard is both stylish and practical. Its versatile design makes it a perfect addition to modern and traditional bedroom decor.",
+          "search_terms": "stone & beam queen headboard, 66 inch headboard, cream herringbone headboard, slipcover headboard, queen size headboard"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.7676,
+        "centered_sim": 0.0029,
+        "jaccard3_mean": 0.0006,
+        "jaccard3_max": 0.0085,
+        "shared_3gram_share": 0.0194,
+        "generic_share": 0.0,
+        "rare_facts": 3,
+        "rare_visible_share": 0.667,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Stone & Beam Queen Headboard, 66W Cream Herringbone",
+          "item_highlights": "Enhance your bedroom with a stylish slipcover headboard.",
+          "bullets": [
+            "66 inches wide, perfect for queen beds.",
+            "Cream herringbone pattern in performance beige.",
+            "Dimensions: 66.0 x 4.0 x 52.0 inches, 72.00 pounds.",
+            "Sturdy slipcover design for easy cleaning and maintenance.",
+            "Tailored fit with adjustable height options between 34 and 52 inches."
+          ],
+          "description": "Elevate your bedroom with the Stone & Beam Katama Slipcover Queen Headboard. Featuring a 66-inch wide cream herringbone pattern in performance beige, this slipcover headboard is designed to enhance any queen-sized bed. Made from durable materials, it offers easy cleaning and maintenance. With dimensions of 66.0 x 4.0 x 52.0 inches and weighing 72.00 pounds, this headboard is both stylish and practical. Its versatile design makes it a perfect addition to modern and traditional bedroom decor.",
+          "search_terms": "stone & beam queen headboard, 66 inch headboard, cream herringbone headboard, slipcover headboard, queen size headboard"
+        }
+      }
+    }
+  },
+  {
+    "item": "B07RQMRZH6",
+    "leaf": "Wall-Mounted Mirrors",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.8082,
+        "centered_sim": 0.0028,
+        "jaccard3_mean": 0.0042,
+        "jaccard3_max": 0.0131,
+        "shared_3gram_share": 0.0946,
+        "generic_share": 0.0,
+        "rare_facts": 4,
+        "rare_visible_share": 0.5,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Amazon Basics Rectangular Wall Mirror, 24x36 inches, Brass Trim",
+          "item_highlights": "Elegant home decor for any room.",
+          "bullets": [
+            "24x36 inches, standard rectangular design.",
+            "Crafted from durable brass trim.",
+            "Easy to install; ships ready to hang.",
+            "Perfect for living rooms, bedrooms, or bathrooms.",
+            "Add a touch of elegance to your space."
+          ],
+          "description": "The Amazon Basics Rectangular Wall Mirror features a 24x36 inches standard design with a brass trim. This elegant mirror is perfect for enhancing any room's decor, whether in a living room, bedroom, or bathroom. Easy to install, it ships ready to hang, making it a convenient addition to your home. Add a touch of sophistication to your space with this durable and stylish wall mirror.",
+          "search_terms": "rectangular wall mirror, 24x36, brass trim, standard style, home decor"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.8098,
+        "centered_sim": 0.0023,
+        "jaccard3_mean": 0.004,
+        "jaccard3_max": 0.0126,
+        "shared_3gram_share": 0.0843,
+        "generic_share": 0.0,
+        "rare_facts": 4,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Amazon Basics Rectangular Wall Mirror, 24x36 inches, Brass Trim",
+          "item_highlights": "Elegant home decor for any room.",
+          "bullets": [
+            "24x36 inches, standard rectangular design.",
+            "Crafted from durable brass trim.",
+            "Dimensions: 24.0 x 1.6 x 36.0 inches; Weight: 12.50 pounds.",
+            "Easy to install; ships ready to hang.",
+            "Add a touch of elegance to your space."
+          ],
+          "description": "The Amazon Basics Rectangular Wall Mirror features a 24x36 inches standard design with a brass trim. This elegant mirror is perfect for enhancing any room's decor, whether in a living room, bedroom, or bathroom. Easy to install, it ships ready to hang, making it a convenient addition to your home. Add a touch of sophistication to your space with this durable and stylish wall mirror.",
+          "search_terms": "rectangular wall mirror, 24x36, brass trim, standard style, home decor"
+        }
+      }
+    }
+  },
+  {
+    "item": "B07FFQMLK9",
+    "leaf": "Wastebaskets",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.8208,
+        "centered_sim": -0.0047,
+        "jaccard3_mean": 0.0038,
+        "jaccard3_max": 0.0263,
+        "shared_3gram_share": 0.0561,
+        "generic_share": 0.2,
+        "rare_facts": 2,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "AmazonBasics 7 Gallon Waste Basket, Black Commercial Trash Can, 12 Pack",
+          "item_highlights": "Durable, black, 7 gallon, 12 pack waste basket.",
+          "bullets": [
+            "Black 7 gallon waste basket for commercial use.",
+            "12 pack provides ample supply for offices or large spaces.",
+            "Constructed from durable plastic for long-lasting performance.",
+            "Dimensions: 14.6 x 10.5 x 15.2 inches, weighs 1.64 pounds.",
+            "Ideal for kitchens, offices, and other commercial settings."
+          ],
+          "description": "The AmazonBasics 7 Gallon Commercial Waste Basket is a reliable janitorial supply designed for commercial and office use. This 12-pack of black waste baskets is perfect for maintaining cleanliness in various spaces. Constructed from durable plastic, these waste baskets offer a sturdy and long-lasting solution. Each basket measures 14.6 x 10.5 x 15.2 inches and weighs 1.64 pounds, making them easy to handle and store. Ideal for use in kitchens, offices, and other commercial environments, these waste baskets provide a practical and efficient way to manage waste.",
+          "search_terms": "7 gallon waste basket, commercial trash can, black janitorial supply, 12 pack, office waste basket"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.8233,
+        "centered_sim": -0.003,
+        "jaccard3_mean": 0.0052,
+        "jaccard3_max": 0.025,
+        "shared_3gram_share": 0.0609,
+        "generic_share": 0.2,
+        "rare_facts": 2,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "AmazonBasics 7 Gallon Waste Basket, Black Commercial Trash Can, 12 Pack",
+          "item_highlights": "Durable, black, 7 gallon, 12 pack waste basket.",
+          "bullets": [
+            "AmazonBasics 7-gallon commercial waste basket, 12-pack, black.",
+            "Dimensions: 14.6 x 10.5 x 15.2 inches, 1.64 pounds.",
+            "Durable plastic construction for long-lasting use.",
+            "Ideal for kitchens, offices, and large spaces.",
+            "12-pack provides ample supply for offices or large areas."
+          ],
+          "description": "The AmazonBasics 7 Gallon Commercial Waste Basket is a reliable janitorial supply designed for commercial and office use. This 12-pack of black waste baskets is perfect for maintaining cleanliness in various spaces. Constructed from durable plastic, these waste baskets offer a sturdy and long-lasting solution. Each basket measures 14.6 x 10.5 x 15.2 inches and weighs 1.64 pounds, making them easy to handle and store. Ideal for use in kitchens, offices, and other commercial environments, these waste baskets provide a practical and efficient way to manage waste.",
+          "search_terms": "7 gallon waste basket, commercial trash can, black janitorial supply, 12 pack, office waste basket"
+        }
+      }
+    }
+  },
+  {
+    "item": "B0719STLRW",
+    "leaf": "Area Rugs",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.7729,
+        "centered_sim": -0.0006,
+        "jaccard3_mean": 0.0024,
+        "jaccard3_max": 0.0119,
+        "shared_3gram_share": 0.0326,
+        "generic_share": 0.2,
+        "rare_facts": 3,
+        "rare_visible_share": 0.333,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Rivet Red Mosaic Rug, 7'10 x 11', Wool, Rivet 200KKCB36A",
+          "item_highlights": "Stylish, durable, and perfect for high traffic areas.",
+          "bullets": [
+            "Handcrafted wool rug with vibrant rivet red mosaic design.",
+            "Dimensions: 7'10 x 11' (94 x 132 inches).",
+            "Weight: 60 pounds, ideal for large spaces.",
+            "Soft and warm, perfect for living rooms, dining rooms, and hallways.",
+            "Durable and easy to maintain."
+          ],
+          "description": "The Rivet Red Mosaic Multi-Print Wool Rug is a stunning addition to any home. Handcrafted from high-quality wool, this rug features a vibrant red mosaic design that adds a pop of color to any room. With dimensions of 7'10 x 11' (94 x 132 inches) and a weight of 60 pounds, it is perfect for large spaces. The soft and warm texture makes it ideal for living rooms, dining rooms, and hallways. This durable rug is easy to maintain and will add a touch of style and comfort to your home.",
+          "search_terms": "rivet red mosaic rug, 7'10 x 11' wool rug, vibrant red rug, handcrafted wool rug, large area rug"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.7695,
+        "centered_sim": -0.0005,
+        "jaccard3_mean": 0.0023,
+        "jaccard3_max": 0.0117,
+        "shared_3gram_share": 0.0309,
+        "generic_share": 0.2,
+        "rare_facts": 3,
+        "rare_visible_share": 0.333,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Rivet Red Mosaic Rug, 7'10 x 11', Wool, Rivet 200KKCB36A",
+          "item_highlights": "Stylish, durable, and perfect for high traffic areas.",
+          "bullets": [
+            "Rivet Red Mosaic Wool Rug, 7'10 x 11' (132 x 94 inches)",
+            "60 pounds, perfect for large spaces",
+            "Handcrafted wool rug with vibrant red mosaic design",
+            "Soft and warm, ideal for living rooms, dining rooms, and hallways",
+            "Durable and easy to maintain"
+          ],
+          "description": "The Rivet Red Mosaic Multi-Print Wool Rug is a stunning addition to any home. Handcrafted from high-quality wool, this rug features a vibrant red mosaic design that adds a pop of color to any room. With dimensions of 7'10 x 11' (94 x 132 inches) and a weight of 60 pounds, it is perfect for large spaces. The soft and warm texture makes it ideal for living rooms, dining rooms, and hallways. This durable rug is easy to maintain and will add a touch of style and comfort to your home.",
+          "search_terms": "rivet red mosaic rug, 7'10 x 11' wool rug, vibrant red rug, handcrafted wool rug, large area rug"
+        }
+      }
+    }
+  },
+  {
+    "item": "B07BG61THW",
+    "leaf": "Skillets",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.7909,
+        "centered_sim": 0.0041,
+        "jaccard3_mean": 0.0042,
+        "jaccard3_max": 0.0148,
+        "shared_3gram_share": 0.0952,
+        "generic_share": 0.2,
+        "rare_facts": 2,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Stone & Beam Fry Pan Set, 12 Inch, Hard-Anodized Non-Stick",
+          "item_highlights": "Hard-anodized non-stick for easy cleaning and durability",
+          "bullets": [
+            "Hard-anodized aluminum construction for durability and heat distribution",
+            "Non-stick surface reduces food sticking for effortless cooking",
+            "Dimensions: 12 Inch (20.5 x 12.0 x 1.1 inches), 10 Inch (20.5 x 10.0 x 1.1 inches)",
+            "Lightweight at 3.48 pounds, easy to handle and maneuver",
+            "Perfect for sautéing, frying, and everyday cooking tasks"
+          ],
+          "description": "The Stone & Beam Fry Pan Set features hard-anodized non-stick technology, ensuring easy food release and effortless cleaning. Made from durable aluminum, these pans distribute heat evenly for perfect cooking results. With dimensions of 12 Inch (20.5 x 12.0 x 1.1 inches) and 10 Inch (20.5 x 10.0 x 1.1 inches), they are perfect for sautéing, frying, and everyday cooking tasks. Lightweight at 3.48 pounds, these pans are easy to handle and maneuver, making them ideal for a variety of cooking needs.",
+          "search_terms": "stone & beam fry pan, 12 inch fry pan, 10 inch fry pan, hard anodized non stick, aluminum fry pan"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.7869,
+        "centered_sim": 0.0038,
+        "jaccard3_mean": 0.0042,
+        "jaccard3_max": 0.0147,
+        "shared_3gram_share": 0.0926,
+        "generic_share": 0.2,
+        "rare_facts": 2,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Stone & Beam Fry Pan Set, 12 Inch, Hard-Anodized Non-Stick",
+          "item_highlights": "Hard-anodized non-stick for easy cleaning and durability",
+          "bullets": [
+            "Hard-anodized aluminum construction for durability and heat distribution",
+            "Dimensions: 12 Inch (20.5 x 12.0 x 1.1 inches), 10 Inch (20.5 x 10.0 x 1.1 inches)",
+            "Weight: 3.48 pounds, perfect for easy handling and maneuvering",
+            "Non-stick surface reduces food sticking for effortless cooking",
+            "Perfect for sautéing, frying, and everyday cooking tasks"
+          ],
+          "description": "The Stone & Beam Fry Pan Set features hard-anodized non-stick technology, ensuring easy food release and effortless cleaning. Made from durable aluminum, these pans distribute heat evenly for perfect cooking results. With dimensions of 12 Inch (20.5 x 12.0 x 1.1 inches) and 10 Inch (20.5 x 10.0 x 1.1 inches), they are perfect for sautéing, frying, and everyday cooking tasks. Lightweight at 3.48 pounds, these pans are easy to handle and maneuver, making them ideal for a variety of cooking needs.",
+          "search_terms": "stone & beam fry pan, 12 inch fry pan, 10 inch fry pan, hard anodized non stick, aluminum fry pan"
+        }
+      }
+    }
+  },
+  {
+    "item": "B07HPQ7HB5",
+    "leaf": "Sofas & Couches",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.73,
+        "centered_sim": -0.0074,
+        "jaccard3_mean": 0.0,
+        "jaccard3_max": 0.0,
+        "shared_3gram_share": 0.0,
+        "generic_share": 0.0,
+        "rare_facts": 3,
+        "rare_visible_share": 0.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Alkove Hand-Crafted Leather Sofa, 2 Seater Maxi, Taupe Leather",
+          "item_highlights": "Elegant leather sofa for small spaces",
+          "bullets": [
+            "Handcrafted from premium leather",
+            "Dimensions: 102 x 193 x 93 cm",
+            "Weight: 68 kg",
+            "Perfect for living rooms and small apartments",
+            "Classic taupe color"
+          ],
+          "description": "The Alkove Hand-Crafted Leather Sofa, 2 Seater Maxi, is a beautifully crafted piece designed for small spaces. Made from premium leather, this sofa offers a classic taupe color that complements any decor. With dimensions of 102 x 193 x 93 cm and a weight of 68 kg, it provides ample seating while maintaining a sleek profile. Ideal for living rooms and small apartments, this handcrafted sofa adds a touch of elegance to any home.",
+          "search_terms": "alkove leather sofa, 2 seater sofa, handcrafted leather, taupe sofa, small space sofa"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.729,
+        "centered_sim": -0.0077,
+        "jaccard3_mean": 0.0,
+        "jaccard3_max": 0.0,
+        "shared_3gram_share": 0.0,
+        "generic_share": 0.2,
+        "rare_facts": 3,
+        "rare_visible_share": 0.333,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Alkove Hand-Crafted Leather Sofa, 2 Seater Maxi, Taupe Leather",
+          "item_highlights": "Elegant leather sofa for small spaces",
+          "bullets": [
+            "Handcrafted from premium leather",
+            "Dimensions: 102.0 x 193.0 x 93.0 cm",
+            "Weight: 68.00 kg",
+            "Perfect for living rooms and small apartments",
+            "Classic ecru color"
+          ],
+          "description": "The Alkove Hand-Crafted Leather Sofa, 2 Seater Maxi, is a beautifully crafted piece designed for small spaces. Made from premium leather, this sofa offers a classic taupe color that complements any decor. With dimensions of 102 x 193 x 93 cm and a weight of 68 kg, it provides ample seating while maintaining a sleek profile. Ideal for living rooms and small apartments, this handcrafted sofa adds a touch of elegance to any home.",
+          "search_terms": "alkove leather sofa, 2 seater sofa, handcrafted leather, taupe sofa, small space sofa"
+        }
+      }
+    }
+  },
+  {
+    "item": "B07HZ782JC",
+    "leaf": "Sofas & Couches",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.7393,
+        "centered_sim": -0.0052,
+        "jaccard3_mean": 0.0,
+        "jaccard3_max": 0.0,
+        "shared_3gram_share": 0.0,
+        "generic_share": 0.4,
+        "rare_facts": 3,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Stone & Beam Kristin Sectional, 33W Navy Sofa, Wooden Sectional",
+          "item_highlights": "Stylish and durable, perfect for any living room.",
+          "bullets": [
+            "33-inch width, ideal for medium-sized spaces.",
+            "Crafted from solid wood for lasting comfort.",
+            "Indigo Navy color with classic design.",
+            "Dimensions: 95.0 x 37.5 x 40.0 inches, 138.00 pounds.",
+            "Perfect for modern and traditional living rooms."
+          ],
+          "description": "The Stone & Beam Kristin Sectional is a stylish and durable 33-inch wide sofa perfect for medium-sized spaces. Made from solid wood, it offers lasting comfort and a classic design in Indigo Navy. With dimensions of 95.0 x 37.5 x 40.0 inches and weighing 138.00 pounds, this sectional is ideal for modern and traditional living rooms. Bring warmth and sophistication to your home with this versatile and elegant piece.",
+          "search_terms": "stone & beam sectional, 33 inch sofa, navy couch, wooden sectional, modern sofa"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.7391,
+        "centered_sim": -0.0053,
+        "jaccard3_mean": 0.0,
+        "jaccard3_max": 0.0,
+        "shared_3gram_share": 0.0,
+        "generic_share": 0.2,
+        "rare_facts": 3,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Stone & Beam Kristin Sectional, 33W Navy Sofa, Wooden Sectional",
+          "item_highlights": "Stylish and durable, perfect for any living room.",
+          "bullets": [
+            "33-inch width, ideal for medium-sized spaces.",
+            "Solid wood construction for lasting comfort and durability.",
+            "Dimensions: 95.0 x 37.5 x 40.0 inches, 138.00 pounds.",
+            "Indigo Navy color with classic design.",
+            "Perfect for modern and traditional living rooms."
+          ],
+          "description": "The Stone & Beam Kristin Sectional is a stylish and durable 33-inch wide sofa perfect for medium-sized spaces. Made from solid wood, it offers lasting comfort and a classic design in Indigo Navy. With dimensions of 95.0 x 37.5 x 40.0 inches and weighing 138.00 pounds, this sectional is ideal for modern and traditional living rooms. Bring warmth and sophistication to your home with this versatile and elegant piece.",
+          "search_terms": "stone & beam sectional, 33 inch sofa, navy couch, wooden sectional, modern sofa"
+        }
+      }
+    }
+  },
+  {
+    "item": "B07B4GXZNW",
+    "leaf": "Sofas & Couches",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.7423,
+        "centered_sim": -0.0072,
+        "jaccard3_mean": 0.0008,
+        "jaccard3_max": 0.0055,
+        "shared_3gram_share": 0.0206,
+        "generic_share": 0.2,
+        "rare_facts": 2,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 2,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Stone & Beam Charles Sofa, 81 inch Dark Grey, Farmhouse Style",
+          "item_highlights": "Durable and stylish dark grey sofa.",
+          "bullets": [
+            "81 inches wide, perfect for large living rooms.",
+            "Dark grey fabric adds a modern and elegant touch.",
+            "Sturdy hardwood frame for long-lasting comfort.",
+            "Dimensions: 88.0 x 31.0 x 41.0 inches, 173.00 pounds.",
+            "Farmhouse style complements various decor."
+          ],
+          "description": "The Stone & Beam Charles Sofa is a 81 inch wide dark grey sofa that brings a touch of farmhouse style to your living space. With a sturdy hardwood frame and durable construction, it offers both comfort and longevity. The dark grey fabric is both modern and elegant, making it a versatile addition to any room. Perfect for large living areas, this sofa is a stylish and practical choice.",
+          "search_terms": "stone & beam sofa, 81 inch sofa, dark grey sofa, farmhouse style sofa, durable sofa"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.7453,
+        "centered_sim": -0.0064,
+        "jaccard3_mean": 0.0008,
+        "jaccard3_max": 0.0052,
+        "shared_3gram_share": 0.0189,
+        "generic_share": 0.2,
+        "rare_facts": 2,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Stone & Beam Charles Sofa, 81 inch Dark Grey, Farmhouse Style",
+          "item_highlights": "Durable and stylish dark grey sofa.",
+          "bullets": [
+            "81 inches wide, ideal for spacious living rooms.",
+            "Sturdy hardwood frame ensures long-lasting comfort and support.",
+            "Dark grey upholstery adds a modern and elegant touch.",
+            "Dimensions: 88.0 x 31.0 x 41.0 inches; Weight: 173.00 pounds.",
+            "Farmhouse style complements various decor."
+          ],
+          "description": "The Stone & Beam Brandeberry Farmhouse Charles Sofa is an 81-inch wide dark grey sofa that brings a touch of farmhouse style to your living space. With a sturdy hardwood frame and durable construction, it offers both comfort and longevity. The dark grey upholstery adds a modern and elegant touch, making it a versatile addition to any room. Perfect for large living areas, this sofa is a stylish and practical choice for any home decor style.",
+          "search_terms": "stone & beam sofa, 81 inch sofa, dark grey sofa, farmhouse style sofa, durable sofa"
+        }
+      }
+    }
+  },
+  {
+    "item": "B07B7B21QY",
+    "leaf": "Barstools",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.7669,
+        "centered_sim": 0.0037,
+        "jaccard3_mean": 0.0004,
+        "jaccard3_max": 0.0047,
+        "shared_3gram_share": 0.0102,
+        "generic_share": 0.2,
+        "rare_facts": 3,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Stone & Beam Modern Farmhouse Stools, Counter-Height Wood Stools, Set of 2",
+          "item_highlights": "Perfect for kitchen and bar areas.",
+          "bullets": [
+            "Modern farmhouse design with a distressed grey finish.",
+            "Wooden construction for a warm, rustic look.",
+            "Dimensions: 22.4 x 22.8 x 35.0 inches, 42.50 pounds each.",
+            "Ideal for kitchen counter or bar seating.",
+            "Set of 2 for a complete look."
+          ],
+          "description": "Stone & Beam's Modern Farmhouse Stools are perfect for adding a rustic, warm touch to your kitchen or bar area. Crafted from wood, these stools feature a distressed grey finish that complements any decor. Each stool measures 22.4 x 22.8 x 35.0 inches and weighs 42.50 pounds. Ideal for a set of 2, these stools are designed to fit comfortably at your kitchen counter or bar height. Bring a touch of farmhouse charm to your space with this set of 2 counter-height wood stools.",
+          "search_terms": "modern farmhouse stools, kitchen counter stools, distressed grey wood stools, set of 2, stone & beam stools"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.7669,
+        "centered_sim": 0.0037,
+        "jaccard3_mean": 0.0004,
+        "jaccard3_max": 0.0047,
+        "shared_3gram_share": 0.0101,
+        "generic_share": 0.2,
+        "rare_facts": 3,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Stone & Beam Modern Farmhouse Stools, Counter-Height Wood Stools, Set of 2",
+          "item_highlights": "Perfect for kitchen and bar areas.",
+          "bullets": [
+            "Modern farmhouse design with a distressed grey finish.",
+            "Wooden construction for a warm, rustic look.",
+            "Dimensions: 22.4 x 22.8 x 35.0 inches, 42.50 pounds each.",
+            "Perfect for kitchen counter or bar seating.",
+            "Set of 2 for a complete look."
+          ],
+          "description": "Stone & Beam's Modern Farmhouse Stools are perfect for adding a rustic, warm touch to your kitchen or bar area. Crafted from wood, these stools feature a distressed grey finish that complements any decor. Each stool measures 22.4 x 22.8 x 35.0 inches and weighs 42.50 pounds. Ideal for a set of 2, these stools are designed to fit comfortably at your kitchen counter or bar height. Bring a touch of farmhouse charm to your space with this set of 2 counter-height wood stools.",
+          "search_terms": "modern farmhouse stools, kitchen counter stools, distressed grey wood stools, set of 2, stone & beam stools"
+        }
+      }
+    }
+  },
+  {
+    "item": "B07DBB1NJ1",
+    "leaf": "End Tables",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.718,
+        "centered_sim": -0.0018,
+        "jaccard3_mean": 0.0018,
+        "jaccard3_max": 0.0057,
+        "shared_3gram_share": 0.0779,
+        "generic_share": 0.2,
+        "rare_facts": 3,
+        "rare_visible_share": 0.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Ravenna Home Parker Storage End Table, Marbled Grain Laminate",
+          "item_highlights": "Convenient storage with stylish design.",
+          "bullets": [
+            "Marbled grain laminate on plywood for a unique look.",
+            "Tempered glass top adds a touch of elegance.",
+            "Gold-painted metal frame provides a modern finish.",
+            "Storage end table with a compact design.",
+            "Perfect for living rooms or bedrooms."
+          ],
+          "description": "The Ravenna Home Parker Storage End Table combines style and functionality. Its marbled grain laminate on plywood base, tempered glass top, and gold-painted metal frame create a visually appealing piece. Ideal for living rooms or bedrooms, this end table offers convenient storage with its marbled design and practical features.",
+          "search_terms": "ravenna home storage end table, marbled grain laminate, tempered glass top, gold painted metal frame, end table with storage"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.7148,
+        "centered_sim": -0.0023,
+        "jaccard3_mean": 0.0039,
+        "jaccard3_max": 0.0158,
+        "shared_3gram_share": 0.0957,
+        "generic_share": 0.0,
+        "rare_facts": 3,
+        "rare_visible_share": 0.667,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Ravenna Home Parker Storage End Table, Marbled Grain Laminate",
+          "item_highlights": "Convenient storage with stylish design.",
+          "bullets": [
+            "Marbled grain laminate on plywood for a unique look.",
+            "Tempered glass top adds a touch of elegance.",
+            "Gold-painted metal frame provides a modern finish.",
+            "Dimensions: 23.6 x 23.6 x 15.7 inches; Weight: 21.10 pounds.",
+            "Storage end table with a compact 23.6 x 23.6 inch surface and 15.7 inch height."
+          ],
+          "description": "The Ravenna Home Parker Storage End Table combines style and functionality. Its marbled grain laminate on plywood base, tempered glass top, and gold-painted metal frame create a visually appealing piece. Ideal for living rooms or bedrooms, this end table offers convenient storage with its marbled design and practical features.",
+          "search_terms": "ravenna home storage end table, marbled grain laminate, tempered glass top, gold painted metal frame, end table with storage"
+        }
+      }
+    }
+  },
+  {
+    "item": "B073P5124R",
+    "leaf": "Wall Art",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.6822,
+        "centered_sim": -0.0061,
+        "jaccard3_mean": 0.0002,
+        "jaccard3_max": 0.0042,
+        "shared_3gram_share": 0.0111,
+        "generic_share": 0.0,
+        "rare_facts": 3,
+        "rare_visible_share": 0.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Rivet 9-Piece, Golden Gate Bridge, Wall Art, 36x36 Inches",
+          "item_highlights": "Stylish and durable wall decor",
+          "bullets": [
+            "9-piece set features the iconic Golden Gate Bridge",
+            "Crafted from solid wood for lasting beauty",
+            "Perfect for bedrooms, living rooms, or offices",
+            "Enhances any space with a touch of history",
+            "Dimensions: 36x36 inches, weighs 15 pounds"
+          ],
+          "description": "Experience the grandeur of the Golden Gate Bridge with our Rivet 9-Piece Wall Art. This stunning set is meticulously crafted from solid wood, making it a timeless addition to any room. Ideal for bedrooms, living rooms, or offices, this wall art brings a touch of history and elegance to your space. Each piece is carefully designed to enhance the beauty of your home or office, creating a warm and inviting atmosphere.",
+          "search_terms": "rivet wall art, golden gate bridge mural, 36x36 inch wall art, wooden wall decor, 9 piece wall art set"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.681,
+        "centered_sim": -0.006,
+        "jaccard3_mean": 0.0002,
+        "jaccard3_max": 0.0041,
+        "shared_3gram_share": 0.0102,
+        "generic_share": 0.0,
+        "rare_facts": 3,
+        "rare_visible_share": 0.667,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Rivet 9-Piece, Golden Gate Bridge, Wall Art, 36x36 Inches",
+          "item_highlights": "Stylish and durable wall decor",
+          "bullets": [
+            "9-piece set features the iconic Golden Gate Bridge",
+            "Crafted from solid wood for lasting beauty",
+            "Dimensions: 36.0 x 0.5 x 36.0 inches; weighs 15.00 pounds",
+            "Perfect for bedrooms, living rooms, or offices",
+            "Enhances any space with a touch of history"
+          ],
+          "description": "Experience the grandeur of the Golden Gate Bridge with our Rivet 9-Piece Wall Art. This stunning set is meticulously crafted from solid wood, making it a timeless addition to any room. Ideal for bedrooms, living rooms, or offices, this wall art brings a touch of history and elegance to your space. Each piece is carefully designed to enhance the beauty of your home or office, creating a warm and inviting atmosphere.",
+          "search_terms": "rivet wall art, golden gate bridge mural, 36x36 inch wall art, wooden wall decor, 9 piece wall art set"
+        }
+      }
+    }
+  },
+  {
+    "item": "B073P17SZZ",
+    "leaf": "Wall Art",
+    "competitors": 20,
+    "variants": {
+      "base": {
+        "mean_sim": 0.7013,
+        "centered_sim": 0.0036,
+        "jaccard3_mean": 0.0031,
+        "jaccard3_max": 0.014,
+        "shared_3gram_share": 0.0964,
+        "generic_share": 0.2,
+        "rare_facts": 3,
+        "rare_visible_share": 0.333,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 2,
+        "retention": 1.0,
+        "changed": false,
+        "fields": {
+          "title": "Rivet Blue Ocean Waves, Canvas Wall Art, 36x24 inches",
+          "item_highlights": "Elevate your space with vibrant ocean waves.",
+          "bullets": [
+            "36x24 inches canvas wall art",
+            "Vibrant ocean waves print",
+            "Stretched on strong wooden frame",
+            "Perfect for living room or bedroom",
+            "Multi-color canvas design"
+          ],
+          "description": "Enhance your home decor with the Rivet Blue Ocean Waves Print Wall Art on Canvas. This 36x24 inches piece features a captivating ocean waves design, perfect for any living room or bedroom. The canvas is stretched on a strong wooden frame, making it easy to hang and enjoy. The vibrant multi-color design adds a splash of color to any space, creating a serene and inviting atmosphere.",
+          "search_terms": "ocean waves wall art, blue waves canvas, 36x24 inch wall art, ocean decor, canvas wall art for living room"
+        }
+      },
+      "u0": {
+        "mean_sim": 0.6887,
+        "centered_sim": 0.0027,
+        "jaccard3_mean": 0.0056,
+        "jaccard3_max": 0.0179,
+        "shared_3gram_share": 0.1183,
+        "generic_share": 0.2,
+        "rare_facts": 3,
+        "rare_visible_share": 1.0,
+        "backend": "embeddings (nomic-embed-text)",
+        "new_unsupported": 0,
+        "must_fix": 1,
+        "retention": 1.0,
+        "changed": true,
+        "fields": {
+          "title": "Rivet Blue Ocean Waves, Canvas Wall Art, 36x24 inches",
+          "item_highlights": "Elevate your space with vibrant ocean waves.",
+          "bullets": [
+            "Rivet Blue Ocean Waves Print",
+            "Multi-color canvas design",
+            "36x24 inches canvas wall art",
+            "24.0 x 1.5 x 36.0 inches dimensions",
+            "4.00 pounds weight"
+          ],
+          "description": "Enhance your home decor with the Rivet Blue Ocean Waves Print Wall Art on Canvas. This 36x24 inches piece features a captivating ocean waves design, perfect for any living room or bedroom. The canvas is stretched on a strong wooden frame, making it easy to hang and enjoy. The vibrant multi-color design adds a splash of color to any space, creating a serene and inviting atmosphere.",
+          "search_terms": "ocean waves wall art, blue waves canvas, 36x24 inch wall art, ocean decor, canvas wall art for living room"
+        }
+      }
+    }
+  }
+]

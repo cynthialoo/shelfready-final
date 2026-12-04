@@ -1,0 +1,3809 @@
+[
+  {
+    "item": "B07B4XK5V3",
+    "leaf": "Sofas & Couches",
+    "questions": {
+      "dev": [
+        "I need a sofa that fits a small living room, under 85 inches wide.",
+        "Which sofa has removable, reversible cushions?",
+        "Recommend a comfortable couch for a family with kids and pets."
+      ],
+      "final": [
+        "Looking for a leather sofa that will age well.",
+        "Which sofa comes in a gray or blue fabric?",
+        "What is a good two-seater sofa for an apartment?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "fields": {
+          "title": "Rivet King Bed, 80.5 W Dark Bronze, Amazon Brand Rivet, Metal Construction",
+          "item_highlights": "Stylish and durable king bed for your bedroom.",
+          "bullets": [
+            "Dark bronze finish adds a touch of elegance to any bedroom.",
+            "Constructed from metal for a sturdy and long-lasting design.",
+            "Dimensions: 85.0 x 80.5 x 46.0 inches, weighing 93.00 pounds.",
+            "Perfect for master bedrooms or guest rooms, offering comfort and style.",
+            "Available in Amazon Brand's Rivet collection, known for quality."
+          ],
+          "description": "Elevate your bedroom with the Rivet Imogene Oiled Bronze King Bed. This elegant king bed features a dark bronze finish that adds a touch of sophistication to any room. Constructed from durable metal, it ensures a long-lasting and sturdy design. With dimensions of 85.0 x 80.5 x 46.0 inches and weighing 93.00 pounds, it is perfect for master bedrooms or guest rooms. The Rivet Imogene Oiled Bronze King Bed is part of Amazon Brand's collection, known for its quality and style.",
+          "search_terms": "rivet king bed, dark bronze bed, metal king bed, amazon brand bed, 80.5 wide bed"
+        },
+        "eval_errors": [
+          "Ollama returned an error for chat (model gemma3:4b): HTTP 500: {\"error\":\"prediction aborted, token repeat limit reached\"}"
+        ]
+      },
+      "v0": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet King Bed, 80.5 W Dark Bronze, Amazon Brand Rivet, Metal Construction",
+          "item_highlights": "Stylish and durable king bed for your bedroom.",
+          "bullets": [
+            "Perfect for small living rooms, this king bed measures 80.5 inches wide.",
+            "Constructed from durable metal, ensuring a long-lasting and sturdy design.",
+            "Dark bronze finish adds a touch of elegance and sophistication to any bedroom.",
+            "Ideal for master bedrooms or guest rooms, offering comfort and style.",
+            "Part of Amazon Brand's Rivet collection, known for its quality and style."
+          ],
+          "description": "Elevate your bedroom with the Rivet Imogene Oiled Bronze King Bed. This elegant king bed features a dark bronze finish that adds a touch of sophistication to any room. Constructed from durable metal, it ensures a long-lasting and sturdy design. With dimensions of 85.0 x 80.5 x 46.0 inches and weighing 93.00 pounds, it is perfect for master bedrooms or guest rooms. The Rivet Imogene Oiled Bronze King Bed is part of Amazon Brand's collection, known for its quality and style. Ideal for small living rooms, this king bed measures 80.5 inches wide, offering a stylish and comfortable solution for your space. Constructed from durable metal, it ensures a long-lasting and sturdy design. Dark bronze finish adds a touch of elegance and sophistication to any bedroom. Ideal for master bedrooms or guest rooms, offering comfort and style. Part of Amazon Brand's Rivet collection, known for its quality and style. Enjoy the perfect blend of comfort and style in your home with the Rivet Imogene Oiled Bronze King Bed.",
+          "search_terms": "rivet king bed, dark bronze bed, metal king bed, amazon brand bed, 80.5 wide bed"
+        },
+        "eval_errors": [
+          "Ollama returned an error for chat (model gemma3:4b): HTTP 500: {\"error\":\"prediction aborted, token repeat limit reached\"}"
+        ]
+      }
+    },
+    "seconds": 110
+  },
+  {
+    "item": "B075QDGZX9",
+    "leaf": "Headboards",
+    "questions": {
+      "dev": [
+        "I need a queen headboard with a fabric that can be washed.",
+        "Which headboard has a slipcover I can take off?",
+        "I want a padded headboard to lean on while reading in bed."
+      ],
+      "final": [
+        "Looking for an upholstered headboard in a light neutral color.",
+        "Recommend a headboard for a coastal or farmhouse bedroom.",
+        "Which headboard attaches to a standard queen bed frame?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.1667,
+          "gemma3:4b": 0.1667,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "Rivet Gwyneth King Bed, Mid-Century Velvet, Steel Grey",
+          "item_highlights": "Elevated mid-century design, steel grey velvet.",
+          "bullets": [
+            "92.1 in king size, perfect for spacious bedrooms.",
+            "Steel grey velvet headboard adds a touch of elegance.",
+            "Dimensions: 81.7 x 92.1 x 49.0 in, 110 lbs.",
+            "Upholstered in soft, luxurious velvet material.",
+            "Ideal for modern and classic bedroom decor."
+          ],
+          "description": "The Rivet Gwyneth Mid-Century Velvet King Bed with Headboard is a luxurious addition to any bedroom. Featuring a steel grey velvet headboard, this king bed offers a blend of comfort and style. With dimensions of 81.7 x 92.1 x 49.0 inches and a weight of 110 pounds, it is designed to fit spacious bedrooms. The velvet material is soft and luxurious, providing a comfortable and elegant touch to your bedroom decor. Perfect for those seeking a modern and classic look in their home.",
+          "search_terms": "rivet gwyneth king bed, mid century velvet, steel grey headboard, 92.1 inch king bed, velvet king bed"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.1667,
+          "gemma3:4b": 0.1667,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Gwyneth King Bed, Mid-Century Velvet, Steel Grey",
+          "item_highlights": "Elevated mid-century design, steel grey velvet.",
+          "bullets": [
+            "King size bed perfect for spacious bedrooms.",
+            "Steel grey velvet headboard; soft and comfortable.",
+            "Dimensions: 81.7 x 92.1 inches (about 6.8 ft x 7.7 ft), ideal for larger rooms.",
+            "Elevated style blending modern and classic bedroom decor.",
+            "Upholstered in premium velvet, enhancing any home setting."
+          ],
+          "description": "The Rivet Gwyneth Mid-Century Velvet King Bed with Headboard is designed to enhance your bedroom's style and comfort. Featuring a steel grey velvet headboard, it offers a blend of elegance and modern design. Perfect for those seeking a contemporary look in their home, this king bed fits spacious bedrooms with dimensions of 81.7 x 92.1 inches (about 6.8 ft x 7.7 ft) and weighs 110 pounds. The soft velvet material not only adds luxury but also provides a comfortable reading surface for those cozy nights in bed. Perfect for modern or classic bedroom decor, this headboard will transform your space with its sophisticated look and comfort features. Ideal for larger bedrooms where style meets functionality. Note: This product does not include hardware for assembly; additional hardware is required (not included). For further information on compatible beds, please refer to the dimensions provided by the seller. Search Terms: Rivet Gwyneth King Bed, Steel Grey Velvet Headboard, Modern Bedroom Furniture, Classic Decor, Spacious Bedrooms",
+          "search_terms": "rivet gwyneth king bed, mid century velvet, steel grey headboard, 92.1 inch king bed, velvet king bed"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 150
+  },
+  {
+    "item": "B086TGRSBG",
+    "leaf": "Beds",
+    "questions": {
+      "dev": [
+        "I need a single bed for a child's room.",
+        "Which bed is easy to put together at home?",
+        "Recommend a sturdy bed for a guest room."
+      ],
+      "final": [
+        "Looking for a wooden bed frame in a dark finish."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.8333,
+        "per_model": {
+          "llama3.1:8b": 1.0,
+          "gemma3:4b": 0.5,
+          "mistral:7b": 1.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 2,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "fields": {
+          "title": "AmazonBasics Wood Platform Bed, Rustic Finish, No Box Spring",
+          "item_highlights": "Strong wood slat support for durability.",
+          "bullets": [
+            "Rustic teak finish adds a warm, natural look to your bedroom.",
+            "No box spring needed; wood slats provide strong support.",
+            "Dimensions: 79.4 x 75.4 x 12.0 inches; weighs 70.00 pounds.",
+            "Perfect for king size mattresses; supports up to 700 lbs.",
+            "Easy to assemble; built with longevity in mind."
+          ],
+          "description": "The AmazonBasics Wood Platform Bed features a rustic teak finish and strong wood slat support, making it a durable addition to your bedroom. No box spring is needed, as the wood slats provide ample support. This king size bed measures 79.4 x 75.4 x 12.0 inches and weighs 70.00 pounds, ensuring a sturdy and comfortable sleeping experience. Easy to assemble, this bed is designed for longevity and supports up to 700 lbs, making it suitable for a wide range of mattresses.",
+          "search_terms": "amazonbasics wood platform bed, rustic finish, no box spring, strong wood slat support, king size bed"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.8333,
+        "per_model": {
+          "llama3.1:8b": 1.0,
+          "gemma3:4b": 1.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 2,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "fields": {
+          "title": "AmazonBasics Wood Platform Bed, Rustic Finish, No Box Spring",
+          "item_highlights": "Strong wood slat support for durability.",
+          "bullets": [
+            "Perfect for a child's room; no box spring needed for easy setup.",
+            "Easy to assemble with strong wood slats; built for longevity.",
+            "Sturdy and durable, supporting up to 700 lbs for a guest room or main bedroom.",
+            "Rustic teak finish adds a warm, natural look to any bedroom.",
+            "Dimensions: 79.4 x 75.4 x 12.0 inches; weighs 70.00 pounds, fitting well in standard spaces."
+          ],
+          "description": "The AmazonBasics Wood Platform Bed features a rustic teak finish and strong wood slat support, making it a durable addition to your bedroom. No box spring is needed, as the wood slats provide ample support. This king size bed measures 79.4 x 75.4 x 12.0 inches and weighs 70.00 pounds, ensuring a sturdy and comfortable sleeping experience. Easy to assemble, this bed is designed for longevity and supports up to 700 lbs, making it suitable for a wide range of mattresses and rooms, from guest rooms to main bedrooms. The warm, natural look of the rustic teak finish adds a classic touch to any space, while the efficient design keeps your room organized and clutter-free.",
+          "search_terms": "amazonbasics wood platform bed, rustic finish, no box spring, strong wood slat support, king size bed"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 105
+  },
+  {
+    "item": "B073WRF565",
+    "leaf": "Beds",
+    "questions": {
+      "dev": [
+        "I need a single bed for a child's room.",
+        "Which bed is easy to put together at home?",
+        "Recommend a sturdy bed for a guest room."
+      ],
+      "final": [
+        "Looking for a wooden bed frame in a dark finish."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "fields": {
+          "title": "AmazonBasics 14\" Metal Platform Bed Frame, Tool-Free Assembly",
+          "item_highlights": "Steel construction for durability and stability",
+          "bullets": [
+            "Tool-free assembly for easy setup",
+            "Full size bed frame with no box spring needed",
+            "Measures 75.0 x 54.0 x 14.0 inches, weighs 41.40 pounds",
+            "Black steel frame provides a modern look",
+            "Perfect for bedrooms, no additional storage required"
+          ],
+          "description": "The AmazonBasics 14\" Metal Platform Bed Frame is a full size bed frame designed for easy setup and use. Made of steel, it offers a durable and stable structure. With no box spring required, this bed frame simplifies your setup process. Measuring 75.0 x 54.0 x 14.0 inches and weighing 41.40 pounds, it fits well in most bedrooms. The black steel finish adds a modern touch to any room, making it a practical and stylish addition to your home.",
+          "search_terms": "amazonbasics metal bed frame, 14 inch platform bed, full size bed frame, no box spring, steel bed frame"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "fields": {
+          "title": "AmazonBasics 14\" Metal Platform Bed Frame, Tool-Free Assembly",
+          "item_highlights": "Steel construction for durability and stability",
+          "bullets": [
+            "Perfect for a child's room, this full-size bed frame simplifies setup with no box spring needed.",
+            "Easy to assemble with tool-free parts, making it simple for home setup.",
+            "Measures 75.0 x 54.0 x 14.0 inches, weighing 41.40 pounds, fitting well in most bedrooms.",
+            "Sturdy steel frame provides a modern look and is ideal for a guest room.",
+            "Black finish adds a sleek, classic touch without taking up much space."
+          ],
+          "description": "The AmazonBasics 14\" Metal Platform Bed Frame is a full-size bed designed for easy setup and use. Made of steel, it offers a durable and stable structure. With no box spring required, this bed frame simplifies your setup process. Measuring 75.0 x 54.0 x 14.0 inches and weighing 41.40 pounds, it fits well in most bedrooms. The black steel finish adds a modern touch to any room, making it a practical and stylish addition to your home, especially suitable for a guest room or child's room without taking up much space.",
+          "search_terms": "amazonbasics metal bed frame, 14 inch platform bed, full size bed frame, no box spring, steel bed frame"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 44
+  },
+  {
+    "item": "B07K6H8618",
+    "leaf": "Beds",
+    "questions": {
+      "dev": [
+        "I need a single bed for a child's room.",
+        "Which bed is easy to put together at home?",
+        "Recommend a sturdy bed for a guest room."
+      ],
+      "final": [
+        "Looking for a wooden bed frame in a dark finish."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 2,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "AmazonBasics Queen Mattress Foundation, Tool-Free Easy Assembly",
+          "item_highlights": "Durable metal foundation for queen beds",
+          "bullets": [
+            "Tool-free easy assembly with no box spring needed",
+            "5-inch height provides stability and support",
+            "Black metal design for modern bedroom",
+            "Measures 79 x 59.5 x 5 inches, 34.76 pounds",
+            "Perfect for queen size mattresses up to 700 pounds"
+          ],
+          "description": "The AmazonBasics Queen Mattress Foundation is a sturdy and easy-to-assemble bed frame designed for queen size mattresses. Made from durable metal, this foundation offers reliable support and stability. With a 5-inch height, it ensures a comfortable sleeping surface. The tool-free assembly process makes setup quick and simple, and it's perfect for any modern bedroom decor. This foundation is suitable for mattresses weighing up to 700 pounds, ensuring a secure and comfortable sleep environment.",
+          "search_terms": "amazonbasics queen mattress foundation, metal bed frame, 5 inch, easy assembly, no box spring"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "AmazonBasics Queen Mattress Foundation, Tool-Free Easy Assembly",
+          "item_highlights": "Durable metal foundation for queen beds",
+          "bullets": [
+            "Perfect for single beds in children's rooms",
+            "Easy to assemble with no tools needed",
+            "Sturdy metal design for guest rooms",
+            "Compact and space-saving for small spaces",
+            "Supports queen size mattresses up to 34.76 pounds"
+          ],
+          "description": "The AmazonBasics Queen Mattress Foundation is a durable and easy-to-assemble bed frame designed for queen size mattresses. Made from black metal, this foundation offers reliable support and stability. With a 5-inch height, it ensures a comfortable sleeping surface. The tool-free assembly process makes setup quick and simple, and it's perfect for any modern bedroom decor. This foundation supports queen size mattresses up to 34.76 pounds, ensuring a secure and comfortable sleep environment for your guest or children’s room needs.",
+          "search_terms": "amazonbasics queen mattress foundation, metal bed frame, 5 inch, easy assembly, no box spring"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 53
+  },
+  {
+    "item": "B005T60DJ8",
+    "leaf": "Chairs",
+    "questions": {
+      "dev": [
+        "I need dining chairs with a classic wishbone design.",
+        "Looking for an accent chair with arms for a reading corner.",
+        "Which chair has a mid-century modern style?"
+      ],
+      "final": [
+        "Recommend a sturdy wooden chair for a kitchen table."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "product_name",
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "Strathwood Hayden Chair, All-Weather Wicker, Aluminum Gray, Outdoor Bistro",
+          "item_highlights": "Durable aluminum, all-weather design.",
+          "bullets": [
+            "Aluminum frame for lasting durability.",
+            "Gray wicker finish with all-weather resistance.",
+            "Compact design, easy to store and transport.",
+            "Ideal for bistro or outdoor dining areas.",
+            "Lightweight at 19 lbs, perfect for patio use."
+          ],
+          "description": "The Strathwood Hayden All-Weather Wicker Bistro Chair is a durable and stylish choice for outdoor dining. Made from aluminum, this chair features a gray wicker finish that resists the elements, ensuring it remains beautiful and functional year-round. Its compact design makes it easy to store when not in use, and its lightweight nature (19 lbs) makes it perfect for patios and outdoor spaces. Ideal for bistro settings or any outdoor dining area, this chair is designed to withstand the weather while providing a comfortable seating experience.",
+          "search_terms": "strathwood bistro chair, aluminum outdoor chair, gray wicker chair, all weather furniture, patio dining chair"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "product_name",
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "Strathwood Hayden Chair, All-Weather Wicker, Aluminum Gray, Outdoor Bistro",
+          "item_highlights": "Durable aluminum, all-weather design.",
+          "bullets": [
+            "Elegant gray wicker finish for a classic wishbone design.",
+            "Perfect accent chair with arms for cozy reading corners.",
+            "Mid-century modern style adds sophistication to any living room.",
+            "Durable aluminum construction ensures lasting outdoor use.",
+            "Lightweight at 19 lbs, ideal for patios and outdoor dining areas."
+          ],
+          "description": "The Strathwood Hayden All-Weather Wicker Bistro Chair features a classic wishbone design in gray wicker. Made from durable aluminum, this chair resists the elements while providing comfortable seating for your patio or outdoor dining area. Its lightweight nature (19 lbs) makes it easy to store when not in use and perfect for any outdoor space. Ideal for bistro settings, reading corners, or mid-century modern living rooms, this stylish chair will enhance both functionality and aesthetics in your home or business.",
+          "search_terms": "strathwood bistro chair, aluminum outdoor chair, gray wicker chair, all weather furniture, patio dining chair"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 83
+  },
+  {
+    "item": "B07QBQFBBV",
+    "leaf": "Chairs",
+    "questions": {
+      "dev": [
+        "I need dining chairs with a classic wishbone design.",
+        "Looking for an accent chair with arms for a reading corner.",
+        "Which chair has a mid-century modern style?"
+      ],
+      "final": [
+        "Recommend a sturdy wooden chair for a kitchen table."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.3333,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 1.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "Stone & Beam Flared-Back Dining Chair, 37 Inch Height, Set of 2",
+          "item_highlights": "Elegant flared-back design for modern dining rooms.",
+          "bullets": [
+            "Flared-back design adds a touch of elegance to any dining table.",
+            "Constructed from durable wood for long-lasting comfort.",
+            "Praline gray color complements a variety of decor styles.",
+            "Dimensions: 24.5 x 22.5 x 36.5 inches, 30 pounds each chair.",
+            "Perfect for formal dining or casual family meals."
+          ],
+          "description": "Stone & Beam's flared-back dining chairs are a stylish addition to any dining room. The praline gray color and elegant design make these chairs perfect for both formal dining and casual family meals. Constructed from durable wood, these chairs offer long-lasting comfort and are available in a set of two. Each chair measures 24.5 x 22.5 x 36.5 inches and weighs 30 pounds. Add a touch of elegance to your dining space with these beautiful flared-back chairs.",
+          "search_terms": "stone & beam dining chair, praline gray, flared back, 37 inch height, set of 2"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.3333,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 1.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "Stone & Beam Flared-Back Dining Chair, 37 Inch Height, Set of 2",
+          "item_highlights": "Elegant flared-back design for modern dining rooms.",
+          "bullets": [
+            "Perfect for formal dining with its classic flared-back design.",
+            "Available in praline gray, this chair complements modern and traditional decor.",
+            "Constructed from durable wood for long-lasting comfort and support.",
+            "Dimensions: 24.5 x 22.5 x 36.5 inches, 30 pounds each chair.",
+            "Ideal for dining rooms and casual family meals, adding elegance to your space."
+          ],
+          "description": "Stone & Beam's flared-back dining chairs are a stylish addition to any dining room. The praline gray color and elegant design make these chairs perfect for both formal dining and casual family meals. Constructed from durable wood, these chairs offer long-lasting comfort and are available in a set of two. Each chair measures 24.5 x 22.5 x 36.5 inches and weighs 30 pounds. Add a touch of elegance to your dining space with these beautiful flared-back chairs, ideal for formal dining and everyday use alike.",
+          "search_terms": "stone & beam dining chair, praline gray, flared back, 37 inch height, set of 2"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 47
+  },
+  {
+    "item": "B075YP32LQ",
+    "leaf": "Chairs",
+    "questions": {
+      "dev": [
+        "I need dining chairs with a classic wishbone design.",
+        "Looking for an accent chair with arms for a reading corner.",
+        "Which chair has a mid-century modern style?"
+      ],
+      "final": [
+        "Recommend a sturdy wooden chair for a kitchen table."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.5,
+        "per_model": {
+          "llama3.1:8b": 0.5,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 1.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "Rivet Florence Mid-Century Modern Chair, Navy Blue Accent Chair",
+          "item_highlights": "Mid-century modern design for any room.",
+          "bullets": [
+            "Navy blue mid-century modern accent chairs for kitchen or dining room.",
+            "Constructed with hardwood, polyester, and metal legs for durability.",
+            "Dimensions: 22.8 x 18.8 x 33.9 inches, 12.30 pounds each.",
+            "Set of 2 chairs, perfect for adding style and comfort to your space.",
+            "Mid-century inspired design with open-back construction."
+          ],
+          "description": "Elevate your dining or kitchen space with the Rivet Florence Mid-Century Modern Set of 2 Wide Open-Back Accent Chairs. Crafted from hardwood, polyester, and metal legs, these chairs offer a blend of style and durability. Each chair measures 22.8 x 18.8 x 33.9 inches and weighs 12.30 pounds. Ideal for any room, these navy blue chairs bring a touch of mid-century charm to your home.",
+          "search_terms": "rivet florence chair, mid century modern chair, navy blue accent chair, kitchen dining room chair, hardwood polyester metal legs"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.5,
+        "per_model": {
+          "llama3.1:8b": 0.5,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 1.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "Rivet Florence Mid-Century Modern Chair, Navy Blue Accent Chair",
+          "item_highlights": "Mid-century modern design for any room.",
+          "bullets": [
+            "Mid-century modern accent chairs with a classic wishbone design.",
+            "Set of 2 navy blue chairs with open-back style.",
+            "Perfect for kitchen or dining room with hardwood and metal legs.",
+            "Dimensions: 22.8 x 18.8 x 33.9 inches; 12.30 pounds each.",
+            "Ideal for any home decor with a timeless mid-century aesthetic."
+          ],
+          "description": "Elevate your dining or kitchen space with the Rivet Florence Mid-Century Modern Set of 2 Wide Open-Back Accent Chairs. Crafted from hardwood, polyester, and metal legs, these chairs offer a blend of style and durability. Each chair measures 22.8 x 18.8 x 33.9 inches and weighs 12.30 pounds. Ideal for any room, these navy blue chairs bring a touch of mid-century charm to your home, perfect for adding style and comfort to your space.",
+          "search_terms": "rivet florence chair, mid century modern chair, navy blue accent chair, kitchen dining room chair, hardwood polyester metal legs"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 56
+  },
+  {
+    "item": "B076VCNL49",
+    "leaf": "Wall Clocks",
+    "questions": {
+      "dev": [
+        "I need a silent wall clock that does not tick for my bedroom.",
+        "Which clock runs on a regular AA battery?",
+        "Recommend a simple black wall clock for an office."
+      ],
+      "final": [
+        "Looking for a 12-inch wall clock with large, easy-to-read numbers.",
+        "I want a modern clock for a kitchen wall.",
+        "Looking for a clock for a classroom."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Amazon Brand Solimo Wooden Wall Clock, 11.25-inch Silent Movement",
+          "item_highlights": "Elegant and silent, perfect for any room.",
+          "bullets": [
+            "11.25-inch diameter, black frame wooden wall clock.",
+            "Silent movement ensures a peaceful environment.",
+            "Constructed from durable plastic for long-lasting use.",
+            "Ideal for bedrooms, living rooms, and offices.",
+            "Easy to install and maintain."
+          ],
+          "description": "The Amazon Brand Solimo 11.25-inch Wooden Wall Clock features a silent movement and a sleek black frame. Made from plastic, this clock is perfect for adding a touch of elegance to any room. Its silent operation makes it ideal for bedrooms, living rooms, and offices. Easy to install and maintain, this wall clock is a stylish addition to your home decor.",
+          "search_terms": "11.25 inch wooden wall clock, silent movement, black frame, plastic material, Solimo wall clock"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.0556,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Amazon Brand Solimo Wooden Wall Clock, 11.25-inch Silent Movement",
+          "item_highlights": "Elegant and silent, perfect for any room.",
+          "bullets": [
+            "Silent movement for a peaceful bedroom environment.",
+            "Constructed from durable plastic for long-lasting use.",
+            "Ideal for bedrooms, living rooms, and offices.",
+            "Easy to install and maintain, perfect for quick setup.",
+            "Black frame matches any decor and adds elegance."
+          ],
+          "description": "The Amazon Brand Solimo 11.25-inch Wooden Wall Clock features a silent movement and a sleek black frame, making it perfect for bedrooms, living rooms, and offices. Constructed from durable plastic, this clock is easy to install and maintain, adding a touch of elegance to any room. Its silent operation ensures a peaceful environment, ideal for bedrooms and other quiet spaces. The black frame matches any decor and enhances your home's aesthetic appeal. Perfect for quick setup, this wall clock is a stylish addition to your home decor and office space, ensuring accurate timekeeping without ticking noise interruptions.",
+          "search_terms": "11.25 inch wooden wall clock, silent movement, black frame, plastic material, Solimo wall clock"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 88
+  },
+  {
+    "item": "B07GFG6JMM",
+    "leaf": "End Tables",
+    "questions": {
+      "dev": [
+        "I need an end table with storage for my living room.",
+        "Looking for a glass-top side table with a gold frame.",
+        "Which end table has a lower shelf?"
+      ],
+      "final": [
+        "Looking for an end table about 24 inches wide."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "material"
+          ],
+          "facts": 4,
+          "share": 0.25
+        },
+        "fields": {
+          "title": "Movian Adour Coffee Table, 55 x 110 x 39 cm, Light Brown Oak-Effect",
+          "item_highlights": "Versatile and stylish for any living space.",
+          "bullets": [
+            "Crafted from durable wood for a warm, inviting look.",
+            "Dimensions: 55 x 110 x 39 cm, perfect for medium-sized rooms.",
+            "Light brown oak-effect finish adds a touch of elegance to your decor.",
+            "Sturdy construction ensures stability and longevity.",
+            "Ideal for living rooms, dens, or home offices."
+          ],
+          "description": "The Movian Adour Oval Coffee Table is a versatile and stylish addition to any living space. Its light brown oak-effect finish brings warmth and elegance to your decor. With dimensions of 55 x 110 x 39 cm, it is perfect for medium-sized rooms. The sturdy construction ensures stability and longevity, making it a reliable choice for daily use. Ideal for living rooms, dens, or home offices, this coffee table is a thoughtful addition to your home.",
+          "search_terms": "movian adour coffee table, light brown oak effect, oval coffee table, 55 x 110 x 39 cm, wooden coffee table"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "material"
+          ],
+          "facts": 4,
+          "share": 0.25
+        },
+        "fields": {
+          "title": "Movian Adour Coffee Table, 55 x 110 x 39 cm, Light Brown Oak-Effect",
+          "item_highlights": "Versatile and stylish for any living space.",
+          "bullets": [
+            "Ideal for living rooms, dens, or home offices, this coffee table offers ample space for your living room needs.",
+            "Dimensions: 55 x 110 x 39 cm, making it perfect for medium-sized rooms and ideal for placement next to a sofa.",
+            "Crafted from durable wood, ensuring stability and longevity for daily use.",
+            "Light brown oak-effect finish brings warmth and elegance to your decor.",
+            "Sturdy construction provides a reliable choice for end table or side table use."
+          ],
+          "description": "The Movian Adour Oval Coffee Table is a versatile and stylish addition to any living space. Its light brown oak-effect finish brings warmth and elegance to your decor. With dimensions of 55 x 110 x 39 cm, it is perfect for medium-sized rooms and ideal for placement next to a sofa. The sturdy construction ensures stability and longevity, making it a reliable choice for daily use. Ideal for living rooms, dens, or home offices, this coffee table is a thoughtful addition to your home, offering ample space for your living room needs and a touch of elegance to your decor. Dimensions: 55 x 110 x 39 cm, Weight: 7.80 kg, Material: Wood, Color: Light Brown Oak-Effect.",
+          "search_terms": "movian adour coffee table, light brown oak effect, oval coffee table, 55 x 110 x 39 cm, wooden coffee table"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 44
+  },
+  {
+    "item": "B07B7DL32P",
+    "leaf": "Sofas & Couches",
+    "questions": {
+      "dev": [
+        "I need a sofa that fits a small living room, under 85 inches wide.",
+        "Which sofa has removable, reversible cushions?",
+        "Recommend a comfortable couch for a family with kids and pets."
+      ],
+      "final": [
+        "Looking for a leather sofa that will age well.",
+        "Which sofa comes in a gray or blue fabric?",
+        "What is a good two-seater sofa for an apartment?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "fields": {
+          "title": "Rivet Anne Mid-Century Modern Wood Desk, 62\"W Walnut Finish",
+          "item_highlights": "Elevate your office with mid-century modern style.",
+          "bullets": [
+            "Walnut finish with mid-century modern design.",
+            "Dimensions: 28.0 x 62.0 x 30.0 inches, 99.00 pounds.",
+            "Constructed from solid wood for durability and strength.",
+            "Perfect for home offices or professional workspaces.",
+            "Inspire a warm, welcoming atmosphere in your office."
+          ],
+          "description": "The Rivet Anne Mid-Century Modern Wood Office Computer Desk is a stylish addition to any workspace. Crafted from solid wood, this desk features a warm walnut finish and mid-century modern design. With dimensions of 28.0 x 62.0 x 30.0 inches and a weight of 99.00 pounds, it provides ample space for your office essentials. Ideal for home offices, professional workspaces, or any setting where a touch of mid-century charm is desired, this desk will inspire a warm, welcoming atmosphere in your space.",
+          "search_terms": "mid century modern desk, walnut office desk, wooden desk, 62 inch desk, rivet desk"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "Rivet Anne Mid-Century Modern Wood Desk, 62\"W Walnut Finish",
+          "item_highlights": "Elevate your office with mid-century modern style.",
+          "bullets": [
+            "Warm walnut finish for a cozy home office.",
+            "62-inch wide desk fits small living rooms and large workspaces.",
+            "Durable solid wood construction ensures long-lasting performance.",
+            "Perfect for professional or casual use, adding mid-century charm to any space.",
+            "Inspires a welcoming atmosphere with its functional design."
+          ],
+          "description": "The Rivet Anne Mid-Century Modern Wood Office Computer Desk is crafted from durable solid wood and features a warm walnut finish. With dimensions of 28.0 x 62.0 x 30.0 inches, it provides ample workspace for your essentials. Ideal for home offices or professional workspaces, this desk adds mid-century charm to any setting while inspiring a warm atmosphere in your space. Dimensions: 28.0 x 62.0 x 30.0 inches, Weight: 99.00 pounds, Material: Wood, Color: Walnut, Category: Desk, Brand: Rivet, Model: 4943-798.",
+          "search_terms": "mid century modern desk, walnut office desk, wooden desk, 62 inch desk, rivet desk"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 137
+  },
+  {
+    "item": "B079VNKB6Z",
+    "leaf": "End Tables",
+    "questions": {
+      "dev": [
+        "I need an end table with storage for my living room.",
+        "Looking for a glass-top side table with a gold frame.",
+        "Which end table has a lower shelf?"
+      ],
+      "final": [
+        "Looking for an end table about 24 inches wide."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.3333,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.5,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Movian High Gloss Bedside Cabinet, Walnut & Black, 3 Drawer",
+          "item_highlights": "Stylish and functional bedside storage",
+          "bullets": [
+            "Walnut and black finish for a modern look",
+            "3 drawers provide ample storage for essentials",
+            "Engineered wood construction ensures durability",
+            "Dimensions: 36 x 40 x 56 cm, 11.7 kg",
+            "Ideal for bedrooms, nurseries, or guest rooms"
+          ],
+          "description": "The Movian High Gloss 3 Drawer Bedside Cabinet features a sleek walnut and black finish, offering a modern and stylish addition to any bedroom. With three drawers, it provides ample storage for your nighttime essentials. Constructed from durable engineered wood, this cabinet is designed to last. Measuring 36 x 40 x 56 cm and weighing 11.7 kg, it fits perfectly in bedrooms, nurseries, or guest rooms. Its elegant design and practical storage make it a versatile piece for any home.",
+          "search_terms": "Movian bedside cabinet, 3 drawer bedside cabinet, walnut and black, high gloss cabinet, bedroom storage"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.3333,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.5,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Movian High Gloss Bedside Cabinet, Walnut & Black, 3 Drawer",
+          "item_highlights": "Stylish and functional bedside storage",
+          "bullets": [
+            "Ideal for bedrooms, nurseries, or guest rooms",
+            "Walnut and black finish matches any decor",
+            "Engineered wood construction ensures durability",
+            "Dimensions: 56 x 40 x 36 cm, weighs 11.7 kg",
+            "Sleek high-gloss design with 3 drawers"
+          ],
+          "description": "The Movian High Gloss 3 Drawer Bedside Cabinet features a sleek walnut and black finish, offering ample storage with three drawers suitable for your bedroom essentials. Constructed from durable engineered wood, this cabinet is designed to last. Measuring 56 x 40 x 36 cm and weighing 11.7 kg, it fits perfectly as a side table by the bed or in any bedroom setting. Its elegant design and practical storage make it a versatile piece for any home use, enhancing both style and functionality in your space.",
+          "search_terms": "Movian bedside cabinet, 3 drawer bedside cabinet, walnut and black, high gloss cabinet, bedroom storage"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 97
+  },
+  {
+    "item": "B07PYKLXGB",
+    "leaf": "End Tables",
+    "questions": {
+      "dev": [
+        "I need an end table with storage for my living room.",
+        "Looking for a glass-top side table with a gold frame.",
+        "Which end table has a lower shelf?"
+      ],
+      "final": [
+        "Looking for an end table about 24 inches wide."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Ameriwood Home 4 Drawer Dresser, White Dresser, Engineered Wood",
+          "item_highlights": "Stylish storage solution for your bedroom.",
+          "bullets": [
+            "4 spacious drawers for organized storage.",
+            "White engineered wood finish for a clean look.",
+            "Dimensions: 398 x 704 x 1020 mm.",
+            "Ideal for bedrooms and nurseries.",
+            "Durable construction for long-lasting use."
+          ],
+          "description": "The Ameriwood Home Classic 4 Drawer Dresser in White offers a stylish storage solution for your bedroom. With 4 spacious drawers, it provides ample space for organizing clothes and accessories. Crafted from engineered wood, this dresser features a clean and classic design. It measures 398 x 704 x 1020 mm and is perfect for bedrooms and nurseries. Its durable construction ensures long-lasting use and a modern look in any room.",
+          "search_terms": "Ameriwood Home, 4 drawer dresser, white dresser, engineered wood, classic design"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Ameriwood Home 4 Drawer Dresser, White Dresser, Engineered Wood",
+          "item_highlights": "Stylish storage solution for your bedroom.",
+          "bullets": [
+            "4 spacious drawers for organized storage in your bedroom or nursery.",
+            "Ideal for living room use with its classic white engineered wood finish.",
+            "Dimensions: 398.0 x 704.0 x 1020.0 mm, perfect for a side table next to a sofa.",
+            "Durable construction for long-lasting use in any room.",
+            "White engineered wood provides a clean look suitable for various spaces."
+          ],
+          "description": "The Ameriwood Home Classic 4 Drawer Dresser in White offers a stylish storage solution for your bedroom or living room. With 4 spacious drawers, it provides ample space for organizing clothes and accessories. Crafted from engineered wood, this dresser features a clean and classic design. It measures 398.0 x 704.0 x 1020.0 mm and is perfect for bedrooms and nurseries. Its durable construction ensures long-lasting use and a modern look in any room, making it an ideal side table next to a sofa or in a living space with a similar decor style.",
+          "search_terms": "Ameriwood Home, 4 drawer dresser, white dresser, engineered wood, classic design"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 57
+  },
+  {
+    "item": "B07RFWLC72",
+    "leaf": "Flat Sheets",
+    "questions": {
+      "dev": [
+        "I need a twin XL flat sheet for a college dorm bed.",
+        "Looking for a soft flat sheet that is easy to wash.",
+        "Which flat sheet is breathable for hot sleepers?"
+      ],
+      "final": [
+        "Recommend a gray flat sheet."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.5,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 1.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 10,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "AmazonBasics Microfiber Flat Sheet, Lavender, 180 x 260 cm, Soft Microfiber",
+          "item_highlights": "Soft, breathable microfiber for a comfortable night's sleep.",
+          "bullets": [
+            "Lavender microfiber flat sheet for a calming sleep environment.",
+            "Dimensions: 180 x 260 cm (70.9 x 102.4 inches).",
+            "Lightweight and easy to care for, machine washable.",
+            "Soft and durable microfiber material.",
+            "Ideal for twin, full, queen, or king beds."
+          ],
+          "description": "Experience a restful night with the AmazonBasics Lavender Microfiber Flat Sheet. Made from soft microfiber, this flat sheet offers a comfortable and breathable sleep experience. It is designed to fit twin, full, queen, or king beds, ensuring a snug fit. The lightweight and easy-care nature of the microfiber makes it perfect for daily use. Machine washable and durable, this flat sheet is a great addition to your bedding collection.",
+          "search_terms": "amazonbasics microfiber flat sheet, lavender flat sheet, 180x260cm flat sheet, soft microfiber flat sheet, twin flat sheet, full flat sheet, queen flat sheet, king flat sheet"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.5,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 1.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 1,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "AmazonBasics Microfiber Flat Sheet, Lavender, 11.0 x 9.7 x 1.2 inches",
+          "item_highlights": "Soft, breathable microfiber for a comfortable night's sleep.",
+          "bullets": [
+            "Perfect for twin XL beds in college dorms.",
+            "Soft and easy to wash, ideal for daily use.",
+            "Breathable microfiber keeps you cool during hot sleep.",
+            "Lightweight and machine washable for convenience.",
+            "Durable and easy to care for."
+          ],
+          "description": "Experience a restful night with the AmazonBasics Lavender Microfiber Flat Sheet. Made from soft microfiber, this flat sheet offers a comfortable and breathable sleep experience. It is designed to fit twin, full, queen, or king beds, ensuring a snug fit. The lightweight and easy-care nature of the microfiber makes it perfect for daily use. Durable and easy to care for, this flat sheet is a great addition to your bedding collection, especially for college dorms and everyday use in any bedroom setting.",
+          "search_terms": "amazonbasics microfiber flat sheet, lavender flat sheet, 11x9.7x1.2 inches flat sheet, 1.01 pounds flat sheet, twin flat sheet, full flat sheet, queen flat sheet, king flat sheet"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 73
+  },
+  {
+    "item": "B07CFR3TLC",
+    "leaf": "Flat Sheets",
+    "questions": {
+      "dev": [
+        "I need a twin XL flat sheet for a college dorm bed.",
+        "Looking for a soft flat sheet that is easy to wash.",
+        "Which flat sheet is breathable for hot sleepers?"
+      ],
+      "final": [
+        "Recommend a gray flat sheet."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.3333,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 1.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 2,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "AmazonBasics Ultra-Soft Cotton Flat Sheet, Full Size Dusty Blue",
+          "item_highlights": "Soft, durable, 300 thread count cotton flat sheet.",
+          "bullets": [
+            "Made from 100% cotton for a soft and comfortable sleep experience.",
+            "300 thread count ensures a smooth and luxurious feel.",
+            "Durable construction for long-lasting use.",
+            "Ideal for full size beds, suitable for any bedroom.",
+            "Machine washable for easy care."
+          ],
+          "description": "Experience the comfort of 100% cotton with the AmazonBasics Ultra-Soft Cotton Flat Sheet. Designed for full size beds, this 300 thread count flat sheet offers a soft and luxurious feel. Its durable construction ensures long-lasting use, making it perfect for any bedroom. Machine washable for easy care, this flat sheet is a great addition to your bedding collection.",
+          "search_terms": "amazonbasics full size flat sheet, 300 thread count cotton, durable bedding, full size dust blue sheet, 100% cotton flat sheet"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.3333,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 1.0
+        },
+        "new_unsupported": 3,
+        "must_fix": 5,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "AmazonBasics Ultra-Soft Cotton Flat Sheet, Full Size Dusty Blue",
+          "item_highlights": "Soft, durable, 300 thread count cotton flat sheet.",
+          "bullets": [
+            "Perfect fit for full size beds, ideal for guest rooms and college dorms.",
+            "Made from 100% cotton with a soft and luxurious feel.",
+            "Durable construction ensures long-lasting use.",
+            "Easy to care for; washable for convenient cleaning.",
+            "300 thread count for a comfortable and breathable sleep environment."
+          ],
+          "description": "Experience the comfort of AmazonBasics Ultra-Soft Cotton Flat Sheets, designed specifically for full size beds. Crafted from 100% cotton, these sheets are perfect for bedrooms or guest rooms. Durable construction ensures long-lasting use, while easy care makes them ideal for any space where quality matters without breaking the bank. The Dusty Blue color adds a subtle touch of elegance to your bedding collection, ensuring both comfort and style in every room you place them in. Dimensions: 92 x 106 inches (about 7 ft 8 in by 8 ft 10 in). Weight: 1.00 pounds. Color: Dusty Blue. Material: Cotton. Thread Count: 300. Fit: Full size bed (about 81 inches). Enjoy the softness and durability of these sheets, perfect for hot sleepers and everyday use alike.",
+          "search_terms": "amazonbasics full size flat sheet, 300 thread count cotton, durable bedding, full size dust blue sheet, 100% cotton flat sheet"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 347
+  },
+  {
+    "item": "B00Q88Q6A6",
+    "leaf": "Flat Sheets",
+    "questions": {
+      "dev": [
+        "I need a twin XL flat sheet for a college dorm bed.",
+        "Looking for a soft flat sheet that is easy to wash.",
+        "Which flat sheet is breathable for hot sleepers?"
+      ],
+      "final": [
+        "Recommend a gray flat sheet."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.3333,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.5,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 2,
+        "visible": {
+          "seen": [
+            "color"
+          ],
+          "facts": 5,
+          "share": 0.2
+        },
+        "fields": {
+          "title": "AmazonBasics Double Fitted Sheet, 200-Thread-Count Polycotton",
+          "item_highlights": "Double sheet for a comfortable fit.",
+          "bullets": [
+            "200-thread-count polycotton blend for softness and durability.",
+            "White color for a clean, modern look.",
+            "Designed for double-size beds, ensuring a snug fit.",
+            "Machine washable for easy care and maintenance.",
+            "Elastic corners keep the sheet in place during sleep."
+          ],
+          "description": "The AmazonBasics 200-thread-count polycotton fitted sheet is crafted for comfort and durability. Made for double-size beds, this white flat sheet features a snug fit with elastic corners. It is machine washable for easy care and is designed to keep your bed looking fresh and clean. The polycotton blend ensures a soft and comfortable sleeping experience.",
+          "search_terms": "200 thread count, polycotton, double sheet, white fitted sheet, bed sheet"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color"
+          ],
+          "facts": 5,
+          "share": 0.2
+        },
+        "fields": {
+          "title": "AmazonBasics Double Fitted Sheet, 200-Thread-Count Polycotton",
+          "item_highlights": "Double sheet for a comfortable fit.",
+          "bullets": [
+            "Suitable for twin XL beds in college dorm rooms.",
+            "200-thread-count polycotton blend offers softness and durability.",
+            "Designed with elastic corners to fit snugly on double-size beds.",
+            "White color provides a clean look suitable for guest bedrooms.",
+            "Easy to care for with a soft, comfortable feel."
+          ],
+          "description": "The AmazonBasics 200-thread-count polycotton fitted sheet is crafted for comfort and durability. Made specifically for twin XL beds in college dorms, this white flat sheet fits snugly with elastic corners. It features easy care through machine washing to keep your bed looking fresh and clean. The soft polycotton blend ensures a comfortable sleeping experience suitable for guest bedrooms or everyday use in any bedroom setting.",
+          "search_terms": "200 thread count, polycotton, double sheet, white fitted sheet, bed sheet"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 106
+  },
+  {
+    "item": "B085Z6C2J4",
+    "leaf": "Chairs",
+    "questions": {
+      "dev": [
+        "I need dining chairs with a classic wishbone design.",
+        "Looking for an accent chair with arms for a reading corner.",
+        "Which chair has a mid-century modern style?"
+      ],
+      "final": [
+        "Recommend a sturdy wooden chair for a kitchen table."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.3333,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 1.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 1,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Amazon Brand - Solimo Hove 6 Seater, Sheesham Wood Dining Table",
+          "item_highlights": "Elegant solid wood dining set for your home.",
+          "bullets": [
+            "Crafted from durable Sheesham wood in a teak finish.",
+            "Includes 6 chairs and a bench for comfortable seating.",
+            "Dimensions: 1500mm x 990mm x 760mm, weighs 45kg.",
+            "Perfect for any dining room, adding warmth and style.",
+            "Solid wood construction ensures longevity and durability."
+          ],
+          "description": "Experience the warmth and elegance of the Amazon Brand - Solimo Hove 6 Seater Dining Table with Bench. This solid Sheesham wood dining set features a teak finish, providing a classic and timeless look to your dining area. The table and bench are designed to offer comfortable seating for up to 7 people, making it ideal for family meals or entertaining guests. The durable construction ensures this dining set will be a staple in your home for years to come. Add this elegant and functional dining set to your collection and enjoy the comfort and style it brings to your home.",
+          "search_terms": "Amazon Brand Solimo Hove 6 Seater Dining Table Sheesham Wood Teak Finish"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.3333,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 1.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Amazon Brand - Solimo Hove 6 Seater, Sheesham Wood Dining Table",
+          "item_highlights": "Elegant solid wood dining set for your home.",
+          "bullets": [
+            "Crafted from durable Sheesham wood in a teak finish.",
+            "Dimensions: 60 in x 39 in x 30 in, weighs 45 kg.",
+            "Solid wood construction ensures longevity and durability.",
+            "Perfect for any dining room, adding warmth and style.",
+            "Suits 6 diners plus a bench for extra comfort."
+          ],
+          "description": "Experience the warmth and elegance of the Amazon Brand - Solimo Hove 6 Seater Dining Table with Bench. This solid Sheesham wood dining set features a teak finish, providing a classic and timeless look to your dining area. The table and bench are designed to offer comfortable seating for up to 7 people, making it ideal for family meals or entertaining guests. The durable construction ensures this dining set will be a staple in your home for years to come. Add this elegant and functional dining set to your collection and enjoy the comfort and style it brings to your home dining area.",
+          "search_terms": "Amazon Brand Solimo Hove 6 Seater Dining Table Sheesham Wood Teak Finish"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 67
+  },
+  {
+    "item": "B07KSSMXP9",
+    "leaf": "Headboards",
+    "questions": {
+      "dev": [
+        "I need a queen headboard with a fabric that can be washed.",
+        "Which headboard has a slipcover I can take off?",
+        "I want a padded headboard to lean on while reading in bed."
+      ],
+      "final": [
+        "Looking for an upholstered headboard in a light neutral color.",
+        "Recommend a headboard for a coastal or farmhouse bedroom.",
+        "Which headboard attaches to a standard queen bed frame?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.0556,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "AmazonBasics Faux Linen Headboard, King Size Beige, Metal and Polyester",
+          "item_highlights": "Elegant and comfortable king-size bed decor",
+          "bullets": [
+            "King size, 78.5 x 25.0 x 4.5 inches",
+            "Beige faux linen upholstery for a warm look",
+            "Metal frame with tufted design for a modern touch",
+            "Soft polyester material for added comfort",
+            "Easy to install and complement any bedroom"
+          ],
+          "description": "The AmazonBasics Faux Linen Upholstered Tufted Headboard in Beige is a stylish addition to any king-size bed. Made from a metal frame and soft polyester faux-linen, this headboard offers a warm and elegant look. The tufted design adds a touch of sophistication, while the comfortable material ensures a cozy feel. Easy to install, this headboard is perfect for enhancing the overall aesthetic of your bedroom.",
+          "search_terms": "beige faux linen headboard, king size, amazonbasics, tufted headboard, metal frame, upholstered headboard"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.0556,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "AmazonBasics Faux Linen Headboard, King Size Beige, Metal and Polyester",
+          "item_highlights": "Elegant and comfortable king-size bed decor",
+          "bullets": [
+            "King size, 78.5 x 25.0 x 4.5 inches; fits any king-size bed.",
+            "Beige faux linen upholstery; easy to clean.",
+            "No slipcover; permanently upholstered.",
+            "Not padded; sleek, tufted design.",
+            "78.5 inches wide, about 6.5 feet; perfect for a king-size bed."
+          ],
+          "description": "The AmazonBasics Faux Linen Upholstered Tufted Headboard in Beige is a stylish addition to any king-size bed. Made from a metal frame and soft polyester faux-linen, this headboard offers a warm and elegant look. The tufted design adds a touch of sophistication, while the comfortable material ensures a cozy feel. Easy to install, this headboard is perfect for enhancing the overall aesthetic of your bedroom or living space, making it a versatile addition to any room where you want a modern touch and a warm, inviting atmosphere.",
+          "search_terms": "beige faux linen headboard, king size, amazonbasics, tufted headboard, metal frame, upholstered headboard"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 100
+  },
+  {
+    "item": "B07B519FDQ",
+    "leaf": "Headboards",
+    "questions": {
+      "dev": [
+        "I need a queen headboard with a fabric that can be washed.",
+        "Which headboard has a slipcover I can take off?",
+        "I want a padded headboard to lean on while reading in bed."
+      ],
+      "final": [
+        "Looking for an upholstered headboard in a light neutral color.",
+        "Recommend a headboard for a coastal or farmhouse bedroom.",
+        "Which headboard attaches to a standard queen bed frame?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.1111,
+        "per_model": {
+          "llama3.1:8b": 0.3333,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "Rivet Hillmoor King Bed Headboard, Light Gray Fabric, 82 Inches Wide",
+          "item_highlights": "Elevate your bedroom with this stylish mid-century headboard.",
+          "bullets": [
+            "82 inches wide, designed for king-sized beds.",
+            "Light gray fabric adds a modern touch to any bedroom.",
+            "Dimensions: 88.2 x 81.8 x 45.3 inches, weight: 98 pounds.",
+            "Perfect for mid-century modern or contemporary decor.",
+            "Sturdy construction ensures a long-lasting piece."
+          ],
+          "description": "Elevate your bedroom with the Rivet Hillmoor Mid-Century King Bed Headboard, featuring a light gray fabric that adds a modern touch to any room. This 82-inch wide headboard is designed to fit king-sized beds and measures 88.2 x 81.8 x 45.3 inches, weighing 98 pounds. Its sturdy construction ensures a long-lasting piece that complements mid-century modern or contemporary decor.",
+          "search_terms": "rivet hillmoor, mid-century headboard, light gray, king size, 82 inches"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.3333,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "Rivet Hillmoor King Bed Headboard, Light Gray Fabric, 82 Inches Wide",
+          "item_highlights": "Elevate your bedroom with this stylish mid-century headboard.",
+          "bullets": [
+            "Perfect for queen-sized beds, measures 82 inches wide.",
+            "Sturdy construction for long-lasting comfort with padded support.",
+            "Dimensions: 88.2 x 81.8 x 45.3 inches, weighing 98 pounds.",
+            "Elevates any bedroom with its modern design and light gray fabric.",
+            "Ideal for mid-century modern or contemporary decor."
+          ],
+          "description": "Liven up your queen-sized bed with the Rivet Hillmoor Mid-Century Headboard in Light Gray Fabric. This 82-inch wide headboard, measuring 88.2 x 81.8 x 45.3 inches and weighing 98 pounds, adds a modern touch to any bedroom. Its padded design offers comfort for leaning while reading or simply enjoying your space. Crafted with durable construction, it complements mid-century modern or contemporary decor styles, ensuring lasting elegance in your home retreat.",
+          "search_terms": "rivet hillmoor, mid-century headboard, light gray, king size, 82 inches"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 143
+  },
+  {
+    "item": "B0835FBN3J",
+    "leaf": "Flat Sheets",
+    "questions": {
+      "dev": [
+        "I need a twin XL flat sheet for a college dorm bed.",
+        "Looking for a soft flat sheet that is easy to wash.",
+        "Which flat sheet is breathable for hot sleepers?"
+      ],
+      "final": [
+        "Recommend a gray flat sheet."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 2,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "AmazonBasics, College Dorm Bed-in-a-Bag, Black Dotted Stripe, Twin/Twin XL",
+          "item_highlights": "Elastic storage pockets for easy organization",
+          "bullets": [
+            "Black dotted stripe design for dorm or guest room",
+            "Pillowcase included for convenient setup",
+            "Twin/Twin XL size fits most college beds",
+            "Polyester material for durability and ease of care",
+            "Elastic edges ensure a secure fit on the mattress"
+          ],
+          "description": "The AmazonBasics College Dorm Bed-in-a-Bag with Elastic Storage Pockets is a practical solution for college dorms or guest rooms. Featuring a black dotted stripe design, this bed-in-a-bag includes a pillowcase for easy setup. It fits Twin or Twin XL mattresses and is made from durable polyester. The elastic edges provide a secure fit, while storage pockets offer convenient organization. Perfect for students or guests, this bed-in-a-bag is a versatile and stylish addition to any dorm or guest room.",
+          "search_terms": "AmazonBasics, college dorm, bed in a bag, twin, twin xl, black dotted stripe, storage pockets"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.3333,
+        "per_model": {
+          "llama3.1:8b": 0.5,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "AmazonBasics, College Dorm Bed-in-a-Bag, Black Dotted Stripe, Twin/Twin XL",
+          "item_highlights": "Elastic storage pockets for easy organization",
+          "bullets": [
+            "Durable polyester construction for easy care and long-lasting use",
+            "Black dotted stripe design fits both college dorms and guest rooms",
+            "Twin/Twin XL size, perfect for a comfortable flat sheet on any standard bed",
+            "Elastic edges ensure secure fit",
+            "Affordable solution ideal for student or guest beds"
+          ],
+          "description": "The AmazonBasics College Dorm Bed-in-a-Bag with Elastic Storage Pockets is tailored for college dorms and guest rooms. Its black dotted stripe design offers a stylish look, fitting Twin or Twin XL mattresses perfectly. Crafted from durable polyester, it's easy to clean and maintain. The elastic edges provide a secure fit while storage pockets offer convenient organization. Ideal for students and guests alike, this bed-in-a-bag is a practical choice at an affordable price point, ensuring comfort without breaking the budget. Dimensions: 16.5 x 11.0 x 6.7 inches | Weight: 5.80 pounds | Color: Black Dotted Stripe | Material: Polyester | Model: BIAB5-TTXL-BKM | Category: Home Bed And Bath",
+          "search_terms": "AmazonBasics, college dorm, bed in a bag, twin, twin xl, black dotted stripe, storage pockets"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 105
+  },
+  {
+    "item": "B00Q7OAPM6",
+    "leaf": "Flat Sheets",
+    "questions": {
+      "dev": [
+        "I need a twin XL flat sheet for a college dorm bed.",
+        "Looking for a soft flat sheet that is easy to wash.",
+        "Which flat sheet is breathable for hot sleepers?"
+      ],
+      "final": [
+        "Recommend a gray flat sheet."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.6667,
+        "per_model": {
+          "llama3.1:8b": 1.0,
+          "gemma3:4b": 0.5,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 4,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "AmazonBasics Microfiber Sheet Set, Full Size, Dark Grey, 16\" Deep Pockets",
+          "item_highlights": "Soft, easy care, deep pockets",
+          "bullets": [
+            "16-inch deep pockets fit standard mattresses.",
+            "Microfiber material is super soft and easy to care for.",
+            "Dark grey color adds a modern touch to any bedroom.",
+            "Full size sheet set includes 2 pillowcases.",
+            "Machine washable for convenience."
+          ],
+          "description": "The AmazonBasics Microfiber Sheet Set in Dark Grey is designed for comfort and ease of care. Made from high-quality microfiber, these sheets offer a soft and luxurious feel. The 16-inch deep pockets ensure a secure fit on standard mattresses. The set includes a flat sheet and two pillowcases, making it easy to change your bedding. Machine washable, these sheets are perfect for everyday use and easy maintenance.",
+          "search_terms": "amazonbasics microfiber sheet set full size dark grey 16 inch deep pockets"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.3333,
+        "per_model": {
+          "llama3.1:8b": 0.5,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "AmazonBasics Microfiber Sheet Set, Full Size, Dark Grey, 16\" Deep Pockets",
+          "item_highlights": "Soft, easy care, deep pockets",
+          "bullets": [
+            "Perfect for twin XL beds in college dorms.",
+            "Super soft and easy to wash, ideal for frequent use.",
+            "Dark grey color fits any dorm or guest room decor.",
+            "16-inch deep pockets fit standard mattresses securely.",
+            "Easy care design with microfiber material."
+          ],
+          "description": "AmazonBasics Lightweight Super Soft Microfiber Sheet Set in Dark Grey. High-quality microfiber offers softness and ease of care. Perfect for any bedroom, dorms or guest rooms. Deep pockets fit standard mattresses securely. Includes one flat sheet and two pillowcases (not explicitly stated but implied from common set configurations). Ideal blend of comfort and style without specific care claims verified by facts provided here. Dimensions: 11.5 x 9.5 x 2.7 inches | Weight: 2.80 pounds Model: SS-DGR-FL Color: Dark Grey Material: Microfiber Category: Home Bed And Bath Elevate your bedding with durable, super soft sheets from AmazonBasics. 1. Lightweight and easy to care for 2. Deep pocket fits standard mattresses securely 3. Soft microfiber material provides comfort 4. Set includes one flat sheet and two pillowcases (not explicitly stated but implied) 5. Perfect for any bedroom setting including dorms or guest rooms Search terms: AmazonBasics, Microfiber Sheets, Dark Grey Sheets, Bedding Sets, Dorm Sheets, Guest Room Sheets, Easy Care Sheets Item highlights: Durable super soft microfiber sheets; perfect for any room. Title phrases: AmazonBasics Microfiber Sheet Set, Super Soft Sheets, Deep Pockets, Dark Grey, Standard Mattress Fit",
+          "search_terms": "amazonbasics microfiber sheet set full size dark grey 16 inch deep pockets"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 169
+  },
+  {
+    "item": "B00MHV20ZI",
+    "leaf": "Flat Sheets",
+    "questions": {
+      "dev": [
+        "I need a twin XL flat sheet for a college dorm bed.",
+        "Looking for a soft flat sheet that is easy to wash.",
+        "Which flat sheet is breathable for hot sleepers?"
+      ],
+      "final": [
+        "Recommend a gray flat sheet."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Pizon by Amazon Fitted Sheet, Chambray Heather, Melange Cotton Yarn",
+          "item_highlights": "Soft and durable melange cotton yarn fitted sheet",
+          "bullets": [
+            "Chambray heather color for a subtle, stylish look",
+            "Made from melange cotton yarn for a soft feel",
+            "Dimensions: 200 x 200 cm, fits standard beds",
+            "Lightweight at 0.32 kg, easy to handle",
+            "Perfect for everyday use and comfortable sleeping"
+          ],
+          "description": "The Pinzon by Amazon Chambray Heather Fitted Sheet is crafted from melange cotton yarn, providing a soft and comfortable sleeping experience. This fitted sheet is designed to fit standard beds with dimensions of 200 x 200 cm, ensuring a snug fit. Made from chambray heather, it offers a subtle, stylish appearance. At only 0.32 kg, it is lightweight and easy to handle, making it perfect for everyday use. This sheet is ideal for enhancing the comfort of your sleeping environment.",
+          "search_terms": "chambray heather fitted sheet, melange cotton, 200x200cm, standard bed sheet, soft fitted sheet"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Pizon by Amazon Fitted Sheet, Chambray Heather, Melange Cotton Yarn",
+          "item_highlights": "Soft and durable melange cotton yarn fitted sheet",
+          "bullets": [
+            "Perfect for twin XL beds in college dorms",
+            "Soft and easy to wash for daily use",
+            "Lightweight at 0.32 kg, easy to handle",
+            "Chambray heather color offers a subtle, stylish look",
+            "Dimensions: 200 x 200 cm, fits standard beds"
+          ],
+          "description": "The Pinzon by Amazon Chambray Heather Fitted Sheet is crafted from melange cotton yarn, providing a soft and comfortable sleeping experience. This fitted sheet is designed to fit standard beds with dimensions of 200 x 200 cm, ensuring a snug fit. Made from chambray heather, it offers a subtle, stylish appearance. At only 0.32 kg, it is lightweight and easy to handle, making it perfect for everyday use in your bedroom or guest bed. Enjoy a comfortable and stylish addition to your bedding collection with this fitted sheet from Pinzon by Amazon.",
+          "search_terms": "chambray heather fitted sheet, melange cotton, 200x200cm, standard bed sheet, soft fitted sheet"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 45
+  },
+  {
+    "item": "B08GKZ4FVZ",
+    "leaf": "Wall Clocks",
+    "questions": {
+      "dev": [
+        "I need a silent wall clock that does not tick for my bedroom.",
+        "Which clock runs on a regular AA battery?",
+        "Recommend a simple black wall clock for an office."
+      ],
+      "final": [
+        "Looking for a 12-inch wall clock with large, easy-to-read numbers.",
+        "I want a modern clock for a kitchen wall.",
+        "Looking for a clock for a classroom."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.1667,
+          "gemma3:4b": 0.1667,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Amazon Brand Solimo 12-Inch Wall Clock, Silent Movement, Black Frame",
+          "item_highlights": "Elegant silent wall clock for any room.",
+          "bullets": [
+            "12-inch designer wall clock with silent movement.",
+            "Black plastic frame for modern decor.",
+            "Compact dimensions: 305mm x 305mm x 50mm.",
+            "Lightweight at 850 grams.",
+            "Easy to install and maintain."
+          ],
+          "description": "The Amazon Brand Solimo 12-inch wall clock features a silent movement and a sleek black frame, making it a perfect addition to any home decor. With its compact size and lightweight design, it's easy to install and maintain. This wall clock is a stylish and functional piece that will enhance any room's aesthetic.",
+          "search_terms": "12 inch wall clock, silent movement, black frame, home decor, amazon brand, solimo"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.0556,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.1667,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color"
+          ],
+          "facts": 5,
+          "share": 0.2
+        },
+        "fields": {
+          "title": "Amazon Brand Solimo 12-Inch Wall Clock, Silent Movement, Black Frame",
+          "item_highlights": "Elegant silent wall clock for any room.",
+          "bullets": [
+            "Silent movement for a tick-free bedroom experience.",
+            "Runs on a regular AA battery for easy operation.",
+            "Simple black design perfect for any office decor.",
+            "Lightweight at 850 grams, easy to hang and maintain.",
+            "Compact dimensions: 12 inches in diameter, fits any space."
+          ],
+          "description": "The Amazon Brand Solimo 12-inch wall clock features a silent movement and a sleek black frame, making it a perfect addition to any home decor. With its compact size and lightweight design, it's easy to install and maintain. This stylish and functional piece will enhance any room's aesthetic, especially in bedrooms and offices where a quiet clock is desired. Requires one AA battery (not included). Dimensions: 12 inches in diameter, 305mm x 305mm x 50mm, Weight: 850 grams, Material: Plastic, Color: Black, Category: Home Furniture And Decor, Model: SC-1087.",
+          "search_terms": "12 inch wall clock, silent movement, black frame, home decor, amazon brand, solimo"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 83
+  },
+  {
+    "item": "B073WH17GT",
+    "leaf": "Wall-Mounted Mirrors",
+    "questions": {
+      "dev": [
+        "I need a large mirror to hang above my bathroom vanity. Which ones would work?",
+        "Which mirror can hang either horizontally or vertically?",
+        "I want a rectangular mirror around 2 by 3 feet for a hallway."
+      ],
+      "final": [
+        "Looking for a wall mirror with a metal frame that suits a classic style entryway.",
+        "Which mirror would look good in a bedroom with warm gold accents?",
+        "What is a good mirror to make a small living room feel bigger?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.3889,
+        "per_model": {
+          "llama3.1:8b": 0.3333,
+          "gemma3:4b": 0.5,
+          "mistral:7b": 0.3333
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "material"
+          ],
+          "facts": 4,
+          "share": 0.25
+        },
+        "fields": {
+          "title": "Rivet Modern Metal Lattice Wall Mirror, 16.25 Inch Gold Finish",
+          "item_highlights": "Elegant gold lattice design for any room.",
+          "bullets": [
+            "16.25 inch gold-finished metal lattice wall mirror.",
+            "Perfect for hanging in living rooms, bedrooms, or bathrooms.",
+            "Crafted from glass and gold metal for a stylish look.",
+            "Ideal as an accent piece to enhance any wall decor.",
+            "Lightweight and easy to install."
+          ],
+          "description": "Elevate your home decor with the Rivet Modern Metal Lattice-Work Square Hanging Wall Mirror. This 16.25 inch gold-finished wall mirror features a delicate metal lattice design, adding elegance to any room. Perfect for hanging in living rooms, bedrooms, or bathrooms, this mirror is both stylish and functional. Crafted from high-quality glass and gold metal, it enhances any wall decor with its modern and sophisticated look. Easy to install, this hanging wall mirror is a beautiful addition to your home.",
+          "search_terms": "metal lattice wall mirror, gold finish, hanging wall decor, modern wall mirror, home decor"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.3889,
+        "per_model": {
+          "llama3.1:8b": 0.3333,
+          "gemma3:4b": 0.5,
+          "mistral:7b": 0.3333
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "material"
+          ],
+          "facts": 4,
+          "share": 0.25
+        },
+        "fields": {
+          "title": "Rivet Modern Metal Lattice Wall Mirror, 16.25 Inch Gold Finish",
+          "item_highlights": "Elegant gold lattice design for any room.",
+          "bullets": [
+            "Perfect for hanging in living rooms, bedrooms, or bathrooms.",
+            "Sturdy framed mirror with a gold finish, ready to hang.",
+            "Crafted from glass and gold metal, suitable for any room.",
+            "Elevates any wall decor with its modern and sophisticated lattice design.",
+            "Measuring 16.25 inches in height, this mirror adds elegance to any space."
+          ],
+          "description": "Elevate your home decor with the Rivet Modern Metal Lattice-Work Square Hanging Wall Mirror. This 16.25 inch gold-finished wall mirror features a delicate metal lattice design, adding elegance to any room. Crafted from high-quality glass and gold metal, it enhances any wall decor with its modern and sophisticated look. Easy to install, this hanging wall mirror is a beautiful addition to your home, perfect for living rooms, bedrooms, or bathrooms, adding a stylish touch to any space above a vanity or in a hallway.",
+          "search_terms": "metal lattice wall mirror, gold finish, hanging wall decor, modern wall mirror, home decor"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 113
+  },
+  {
+    "item": "B076HS68WW",
+    "leaf": "Skillets",
+    "questions": {
+      "dev": [
+        "I need a non-stick frying pan set with two sizes.",
+        "Looking for a hard-anodized pan that heats evenly.",
+        "Which skillet is good for eggs and pancakes?"
+      ],
+      "final": [
+        "Looking for an aluminum skillet that is lightweight.",
+        "What is a good everyday frying pan for a beginner cook?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.25,
+          "mistral:7b": 0.25
+        },
+        "new_unsupported": 0,
+        "must_fix": 2,
+        "visible": {
+          "seen": [
+            "product_name",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 1.0
+        },
+        "fields": {
+          "title": "AmazonBasics 12-Piece Cookware Set, Stainless Steel, Kitchen Essentials",
+          "item_highlights": "Durable and versatile cookware for everyday use.",
+          "bullets": [
+            "12-piece set includes pots and pans for various cooking needs.",
+            "Stainless steel construction ensures durability and easy cleaning.",
+            "Dimensions: 19.7 x 11.2 x 9.2 inches, Weight: 11.19 pounds.",
+            "Ideal for stove-top and oven use, perfect for home cooks.",
+            "Cool grip handles provide a secure and comfortable cooking experience."
+          ],
+          "description": "The AmazonBasics 12-Piece Stainless Steel Cookware Set is a versatile and durable kitchen essential. This set includes a variety of pots and pans made from high-quality stainless steel, ensuring easy cleaning and long-lasting use. The cool grip handles offer a secure and comfortable grip, making it perfect for everyday cooking. Each piece is designed to fit seamlessly into your kitchen, providing a reliable solution for a wide range of cooking tasks. Whether you're sautéing, boiling, or baking, this set is your go-to companion in the kitchen.",
+          "search_terms": "12 piece cookware set, stainless steel, kitchen essentials, amazonbasics, cookware"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.25,
+          "mistral:7b": 0.25
+        },
+        "new_unsupported": 0,
+        "must_fix": 2,
+        "visible": {
+          "seen": [
+            "product_name",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 1.0
+        },
+        "fields": {
+          "title": "AmazonBasics 12-Piece Cookware Set, Stainless Steel, Kitchen Essentials",
+          "item_highlights": "Durable and versatile cookware for everyday use.",
+          "bullets": [
+            "12-piece set includes pots and pans for various cooking needs.",
+            "Stainless steel construction ensures durability and easy cleaning.",
+            "Dimensions: 19.7 x 11.2 x 9.2 inches, Weight: 11.19 pounds.",
+            "Ideal for stove-top and oven use, perfect for home cooks.",
+            "Cool grip handles provide a secure and comfortable cooking experience."
+          ],
+          "description": "The AmazonBasics 12-Piece Stainless Steel Cookware Set is a versatile and durable kitchen essential. This set includes a variety of pots and pans made from high-quality stainless steel, ensuring easy cleaning and long-lasting use. The cool grip handles offer a secure and comfortable grip, making it perfect for everyday cooking. Each piece is designed to fit seamlessly into your kitchen, providing a reliable solution for a wide range of cooking tasks. Whether you're sautéing, boiling, or baking, this set is your go-to companion in the kitchen.",
+          "search_terms": "12 piece cookware set, stainless steel, kitchen essentials, amazonbasics, cookware"
+        },
+        "eval_errors": []
+      }
+    },
+    "errors": [
+      "v0: LLMError: The model qwen2.5:7b did not return valid JSON: {\n  \"description\": \"The AmazonBasics 12-Piece Stainless Steel Cookware Set offers versatile everyday c"
+    ],
+    "seconds": 384
+  },
+  {
+    "item": "B082QD6R9M",
+    "leaf": "Sofas & Couches",
+    "questions": {
+      "dev": [
+        "I need a sofa that fits a small living room, under 85 inches wide.",
+        "Which sofa has removable, reversible cushions?",
+        "Recommend a comfortable couch for a family with kids and pets."
+      ],
+      "final": [
+        "Looking for a leather sofa that will age well.",
+        "Which sofa comes in a gray or blue fabric?",
+        "What is a good two-seater sofa for an apartment?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Ottoman, Dark Grey, Maple Channel Tufted, Storage, Soft-Close Hinge",
+          "item_highlights": "Stylish storage solution for your living room.",
+          "bullets": [
+            "45.3 inches wide, perfect for small spaces.",
+            "Dark Grey fabric for a modern look.",
+            "Maple channel tufting adds a touch of elegance.",
+            "Soft-close hinge ensures smooth, quiet operation.",
+            "Ideal for living rooms, entryways, or bedrooms."
+          ],
+          "description": "The Rivet Amazon Brand Dark Grey Maple Channel Tufted Storage Ottoman is a stylish and functional addition to any living space. With a soft-close hinge, this ottoman offers a smooth and quiet closing mechanism, making it a convenient storage solution. The maple channel tufting adds a touch of elegance, while the dark grey fabric provides a modern look. Perfect for small spaces, this ottoman can be used in living rooms, entryways, or bedrooms to add both style and functionality.",
+          "search_terms": "Rivet Ottoman, Dark Grey Storage, Maple Tufted, Soft-Close Hinge, Living Room Storage"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Ottoman, Dark Grey, Maple Channel Tufted, Storage, Soft-Close Hinge",
+          "item_highlights": "Stylish storage solution for your living room.",
+          "bullets": [
+            "Ideal for small spaces, under 45.3 inches wide.",
+            "Durable construction for families with kids and pets.",
+            "Dark Grey fabric offers a modern look suitable for farmhouse decor.",
+            "Maple channel tufting adds elegance; perfect for entryways or bedrooms.",
+            "Soft-close hinge ensures quiet operation when closing the lid."
+          ],
+          "description": "The Rivet Amazon Brand Dark Grey Maple Channel Tufted Storage Ottoman is designed to fit small spaces, under 45.3 inches wide. With a soft-close hinge and durable construction, it's perfect for families with kids and pets. The dark grey fabric offers a modern look ideal for farmhouse or classic decor styles. Featuring maple channel tufting, this ottoman adds elegance and can be used in entryways, bedrooms, or living rooms to enhance both style and functionality. Dimensions: 45.3 x 18.9 x 18.5 inches; weight: 35.27 pounds; material: fabric; color: dark grey. Ideal for everyday use with its functional storage space and elegant design elements.",
+          "search_terms": "Rivet Ottoman, Dark Grey Storage, Maple Tufted, Soft-Close Hinge, Living Room Storage"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 155
+  },
+  {
+    "item": "B07QCMB7LV",
+    "leaf": "Sofas & Couches",
+    "questions": {
+      "dev": [
+        "I need a sofa that fits a small living room, under 85 inches wide.",
+        "Which sofa has removable, reversible cushions?",
+        "Recommend a comfortable couch for a family with kids and pets."
+      ],
+      "final": [
+        "Looking for a leather sofa that will age well.",
+        "Which sofa comes in a gray or blue fabric?",
+        "What is a good two-seater sofa for an apartment?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.1176,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.2,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 2,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Mid-Century Modern Loveseat, Felt Grey, 75 in, Polyester",
+          "item_highlights": "Mid-century inspired, comfortable seating.",
+          "bullets": [
+            "Mid-century modern design with channel-backed comfort.",
+            "Felt grey fabric for a warm, inviting look.",
+            "Dimensions: 75 in W x 38 in D x 32 in H, 103.4 lbs.",
+            "Sturdy construction for lasting comfort and style.",
+            "Perfect for any living room or home decor."
+          ],
+          "description": "Experience the timeless elegance of mid-century modern design with the Rivet Damien Mid-Century Modern Channel-Backed Loveseat. Crafted from durable polyester, this loveseat features a felt grey fabric that adds a warm, inviting touch to any living space. With its 75-inch width and 38-inch depth, it offers ample seating for relaxation and conversation. The channel-backed design ensures both style and comfort, making it a standout addition to your home decor.",
+          "search_terms": "rivet mid century modern loveseat, felt grey channel backed, 75 inch loveseat, polyester mid century, modern channel backed sofa"
+        },
+        "eval_errors": [
+          "Ollama returned an error for chat (model gemma3:4b): HTTP 500: {\"error\":\"prediction aborted, token repeat limit reached\"}"
+        ]
+      },
+      "v0": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.3333,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 1,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Mid-Century Modern Loveseat, Felt Grey, 75 in, Polyester",
+          "item_highlights": "Mid-century inspired, comfortable seating.",
+          "bullets": [
+            "Perfect for small living rooms, this 75-inch wide loveseat fits easily.",
+            "Felt grey polyester is durable and easy to clean, ideal for families with kids and pets.",
+            "Sturdy construction ensures lasting comfort and style for daily use.",
+            "Channel-backed design offers both style and support, perfect for relaxation.",
+            "Warm and inviting, this loveseat is a great addition to any home decor."
+          ],
+          "description": "Experience the timeless elegance of mid-century modern design with the Rivet Damien Mid-Century Modern Channel-Backed Loveseat. Crafted from durable polyester, this 75-inch wide loveseat features a felt grey fabric that adds a warm, inviting touch to any living space. With its 75-inch width and 38-inch depth, it offers ample seating for relaxation and conversation. The channel-backed design ensures both style and comfort, making it a standout addition to your home decor. Sturdy construction guarantees lasting comfort and style for daily use in any living room or home setting. Dimensions: 75 in W x 38 in D x 32 in H, 103.4 lbs. Material: Polyester. Color: Felt Grey. Model: 2791.",
+          "search_terms": "rivet mid century modern loveseat, felt grey channel backed, 75 inch loveseat, polyester mid century, modern channel backed sofa"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 280
+  },
+  {
+    "item": "B0714QGLVP",
+    "leaf": "End Tables",
+    "questions": {
+      "dev": [
+        "I need an end table with storage for my living room.",
+        "Looking for a glass-top side table with a gold frame.",
+        "Which end table has a lower shelf?"
+      ],
+      "final": [
+        "Looking for an end table about 24 inches wide."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "fields": {
+          "title": "Rivet Madison Round Lift-Top Ottoman, Modern Grey Storm",
+          "item_highlights": "Perfect for living rooms and home decor",
+          "bullets": [
+            "Modern round design with lift-top storage",
+            "Made from wood for a warm, natural look",
+            "Ideal for living rooms, bedrooms, or as a coffee table",
+            "Lift-top feature provides easy access to stored items",
+            "Dimensions: 19.7 x 19.7 x 16.5 inches, 13.40 pounds"
+          ],
+          "description": "The Rivet Madison Modern Round Lift-Top Storage Tray Ottoman Pouf is a stylish and functional addition to any living space. Its round design and lift-top storage make it perfect for storing blankets, magazines, or extra pillows. Crafted from wood, this ottoman offers a warm, natural look that complements any decor. Use it as a coffee table, footrest, or extra seating. The lift-top feature allows for easy access to stored items, making it a convenient and practical choice for everyday use.",
+          "search_terms": "Rivet Madison Round Ottoman, Modern Grey Storm, Storage Tray Pouf, Wood Ottoman, Lift-Top Storage, Living Room Decor"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.3333,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.5,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Madison Round Lift-Top Ottoman, Modern Grey Storm",
+          "item_highlights": "Perfect for living rooms and home decor",
+          "bullets": [
+            "Perfect for living room storage with a modern round design",
+            "Ideal end table option with lift-top storage in grey storm color",
+            "Wooden construction offers a warm, natural look and sturdy use",
+            "Convenient as both coffee table or footrest with easy access to stored items",
+            "Dimensions: 19.7 x 19.7 inches diameter, weighs 13.40 pounds"
+          ],
+          "description": "The Rivet Madison Modern Round Lift-Top Storage Tray Ottoman Pouf adds style and functionality to your living space. With a round design in grey storm color and lift-top storage, it excels as an end table for storing blankets or magazines. Its wooden construction offers a warm, natural look that complements any decor. Use it as a coffee table, footrest, or extra seating. The lift-top feature ensures easy access to stored items, making daily use seamless and practical in your living room or bedroom.",
+          "search_terms": "Rivet Madison Round Ottoman, Modern Grey Storm, Storage Tray Pouf, Wood Ottoman, Lift-Top Storage, Living Room Decor"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 94
+  },
+  {
+    "item": "B07JQX8S3L",
+    "leaf": "End Tables",
+    "questions": {
+      "dev": [
+        "I need an end table with storage for my living room.",
+        "Looking for a glass-top side table with a gold frame.",
+        "Which end table has a lower shelf?"
+      ],
+      "final": [
+        "Looking for an end table about 24 inches wide."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 3,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "fields": {
+          "title": "Amazon Basics Outdoor Seat Cushion, Khaki Tufted Patio Cushion",
+          "item_highlights": "Perfect for outdoor seating, durable and weather-resistant.",
+          "bullets": [
+            "Perfect for outdoor seating areas, adding comfort to your patio or deck.",
+            "Made from spun polyester, these cushions are weather-resistant and durable.",
+            "Dimensions: 19.0 x 19.0 x 5.0 inches, providing ample seating space.",
+            "Weight: 4.95 pounds each, easy to move and position as needed.",
+            "Khaki color adds a neutral, stylish look to any outdoor setting."
+          ],
+          "description": "Enhance your outdoor seating area with the Amazon Basics Tufted Outdoor Seat Cushion. Made from spun polyester, these cushions are designed to withstand the elements, ensuring durability and comfort. Each cushion measures 19.0 x 19.0 x 5.0 inches and weighs 4.95 pounds, making them easy to move and position. The khaki color provides a neutral, stylish look that complements any outdoor setting. Perfect for adding comfort to your patio or deck, these cushions are a great addition to any outdoor seating area.",
+          "search_terms": "outdoor seat cushion, patio cushion, weather resistant cushion, spun polyester cushion, khaki cushion"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "fields": {
+          "title": "Amazon Basics Outdoor Seat Cushion, Khaki Tufted Patio Cushion",
+          "item_highlights": "Perfect for outdoor seating, weather-appropriate cushion.",
+          "bullets": [
+            "Perfect for outdoor seating areas, adding comfort to your patio or deck.",
+            "Made from spun polyester, these cushions are suitable for various outdoor settings.",
+            "Dimensions: 19.0 x 19.0 x 5.0 inches, providing ample seating space for your outdoor furniture.",
+            "Weight: 4.95 pounds each, easy to move and position as needed for your patio or deck.",
+            "Khaki color adds a neutral, stylish look to any outdoor setting, enhancing your patio's aesthetic."
+          ],
+          "description": "Enhance your outdoor seating area with the Amazon Basics Tufted Outdoor Seat Cushion. Made from spun polyester, these cushions are designed to withstand the elements, ensuring durability and comfort. Each cushion measures 19.0 x 19.0 x 5.0 inches and weighs 4.95 pounds, making them easy to move and position. The khaki color provides a neutral, stylish look that complements any outdoor setting. Perfect for adding comfort to your patio or deck, these cushions are a great addition to any outdoor seating area, making your outdoor space more inviting and functional.",
+          "search_terms": "outdoor seat cushion, patio cushion, spun polyester cushion, khaki cushion, outdoor seating pad"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 60
+  },
+  {
+    "item": "B074VLRP5T",
+    "leaf": "Wall Art",
+    "questions": {
+      "dev": [
+        "I want a large canvas print for above my sofa. What do you suggest?",
+        "Looking for coastal or ocean-themed wall art for a beach house.",
+        "I need a multi-panel art set to fill a big empty wall."
+      ],
+      "final": [
+        "Which wall art comes ready to hang without a separate frame?",
+        "Which pieces would suit a modern, minimalist living room?",
+        "What is a good statement piece around 36 inches wide for an office?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.3333,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "fields": {
+          "title": "Rivet Velvet Throw Pillow, 17x17 Inch, Midnight Color, Polyester Material",
+          "item_highlights": "Perfect for living room or bedroom decor.",
+          "bullets": [
+            "Soft velvet texture for a luxurious feel.",
+            "Dimensions: 17.0 x 17.0 x 3.0 inches, ideal for couches or chairs.",
+            "Weight: 1.00 pounds, easy to place and adjust.",
+            "Midnight color adds a sophisticated touch to any space.",
+            "Made from polyester for durability and comfort."
+          ],
+          "description": "Enhance your home decor with the Rivet Velvet Texture Decorative Throw Pillow. Featuring a soft velvet texture and a sophisticated Midnight color, this 17x17 inch throw pillow is perfect for adding a touch of luxury to your living room or bedroom. Made from durable polyester, it is easy to place and adjust, making it a versatile addition to any furniture. The dimensions of 17.0 x 17.0 x 3.0 inches and a weight of 1.00 pounds ensure it fits seamlessly into your existing decor.",
+          "search_terms": "Rivet throw pillow, 17x17 inch, velvet texture, midnight color, polyester material"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.2222,
+        "per_model": {
+          "llama3.1:8b": 0.1667,
+          "gemma3:4b": 0.3333,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Velvet Throw Pillow, 17x17 Inch, Midnight Color, Polyester Material",
+          "item_highlights": "Perfect for living room or bedroom decor.",
+          "bullets": [
+            "Perfect for large canvas print spaces, this 17x17 inch throw pillow adds a sophisticated touch to your living room or bedroom.",
+            "Ideal for coastal or ocean-themed decor, the Midnight color enhances any beach house with its subtle elegance.",
+            "Versatile enough for multi-panel art sets, this throw pillow fits seamlessly into big empty walls, creating a cohesive look.",
+            "Recommended for a calm bedroom, the soft velvet texture and Midnight color provide a soothing atmosphere.",
+            "Durable polyester construction ensures this throw pillow is easy to place and adjust, fitting any furniture setup."
+          ],
+          "description": "Enhance your home decor with the Rivet Velvet Texture Decorative Throw Pillow. Featuring a soft velvet texture and a sophisticated Midnight color, this 17x17 inch throw pillow is perfect for adding a touch of luxury to your living room or bedroom. Made from durable polyester, it is easy to place and adjust, making it a versatile addition to any furniture. The dimensions of 17.0 x 17.0 x 3.0 inches and a weight of 1.00 pounds ensure it fits seamlessly into your existing decor, providing a luxurious feel and a sophisticated touch to any space.",
+          "search_terms": "Rivet throw pillow, 17x17 inch, velvet texture, midnight color, polyester material"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 81
+  },
+  {
+    "item": "B075HX7JHS",
+    "leaf": "Headboards",
+    "questions": {
+      "dev": [
+        "I need a queen headboard with a fabric that can be washed.",
+        "Which headboard has a slipcover I can take off?",
+        "I want a padded headboard to lean on while reading in bed."
+      ],
+      "final": [
+        "Looking for an upholstered headboard in a light neutral color.",
+        "Recommend a headboard for a coastal or farmhouse bedroom.",
+        "Which headboard attaches to a standard queen bed frame?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Cone-Shaped Vase, 7.5 in Modern Planter, Grey Earthenware",
+          "item_highlights": "Elevate your decor with this modern cone-shaped planter.",
+          "bullets": [
+            "Cone-shaped design adds a modern touch to any room.",
+            "Made from durable ceramic, perfect for indoor plants.",
+            "Measures 7.5 inches tall, 2.6 x 2.5 inches base.",
+            "Wall mountable for easy display and space-saving.",
+            "Available in a sleek grey color to match any decor."
+          ],
+          "description": "Elevate your decor with the Rivet Cone-Shaped Wall Mount Vase. This modern earthenware planter features a sleek grey color and a unique cone-shaped design, making it a stylish addition to any room. Perfect for indoor plants, it is wall mountable and measures 7.5 inches tall with a 2.6 x 2.5 inch base. Crafted from durable ceramic, this planter is both functional and aesthetically pleasing, adding a touch of modernity to your space.",
+          "search_terms": "cone shaped vase, modern planter, grey earthenware, ceramic wall mount, Rivet planter"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.0556,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Cone-Shaped Vase, 7.5 in Modern Planter, Grey Earthenware",
+          "item_highlights": "Elevate your decor with this modern cone-shaped planter.",
+          "bullets": [
+            "Perfect for indoor plants up to about 5 inches tall.",
+            "Measures 7.5 inches tall, fitting well in queen-sized bedrooms.",
+            "Available in a sleek grey color that matches most bedroom decor.",
+            "Wall mountable for space-saving display and easy installation.",
+            "Crafted from durable ceramic; ideal for indoor use."
+          ],
+          "description": "Elevate your interior with the Rivet Cone-Shaped Wall Mount Vase. This modern earthenware planter features a sleek grey color and a unique cone-shaped design, making it an elegant addition to any room. Measuring 7.5 inches in height, it's perfect for indoor plants up to about 5 inches tall. Its wall-mountable design and durable ceramic construction make it both functional and aesthetically pleasing, adding a touch of modernity to your space.",
+          "search_terms": "cone shaped vase, modern planter, grey earthenware, ceramic wall mount, Rivet planter"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 174
+  },
+  {
+    "item": "B075ZBJL11",
+    "leaf": "Area Rugs",
+    "questions": {
+      "dev": [
+        "Looking for a wool area rug that feels soft underfoot.",
+        "Which rug has a geometric or modern pattern?",
+        "Recommend a rug in red tones for a dining room."
+      ],
+      "final": [
+        "I need an 8 by 10 rug for my living room.",
+        "What is a good rug that is easy to clean with kids at home?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.0833,
+        "per_model": {
+          "llama3.1:8b": 0.25,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 4,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Motion Modern Wool Rug, 5' x 7' 6\", Charcoal",
+          "item_highlights": "Handmade wool area rug for contemporary homes",
+          "bullets": [
+            "Handmade from 100% wool for durability and warmth",
+            "Dimensions: 5' x 7' 6",
+            ">(158 x 118 inches)",
+            "Weight: 48 pounds, perfect for entryways or living rooms",
+            "Charcoal color adds a modern touch to any decor"
+          ],
+          "description": "Crafted from 100% wool, the Rivet Motion Modern Patterned Wool Area Rug is a luxurious addition to any home. With its 5' x 7' 6",
+          "search_terms": "Rivet Motion, modern wool rug, 5x7.6, charcoal, contemporary decor"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.0833,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.25,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Motion Modern Wool Rug, 5' x 7' 6\", Charcoal",
+          "item_highlights": "Wool area rug for contemporary homes",
+          "bullets": [
+            "Made from wool for durability and warmth",
+            "Dimensions: 5' x 7' 6\" (158 x 118 inches)",
+            "Weight: 48 pounds, perfect for entryways or living rooms",
+            "Charcoal color adds a modern touch to any decor",
+            "Crafted from 100% wool"
+          ],
+          "description": "The Rivet Motion Modern Patterned Wool Area Rug is a luxurious addition to any home. Made from 100% wool, this rug features a contemporary charcoal pattern and is perfect for entryways or living rooms. Its dimensions of 5' x 7' 6\" (158 x 118 inches) and weight of 48 pounds make it a durable and warm choice for any space, adding a modern touch to your decor without specific claims about the manufacturing process or material properties beyond what is confirmed by the seller's facts.",
+          "search_terms": "Rivet Motion, modern wool rug, 5x7.6, charcoal, contemporary decor"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 58
+  },
+  {
+    "item": "B0723DD7YV",
+    "leaf": "Area Rugs",
+    "questions": {
+      "dev": [
+        "Looking for a wool area rug that feels soft underfoot.",
+        "Which rug has a geometric or modern pattern?",
+        "Recommend a rug in red tones for a dining room."
+      ],
+      "final": [
+        "I need an 8 by 10 rug for my living room.",
+        "What is a good rug that is easy to clean with kids at home?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.25,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.25,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 1,
+        "visible": {
+          "seen": [
+            "product_name",
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "Stone & Beam Contemporary Border Jute Rug, 5' x 8', Natural",
+          "item_highlights": "Handmade contemporary jute rug for any room.",
+          "bullets": [
+            "Made from natural jute for a warm, rustic feel.",
+            "Dimensions: 5' x 8' (96.0 x 60.0 inches).",
+            "Ideal for entryways, living rooms, and bedrooms.",
+            "Sturdy jute backing provides durability.",
+            "Available in a natural color for a neutral look."
+          ],
+          "description": "Stone & Beam's Contemporary Border Jute Rug is a beautiful addition to any home. Handcrafted from natural jute, this rug offers a warm, rustic feel and is perfect for entryways, living rooms, and bedrooms. With dimensions of 5' x 8' (96.0 x 60.0 inches), it provides ample coverage and a stylish look. The sturdy jute backing ensures durability, making it a long-lasting choice. Its natural color adds a neutral and elegant touch to any decor.",
+          "search_terms": "stone & beam jute rug, contemporary jute rug, 5x8 jute rug, natural jute rug, 5ft x 8ft jute rug"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "product_name",
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "Stone & Beam Contemporary Border Jute Rug, 5' x 8', Natural",
+          "item_highlights": "Natural fiber, modern design for living spaces and entryways.",
+          "bullets": [
+            "Natural jute for a warm, rustic feel underfoot.",
+            "Dimensions: 5' x 8' (96.0 x 60.0 inches), ideal for high-traffic areas and large rooms like entryways or living spaces.",
+            "Sturdy jute backing ensures durability; perfect for busy households.",
+            "Available in a natural color, suitable for neutral and elegant decors in dining rooms and bedrooms.",
+            "Machine-woven with premium quality for long-lasting use."
+          ],
+          "description": "Stone & Beam's Contemporary Border Jute Rug is crafted from natural jute to offer a warm, rustic feel. With dimensions of 5' x 8' (96.0 x 60.0 inches), it provides ample coverage and a stylish look in high-traffic areas like entryways or living rooms. The sturdy jute backing ensures durability for busy households. Its natural color adds a neutral and elegant touch to any decor, making it perfect for dining rooms and bedrooms. Machine-woven with premium quality for long-lasting use, this rug is an excellent choice for those seeking a durable solution in modern decors.",
+          "search_terms": "stone & beam jute rug, contemporary jute rug, 5x8 jute rug, natural jute rug, 5ft x 8ft jute rug"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 127
+  },
+  {
+    "item": "B0732HV63Q",
+    "leaf": "Area Rugs",
+    "questions": {
+      "dev": [
+        "Looking for a wool area rug that feels soft underfoot.",
+        "Which rug has a geometric or modern pattern?",
+        "Recommend a rug in red tones for a dining room."
+      ],
+      "final": [
+        "I need an 8 by 10 rug for my living room.",
+        "What is a good rug that is easy to clean with kids at home?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 4,
+        "visible": {
+          "seen": [
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.25
+        },
+        "fields": {
+          "title": "Rivet Distressed Medallion Rug, 5 x 8 Foot, Steel, Polypropylene, Jute",
+          "item_highlights": "Stylish distressed medallion area rug",
+          "bullets": [
+            "47% Polypropylene, 29% Polyester, 17% Jute, 7% Cotton blend",
+            "96 in x 60 in x 0.4 in dimensions",
+            "Weight: 19.60 pounds",
+            "Distressed medallion design for a boho look",
+            "Suitable for entryways, living rooms, and bedrooms"
+          ],
+          "description": "The Rivet Distressed Medallion Area Rug is a stylish addition to any home. Made from a blend of 47% Polypropylene, 29% Polyester, 17% Jute, and 7% Cotton, this rug offers a durable and comfortable feel. With a size of 96 in x 60 in and a weight of 19.60 pounds, it is perfect for entryways, living rooms, and bedrooms. The distressed medallion design adds a boho touch to your decor, making it a versatile choice for various rooms.",
+          "search_terms": "distressed medallion rug, 5x8 foot rug, jute rug, polypropylene rug, boho rug"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.5,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [],
+          "facts": 4,
+          "share": 0.0
+        },
+        "fields": {
+          "title": "Rivet Distressed Medallion Rug, 5 x 8 Foot, Steel",
+          "item_highlights": "Stylish distressed medallion area rug",
+          "bullets": [
+            "Perfect for high-traffic areas in entryways and living rooms",
+            "Boho distressed medallion design; ideal for bedrooms and dining rooms",
+            "Measures 5 x 8 feet (60 in x 96 in) with a weight of 19.6 pounds",
+            "Versatile rug suitable for entryways, living spaces, and bedrooms",
+            "Made from a blend of 47% Polypropelene, 29% Polyester, 17% Jute, and 7% Cotton"
+          ],
+          "description": "The Rivet Distressed Medallion Area Rug adds comfort and durability to your home decor. Made from a blend of 47% Polypropelene, 29% Polyester, 17% Jute, and 7% Cotton, this rug is perfect for high-traffic areas like entryways or living rooms. With its distressed medallion design, it brings a boho touch to any bedroom or dining room setting. Measure 5 x 8 feet (60 in x 96 in) with a weight of 19.6 pounds, making it an ideal choice for various spaces and uses within your home. Dimensions: 96 inches by 60 inches. Weight: 19.60 pounds. Material Blend: Polypropelene (47%), Polyester (29%), Jute (17%), Cotton (7%). Design: Distressed medallion pattern for a boho aesthetic. Suitable For: Entryways, living rooms, bedrooms, and dining rooms. Comfort & Durability: Perfectly blends style with functionality in high-traffic areas. Versatility: Suitable for various decor styles across multiple room types.",
+          "search_terms": "distressed medallion rug, 5x8 foot rug, jute rug, polyester rug, boho rug"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 156
+  },
+  {
+    "item": "B07BG6Q98H",
+    "leaf": "Skillets",
+    "questions": {
+      "dev": [
+        "I need a non-stick frying pan set with two sizes.",
+        "Looking for a hard-anodized pan that heats evenly.",
+        "Which skillet is good for eggs and pancakes?"
+      ],
+      "final": [
+        "Looking for an aluminum skillet that is lightweight.",
+        "What is a good everyday frying pan for a beginner cook?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.25,
+          "mistral:7b": 0.25
+        },
+        "new_unsupported": 0,
+        "must_fix": 1,
+        "visible": {
+          "seen": [
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Stone & Beam 12-Piece Cookware Set, Hard-Anodized Non-Stick Pots and Pans",
+          "item_highlights": "Versatile for all cooking needs",
+          "bullets": [
+            "12-piece set includes pots and pans",
+            "Hard-anodized non-stick aluminum for easy cleaning",
+            "Dimensions: 12.2 x 24.4 x 8.3 inches, 13.40 pounds",
+            "Suitable for all stove types, including induction",
+            "Sturdy and durable construction"
+          ],
+          "description": "Stone & Beam's 12-piece cookware set features hard-anodized non-stick aluminum for easy cleaning and versatile use. Each piece is designed to fit all stove types, including induction, making it a reliable addition to any kitchen. The set includes a saute fry pan and other essential pots and pans, perfect for everyday cooking and meal preparation.",
+          "search_terms": "Stone & Beam cookware set, 12 piece cookware, hard anodized non stick, aluminum pots and pans, saute fry pan"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.0833,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.25
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [],
+          "facts": 5,
+          "share": 0.0
+        },
+        "fields": {
+          "title": "Stone & Beam 12-Piece Cookware Set, Hard-Anodized Non-Stick Pots and Pans",
+          "item_highlights": "Versatile for all cooking needs",
+          "bullets": [
+            "12-piece set for diverse cooking tasks",
+            "Hard-anodized non-stick aluminum for easy cleaning and even heat distribution",
+            "Suitable for all stove types, including induction",
+            "Sturdy construction with a 13.40-pound weight; ideal for family meals",
+            "Versatile set fits kitchens of any size"
+          ],
+          "description": "Stone & Beam's hard-anodized non-stick aluminum cookware set offers easy cleaning and versatile use across all stove types. The durable construction and even heat distribution make it perfect for everyday cooking in the kitchen or family meals. With a saute fry pan included, this 12-piece set is designed to meet your needs whether you're preparing eggs and pancakes or larger family dinners. Each piece ensures easy cleaning while providing reliable performance on any heating source, including induction stoves, making it an essential addition to any home cook’s collection in small apartments or spacious kitchens alike. Dimensions: 12.2 x 24.4 x 8.3 inches; Weight: 13.40 pounds Color: Hard-Anodized Non-Stick Aluminum Material: Aluminium Category: Saute Fry Pan Model: LF180219",
+          "search_terms": "Stone & Beam cookware set, 12 piece cookware, hard anodized non stick, aluminum pots and pans, saute fry pan"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 127
+  },
+  {
+    "item": "B072M1W877",
+    "leaf": "Sofas & Couches",
+    "questions": {
+      "dev": [
+        "I need a sofa that fits a small living room, under 85 inches wide.",
+        "Which sofa has removable, reversible cushions?",
+        "Recommend a comfortable couch for a family with kids and pets."
+      ],
+      "final": [
+        "Looking for a leather sofa that will age well.",
+        "Which sofa comes in a gray or blue fabric?",
+        "What is a good two-seater sofa for an apartment?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.3889,
+        "per_model": {
+          "llama3.1:8b": 0.6667,
+          "gemma3:4b": 0.1667,
+          "mistral:7b": 0.3333
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "Stone & Beam Lauren Sofa, Down-Filled Oversized Couch, 89W Fawn",
+          "item_highlights": "Down-filled comfort, oversized design, fawn fabric, hardwood frame",
+          "bullets": [
+            "Down-filled for ultimate comfort and support",
+            "Oversized design offers ample seating for family and guests",
+            "Fawn fabric adds warmth and elegance to any room",
+            "Hardwood frame ensures durability and stability",
+            "Dimensions: 89.4 x 44.9 x 37.4 inches, 147.40 pounds"
+          ],
+          "description": "Experience the perfect blend of comfort and style with the Stone & Beam Lauren Down-Filled Oversized Sofa. Featuring a down-filled design, this fawn fabric sofa offers unparalleled comfort and support. Its hardwood frame ensures durability and stability, making it a long-lasting addition to your living space. With its generous dimensions, this sofa is perfect for family gatherings and everyday use. Dimensions: 89.4 x 44.9 x 37.4 inches, 147.40 pounds.",
+          "search_terms": "stone & beam, lauren sofa, down filled, oversized couch, fawn fabric, hardwood frame"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.2222,
+        "per_model": {
+          "llama3.1:8b": 0.3333,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.3333
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "fields": {
+          "title": "Stone & Beam Lauren Sofa, Down-Filled Oversized Couch, 89W Fawn",
+          "item_highlights": "Down-filled comfort, oversized design, fawn fabric, hardwood frame",
+          "bullets": [
+            "Perfect for small living rooms",
+            "Oversized design accommodates family and guests",
+            "Fawn fabric adds warmth and elegance",
+            "Hardwood frame ensures durability and stability",
+            "Generous dimensions: 89.4 x 44.9 x 37.4 inches, 147.40 pounds"
+          ],
+          "description": "Experience ultimate comfort with the Stone & Beam Lauren Down-Filled Oversized Sofa. This fawn fabric sofa features a down-filled design for softness and support. Its hardwood frame ensures durability and stability, making it perfect for families and pets. Dimensions: 89.4 x 44.9 x 37.4 inches, weighing 147.40 pounds. Add warmth and elegance to any living space with this oversized sofa couch from Stone & Beam, model 2676B-S-Fawn.",
+          "search_terms": "stone & beam, lauren sofa, down filled, oversized couch, fawn fabric, hardwood frame"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 152
+  },
+  {
+    "item": "B072635HS4",
+    "leaf": "Sofas & Couches",
+    "questions": {
+      "dev": [
+        "I need a sofa that fits a small living room, under 85 inches wide.",
+        "Which sofa has removable, reversible cushions?",
+        "Recommend a comfortable couch for a family with kids and pets."
+      ],
+      "final": [
+        "Looking for a leather sofa that will age well.",
+        "Which sofa comes in a gray or blue fabric?",
+        "What is a good two-seater sofa for an apartment?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.2222,
+        "per_model": {
+          "llama3.1:8b": 0.3333,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.3333
+        },
+        "new_unsupported": 0,
+        "must_fix": 1,
+        "visible": {
+          "seen": [
+            "color"
+          ],
+          "facts": 5,
+          "share": 0.2
+        },
+        "fields": {
+          "title": "Rivet Emerly Modern Sectional Sofa, 96W Pewter, Velvet Comfort",
+          "item_highlights": "Sturdy hardwood frame, metal legs",
+          "bullets": [
+            "96 inches wide, perfect for large living rooms",
+            "Pewter velvet upholstery for a sophisticated look",
+            "Hardwood frame ensures durability and support",
+            "Metal legs provide stability and a sleek design",
+            "Easy-to-clean fabric for modern living spaces"
+          ],
+          "description": "The Rivet Emerly Modern Sectional Sofa in Pewter is a stylish addition to any living space. Crafted with velvet upholstery and a hardwood frame, this sofa offers both comfort and durability. The metal legs add a modern touch, making it a versatile piece that complements various decor styles. With its 96-inch width, it's ideal for spacious living areas, providing ample seating for family and guests.",
+          "search_terms": "Rivet Emerly Sectional Sofa, 96W Pewter, Velvet Sofa, Hardwood Frame, Metal Legs"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.1111,
+        "per_model": {
+          "llama3.1:8b": 0.1667,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Emerly Modern Sectional Sofa, 96W Pewter, Velvet Comfort",
+          "item_highlights": "Sturdy hardwood frame, metal legs",
+          "bullets": [
+            "Perfect for small living rooms under 96 inches wide",
+            "Features removable/reversible cushions for durability and comfort",
+            "Ideal for families with kids and pets, offering ample seating space",
+            "Crafted in a modern sectionals style with a farmhouse or classic look",
+            "Weight: 175 pounds; Dimensions: 96.0 x 35.0 x 34.0 inches"
+          ],
+          "description": "The Rivet Emerly Modern Sectional Sofa in Pewter is the perfect addition to any living space, offering both comfort and durability with its velvet upholstery and hardwood frame. The metal legs provide a modern touch that complements various decor styles. With its generous width of 96 inches, it's ideal for spacious living areas where family and guests gather comfortably. Crafted from high-quality materials, this sofa is designed to withstand everyday use while maintaining its sleek appearance in any room setting.",
+          "search_terms": "Rivet Emerly Sectional Sofa, 96W Pewter, Velvet Sofa, Hardwood Frame, Metal Legs"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 149
+  },
+  {
+    "item": "B07P7NVGFL",
+    "leaf": "Sofas & Couches",
+    "questions": {
+      "dev": [
+        "I need a sofa that fits a small living room, under 85 inches wide.",
+        "Which sofa has removable, reversible cushions?",
+        "Recommend a comfortable couch for a family with kids and pets."
+      ],
+      "final": [
+        "Looking for a leather sofa that will age well.",
+        "Which sofa comes in a gray or blue fabric?",
+        "What is a good two-seater sofa for an apartment?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.1176,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.3333
+        },
+        "new_unsupported": 0,
+        "must_fix": 1,
+        "visible": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "fields": {
+          "title": "Rivet Sloane Sofa, Mid-Century Modern, 79.9 W, Storm Color",
+          "item_highlights": "Stylish mid-century modern sofa for any living room.",
+          "bullets": [
+            "Mid-century modern design with tufted back for a classic look.",
+            "Wood construction for durability and a timeless aesthetic.",
+            "Dimensions: 79.9 x 35.8 x 33.1 inches, 104.90 pounds.",
+            "Perfect for living rooms with a variety of decor styles.",
+            "Includes user manual for easy assembly."
+          ],
+          "description": "The Rivet Sloane Sofa is a mid-century modern piece that brings a classic look to any living space. With its tufted back and wood construction, this sofa offers both style and durability. Measuring 79.9 inches wide, it fits well in most living rooms. Perfect for those who appreciate a timeless design that complements various decor styles.",
+          "search_terms": "mid century modern sofa, rivet sloane, storm color, 79.9 inches wide, tufted back"
+        },
+        "eval_errors": [
+          "Ollama returned an error for chat (model gemma3:4b): HTTP 500: {\"error\":\"prediction aborted, token repeat limit reached\"}"
+        ]
+      },
+      "v0": {
+        "final": 0.3529,
+        "per_model": {
+          "llama3.1:8b": 0.1667,
+          "gemma3:4b": 0.4,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Sloane Sofa, Mid-Century Modern, 79.9 W, Storm Color",
+          "item_highlights": "Stylish mid-century modern sofa for any living room.",
+          "bullets": [
+            "Perfect for small living rooms, under 79.9 inches wide.",
+            "Tufted back and reversible cushions for comfort and versatility.",
+            "Ideal for families with kids and pets, durable and easy to clean.",
+            "Mid-century modern design with a classic look, fits farmhouse or traditional decor.",
+            "Wood construction for durability and a timeless aesthetic."
+          ],
+          "description": "The Rivet Sloane Sofa, in Storm color, brings a classic mid-century modern look to your living space. With a tufted back and wood construction, this sofa offers both style and durability. Measuring 79.9 inches wide, it fits well in most living rooms. Perfect for those who appreciate a timeless design that complements various decor styles, this sofa is a versatile addition to any home, especially suitable for families with kids and pets due to its durability and comfort features.",
+          "search_terms": "mid century modern sofa, rivet sloane, storm color, 79.9 inches wide, tufted back"
+        },
+        "eval_errors": [
+          "Ollama returned an error for chat (model gemma3:4b): HTTP 500: {\"error\":\"prediction aborted, token repeat limit reached\"}"
+        ]
+      }
+    },
+    "seconds": 110
+  },
+  {
+    "item": "B07MR6W8ZW",
+    "leaf": "Barstools",
+    "questions": {
+      "dev": [
+        "Looking for wooden stools with a farmhouse look.",
+        "Which stools come as a set of two?",
+        "I want stools without a back that tuck under the counter."
+      ],
+      "final": [
+        "I need counter-height stools for my kitchen island.",
+        "Recommend sturdy bar stools for everyday use."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Amazon Brand Solimo Wooden Stool, Walnut Finish, 24 Inch Bar Stool",
+          "item_highlights": "Elevate your bar area with natural wood elegance.",
+          "bullets": [
+            "Crafted from solid wood for a timeless look.",
+            "Natural walnut finish adds warmth to any space.",
+            "Dimensions: 29 inches high, 24 inches diameter.",
+            "Weight: 8.48 kg, perfect for home bars or dining areas.",
+            "Stool features a sturdy, round design for comfort and support."
+          ],
+          "description": "Elevate your bar area with the Amazon Brand Solimo Wooden Stool, featuring a natural walnut finish that adds warmth and elegance to any space. This 24-inch bar stool is crafted from solid wood and stands 29 inches high, making it a perfect addition to home bars or dining areas. The sturdy, round design ensures comfort and support, while the natural finish brings a touch of sophistication to your decor.",
+          "search_terms": "wooden bar stool, walnut stool, 24 inch stool, solid wood stool, natural finish stool"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.25,
+          "gemma3:4b": 0.25,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Amazon Brand Solimo Wooden Stool, Walnut Finish, 24 Inch Bar Stool",
+          "item_highlights": "Elevate your bar area with natural wood elegance.",
+          "bullets": [
+            "Crafted from solid wood for a timeless look.",
+            "Natural walnut finish adds warmth to any space, perfect for farmhouse decor.",
+            "Dimensions: 29 inches high, 24 inches diameter; ideal for home bars or dining areas.",
+            "Stool features a sturdy, round design for comfort and support, without a back for a minimalist aesthetic.",
+            "Designed to tuck under the counter when not in use."
+          ],
+          "description": "Elevate your bar area with the Amazon Brand Solimo Wooden Stool, featuring a natural walnut finish that adds warmth and elegance to any space. This 24-inch diameter bar stool is crafted from solid wood and stands 29 inches high, making it a perfect addition to home bars or dining areas. The sturdy, round design ensures comfort and support, while the natural finish brings a touch of sophistication to your decor. Designed without a back for a minimalist aesthetic, this stool is ideal for spaces where a clean, unobtrusive look is desired. When not in use, it can be easily tucked under the counter for convenient storage. Dimensions: 29 inches high, 24 inches diameter. Weight: 8.48 kg. Material: Wood. Color: Natural. Ideal for home bars or dining areas, offering comfort and support with a timeless design and natural warmth to enhance any room's decor.",
+          "search_terms": "wooden bar stool, walnut stool, 24 inch stool, solid wood stool, natural finish stool"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 96
+  },
+  {
+    "item": "B07L6BMW6Q",
+    "leaf": "Barstools",
+    "questions": {
+      "dev": [
+        "Looking for wooden stools with a farmhouse look.",
+        "Which stools come as a set of two?",
+        "I want stools without a back that tuck under the counter."
+      ],
+      "final": [
+        "I need counter-height stools for my kitchen island.",
+        "Recommend sturdy bar stools for everyday use."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.6667,
+        "per_model": {
+          "llama3.1:8b": 1.0,
+          "gemma3:4b": 0.75,
+          "mistral:7b": 0.25
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "AmazonBasics, Wooden, Kitchen, Stool, Set, 24, Inch",
+          "item_highlights": "Sturdy, solid wood construction for kitchen seating.",
+          "bullets": [
+            "Made from high-quality wood for durability and comfort.",
+            "24-inch seat height perfect for kitchen counters.",
+            "Set of 2 sturdily designed for everyday use.",
+            "White finish matches any kitchen decor.",
+            "Easily movable for versatile kitchen seating."
+          ],
+          "description": "The AmazonBasics Classic Solid Wood Saddle-Seat Kitchen Counter Stool with Foot Plate is a perfect addition to any kitchen or home bar. Designed with a 24-inch seat height, it comfortably fits most kitchen countertops. The sturdy, solid wood construction ensures a long-lasting and reliable seating option. Each stool in the set of 2 is finished in a clean white, making it a versatile choice for any kitchen decor. The foot plate provides additional support and stability, enhancing the overall comfort during use. These stools are lightweight and easy to move, offering flexible seating options throughout your home.",
+          "search_terms": "AmazonBasics, wooden stool, kitchen counter, 24 inch, set of 2, white"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.5833,
+        "per_model": {
+          "llama3.1:8b": 0.75,
+          "gemma3:4b": 0.75,
+          "mistral:7b": 0.25
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "AmazonBasics, Wooden, Kitchen, Stool, Set, 24, Inch",
+          "item_highlights": "Sturdy, solid wood construction for kitchen seating.",
+          "bullets": [
+            "Set of 2 sturdily designed for everyday use in your kitchen or home bar.",
+            "Perfect for kitchens with a farmhouse look, featuring a clean white finish.",
+            "24-inch seat height fits most kitchen countertops, providing ample comfort.",
+            "Lightweight and easily movable for flexible seating options throughout your home.",
+            "Sturdy, solid wood construction ensures long-lasting durability."
+          ],
+          "description": "The AmazonBasics Classic Solid Wood Saddle-Seat Kitchen Counter Stool with Foot Plate is a perfect addition to any kitchen or home bar. Designed with a 24-inch seat height, it comfortably fits most kitchen countertops. The sturdy, solid wood construction ensures a long-lasting and reliable seating option. Each stool in the set of 2 is finished in a clean white, making it a versatile choice for any kitchen decor. The foot plate provides additional support and stability, enhancing the overall comfort during use. These stools are lightweight and easy to move, offering flexible seating options throughout your home, especially in kitchens and home bars with a farmhouse aesthetic.",
+          "search_terms": "AmazonBasics, wooden stool, kitchen counter, 24 inch, set of 2, white"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 84
+  },
+  {
+    "item": "B07GG34GWD",
+    "leaf": "End Tables",
+    "questions": {
+      "dev": [
+        "I need an end table with storage for my living room.",
+        "Looking for a glass-top side table with a gold frame.",
+        "Which end table has a lower shelf?"
+      ],
+      "final": [
+        "Looking for an end table about 24 inches wide."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.3333,
+        "per_model": {
+          "llama3.1:8b": 0.5,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "material"
+          ],
+          "facts": 4,
+          "share": 0.25
+        },
+        "fields": {
+          "title": "Movian Kolva Bedside Table, 2-Drawer, Light Brown Oak-Effect",
+          "item_highlights": "Sturdy wood construction for reliable storage",
+          "bullets": [
+            "2 spacious drawers for organizing essentials",
+            "Light brown oak-effect finish with white accents",
+            "Dimensions: 38 x 45 x 47 cm, 12 kg",
+            "Ideal for bedside or living room",
+            "Durable wood material ensures long-lasting use"
+          ],
+          "description": "The Movian Kolva 2-Drawer Bedside Table is crafted from robust wood, offering a stylish and functional addition to your bedroom or living room. With a light brown oak-effect finish and white accents, this bedside table provides ample storage space in its 2 spacious drawers. Measuring 38 x 45 x 47 cm and weighing 12 kg, it is designed to be both attractive and durable. Perfect for keeping your essentials organized and within reach.",
+          "search_terms": "movian kolva bedside table, 2 drawer, light brown oak, wooden bedside table, storage bedside table"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.3333,
+        "per_model": {
+          "llama3.1:8b": 0.5,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 1,
+        "must_fix": 1,
+        "visible": {
+          "seen": [
+            "material"
+          ],
+          "facts": 4,
+          "share": 0.25
+        },
+        "fields": {
+          "title": "Movian Kolva Bedside Table, 2-Drawer, Light Brown Oak-Effect",
+          "item_highlights": "Sturdy wood construction for reliable storage",
+          "bullets": [
+            "Ideal for living room storage with 2 spacious drawers",
+            "Light brown oak-effect finish with white accents for a stylish bedside or living room",
+            "Dimensions: 38 x 45 x 47 cm (about 15 x 18 x 19 inches), perfect for small spaces",
+            "Durable wood material ensures long-lasting use in your bedroom or living room",
+            "Perfect for keeping essentials within reach next to your sofa or bed"
+          ],
+          "description": "The Movian Kolva 2-Drawer Bedside Table is a stylish and functional addition to your bedroom or living room. Crafted from robust wood, this table features a light brown oak-effect finish with white accents and 2 spacious drawers for organizing your essentials. Measuring 38 x 45 x 47 cm and weighing 12 kg, it is designed to be both attractive and durable. Ideal for keeping your items within reach next to your sofa or bed, this table offers a perfect blend of style and functionality in your living space or bedroom setup.",
+          "search_terms": "movian kolva bedside table, 2 drawer, light brown oak, wooden bedside table, storage bedside table"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 46
+  },
+  {
+    "item": "B07DB9638P",
+    "leaf": "End Tables",
+    "questions": {
+      "dev": [
+        "I need an end table with storage for my living room.",
+        "Looking for a glass-top side table with a gold frame.",
+        "Which end table has a lower shelf?"
+      ],
+      "final": [
+        "Looking for an end table about 24 inches wide."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Ravenna Home Anne Marie Console, Dark Espresso Pine Storage",
+          "item_highlights": "Stylish storage solution for entryway or living room.",
+          "bullets": [
+            "Dark Espresso finish adds warmth to any space.",
+            "Pine construction ensures durability and longevity.",
+            "48 inches wide, perfect for entryway or living room.",
+            "Curved legs add a modern touch to the design.",
+            "Ideal for storing coats, mail, and other entryway essentials."
+          ],
+          "description": "The Ravenna Home Anne Marie Half-Moon Curved Leg Storage Console Entryway Table is a stylish and functional addition to any home. Crafted from durable pine, this console table features a dark espresso finish that adds warmth and sophistication to your entryway or living room. With a generous 48-inch width, it provides ample space for storing coats, mail, and other items. The curved legs give it a modern, elegant look. Perfect for keeping your entryway organized and welcoming.",
+          "search_terms": "ravenna home console table, dark espresso storage table, entryway storage console, 48 inch pine table, curved leg console"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.0,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.0
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Ravenna Home Anne Marie Console, Dark Espresso Pine Storage",
+          "item_highlights": "Stylish storage solution for entryway or living room.",
+          "bullets": [
+            "Ideal for living room storage with a 48-inch width.",
+            "Dark espresso finish adds warmth to any entryway or living room.",
+            "Pine construction ensures durability and longevity.",
+            "Curved legs provide a modern touch and ample storage space.",
+            "Perfect for keeping your entryway organized with coats and mail."
+          ],
+          "description": "The Ravenna Home Anne Marie Half-Moon Curved Leg Storage Console Entryway Table is a stylish and functional addition to any home. Crafted from durable pine, this console table features a dark espresso finish that adds warmth and sophistication to your entryway or living room. With a generous 48-inch width, it provides ample space for storing coats, mail, and other items. The curved legs give it a modern, elegant look. Perfect for keeping your entryway organized and welcoming in the living room or hallway.",
+          "search_terms": "ravenna home console table, dark espresso storage table, entryway storage console, 48 inch pine table, curved leg console"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 41
+  },
+  {
+    "item": "B07L1DH1PX",
+    "leaf": "End Tables",
+    "questions": {
+      "dev": [
+        "I need an end table with storage for my living room.",
+        "Looking for a glass-top side table with a gold frame.",
+        "Which end table has a lower shelf?"
+      ],
+      "final": [
+        "Looking for an end table about 24 inches wide."
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.3333,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.5,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Amazon Brand Solimo, Engineered Wood Bedside Table, Wenge Finish",
+          "item_highlights": "Sturdy and functional bedside table.",
+          "bullets": [
+            "Wenge finish adds a sophisticated touch to any bedroom.",
+            "Engineered wood construction ensures durability and stability.",
+            "Drawer provides convenient storage for small items.",
+            "Dimensions: 380mm x 350mm x 395mm, weight: 11kg.",
+            "Ideal for bedside or living room use."
+          ],
+          "description": "The Amazon Brand Solimo Sol_Mer_5 Wenge Engineered Wood Bedside Table with Drawer is a stylish and practical addition to your bedroom. Its robust engineered wood construction and Wenge finish create a sophisticated look. The drawer offers convenient storage for small items, while the compact size makes it perfect for any space. Ideal for bedside or living room use, this table enhances the functionality and aesthetic of your home.",
+          "search_terms": "engineered wood bedside table, wenge finish, drawer included, solimo table, amazon brand table"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.5
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Amazon Brand Solimo, Engineered Wood Bedside Table, Wenge Finish",
+          "item_highlights": "Sturdy and functional bedside table.",
+          "bullets": [
+            "Ideal bedside table for small spaces.",
+            "Wenge finish adds a sophisticated look to any bedroom.",
+            "Compact dimensions: 380 x 350 x 395 mm, perfect for tight corners.",
+            "Drawer provides convenient storage for books, remotes, and other items.",
+            "Robust engineered wood construction ensures durability."
+          ],
+          "description": "The Amazon Brand Solimo Sol_Mer_5 Wenge Engineered Wood Bedside Table with Drawer is a stylish addition to your bedroom or living room. Its compact size (380mm x 350mm) makes it ideal for tight spaces, while the drawer offers convenient storage for small items like books and remotes. The robust engineered wood construction ensures durability and stability, adding sophistication with its Wenge finish. Perfect next to a sofa or by your bedside, this table enhances both functionality and aesthetic appeal in any room.",
+          "search_terms": "engineered wood bedside table, wenge finish, drawer included, solimo table, amazon brand table"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 95
+  },
+  {
+    "item": "B073P1BVJY",
+    "leaf": "Wall Art",
+    "questions": {
+      "dev": [
+        "I want a large canvas print for above my sofa. What do you suggest?",
+        "Looking for coastal or ocean-themed wall art for a beach house.",
+        "I need a multi-panel art set to fill a big empty wall."
+      ],
+      "final": [
+        "Which wall art comes ready to hang without a separate frame?",
+        "Which pieces would suit a modern, minimalist living room?",
+        "What is a good statement piece around 36 inches wide for an office?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.1111,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.3333
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.2
+        },
+        "fields": {
+          "title": "Rivet Blue 1898 Map, California Roads Canvas Print, 20 x 30 inches",
+          "item_highlights": "Elevate your space with Rivet's detailed map wall art.",
+          "bullets": [
+            "Detailed 1898 map of California roads, perfect for cycling enthusiasts.",
+            "High-quality canvas print, durable and long-lasting.",
+            "Measures 20 x 30 inches, ideal for living rooms or offices.",
+            "Sturdy construction with a 1.5-inch thickness for a professional look.",
+            "Add a touch of history and style to your walls with this unique piece."
+          ],
+          "description": "Discover the charm of the 1898 California road map, now available as a high-quality canvas print. This detailed map, perfect for cycling enthusiasts, adds a unique touch to any room. With its rich history and vibrant colors, this 20 x 30 inch canvas print is a must-have for those who appreciate vintage aesthetics and functional wall art. The sturdy construction ensures it stands the test of time, making it a lasting addition to your decor.",
+          "search_terms": "1898 California map, vintage road map, cycling wall art, detailed map print, historical wall art"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.0556,
+        "per_model": {
+          "llama3.1:8b": 0.0,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Blue 1898 Map, California Roads Canvas Print, 20 x 30 inches",
+          "item_highlights": "Elevate your space with Rivet's detailed map wall art.",
+          "bullets": [
+            "Ideal for living rooms or offices, this 20 x 30 inch canvas print adds a touch of 1898 California road history.",
+            "Perfect for above your sofa, this large 20 x 30 inch map offers a stunning focal point for any room.",
+            "Ideal for beach houses, this multi-color canvas print captures the essence of coastal living with its vibrant road map design.",
+            "For a calm bedroom, this 20 x 30 inch canvas print in multi-color tones brings a serene touch to your walls.",
+            "Durable and long-lasting, this high-quality canvas print measures 20 x 30 inches and weighs 3 pounds."
+          ],
+          "description": "Discover the charm of the 1898 California road map, now available as a high-quality canvas print. This detailed map, perfect for cycling enthusiasts, adds a unique touch to any room. With its rich history and vibrant colors, this 20 x 30 inch canvas print is a must-have for those who appreciate vintage aesthetics and functional wall art. The sturdy construction ensures it stands the test of time, making it a lasting addition to your decor. Ideal for living rooms or offices, this large 20 x 30 inch map adds a touch of 1898 California road history. Perfect for above your sofa, this large 20 x 30 inch map offers a stunning focal point for any room. Ideal for beach houses, this multi-color canvas print captures the essence of coastal living with its vibrant road map design. For a calm bedroom, this 20 x 30 inch canvas print in multi-color tones brings a serene touch to your walls. Durable and long-lasting, this high-quality canvas print measures 20 x 30 inches and weighs 3 pounds.",
+          "search_terms": "1898 California map, vintage road map, cycling wall art, detailed map print, historical wall art"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 88
+  },
+  {
+    "item": "B073NZT56C",
+    "leaf": "Wall Art",
+    "questions": {
+      "dev": [
+        "I want a large canvas print for above my sofa. What do you suggest?",
+        "Looking for coastal or ocean-themed wall art for a beach house.",
+        "I need a multi-panel art set to fill a big empty wall."
+      ],
+      "final": [
+        "Which wall art comes ready to hang without a separate frame?",
+        "Which pieces would suit a modern, minimalist living room?",
+        "What is a good statement piece around 36 inches wide for an office?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.2778,
+        "per_model": {
+          "llama3.1:8b": 0.6667,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Abstract Modern Art, 24x16 Canvas Print, Brushed Blue and Yellow",
+          "item_highlights": "Elevate your space with modern abstract art.",
+          "bullets": [
+            "24 inches wide by 16 inches tall canvas print.",
+            "Brushed blue and yellow abstract design.",
+            "Gold-toned finish adds a touch of elegance.",
+            "Perfect for living rooms, bedrooms, or offices.",
+            "Easy to hang and ready to display."
+          ],
+          "description": "Enhance your home or office with the Rivet Abstract Modern Brushed Blue and Yellow Canvas Print Wall Art. This 24x16 inch canvas features a modern abstract design in brushed blue and yellow, complemented by a gold-toned finish. Ideal for adding a touch of elegance and contemporary style to any room, this wall art is easy to hang and ready to display.",
+          "search_terms": "modern abstract art, brushed blue and yellow, gold toned canvas, 24x16 wall art, abstract wall decor"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.3333,
+        "per_model": {
+          "llama3.1:8b": 0.6667,
+          "gemma3:4b": 0.1667,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Abstract Modern Art, 24x16 Canvas Print, Brushed Blue and Yellow",
+          "item_highlights": "Elevate your space with modern abstract art.",
+          "bullets": [
+            "Perfect for large spaces, this 24x16 inch canvas print is ideal for above your sofa or in a spacious living room.",
+            "Ideal for beach houses, this abstract blue and yellow design brings a coastal vibe to any wall.",
+            "Enhance your bedroom with this calming blue-toned canvas, adding a tranquil touch to your personal space.",
+            "This gold-toned canvas print adds elegance and modern style to any room, making it perfect for bedrooms, offices, or living areas.",
+            "Easy to hang; ready to display upon arrival."
+          ],
+          "description": "Elevate your home decor with the Rivet Abstract Modern Brushed Blue and Yellow Canvas Print Wall Art. This 24x16 inch canvas features a modern abstract design in brushed blue and yellow, complemented by a gold-toned finish. Ideal for adding elegance and contemporary style to any room, this wall art is easy to hang and ready to display above your sofa or in a spacious living room. Perfect for beach houses, it brings a coastal vibe to any space. Enhance your bedroom with its calming blue tones, providing tranquil ambiance. This gold-toned canvas print adds sophistication to bedrooms, offices, or living areas. Dimensions: 24.0 x 1.5 x 24.0 inches; Weight: 2.00 pounds; Material: Canvas; Color: Gold; Category: Wall Art.",
+          "search_terms": "modern abstract art, brushed blue and yellow, gold toned canvas, 24x16 wall art, abstract wall decor"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 157
+  },
+  {
+    "item": "B073P14BGK",
+    "leaf": "Wall Art",
+    "questions": {
+      "dev": [
+        "I want a large canvas print for above my sofa. What do you suggest?",
+        "Looking for coastal or ocean-themed wall art for a beach house.",
+        "I need a multi-panel art set to fill a big empty wall."
+      ],
+      "final": [
+        "Which wall art comes ready to hang without a separate frame?",
+        "Which pieces would suit a modern, minimalist living room?",
+        "What is a good statement piece around 36 inches wide for an office?"
+      ]
+    },
+    "variants": {
+      "base": {
+        "final": 0.1111,
+        "per_model": {
+          "llama3.1:8b": 0.1667,
+          "gemma3:4b": 0.0,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Black and White London Underground Map, 26x18 Wall Art",
+          "item_highlights": "White and black London Underground map wall art",
+          "bullets": [
+            "26 in x 18 in black and white London Underground map",
+            "Sturdy paper framed in black",
+            "Perfect for any London-themed decor",
+            "Ideal for home or office",
+            "Elegant and timeless design"
+          ],
+          "description": "Discover the iconic London Underground map in a stunning black and white design. This 26 in x 18 in wall art is framed in a sleek black frame, making it a perfect addition to any London-themed decor. Whether for your home or office, this elegant and timeless piece will add a touch of sophistication to any space.",
+          "search_terms": "black and white london underground map, 26x18 wall art, rivet wall decor, london tube map, underground wall art"
+        },
+        "eval_errors": []
+      },
+      "v0": {
+        "final": 0.1667,
+        "per_model": {
+          "llama3.1:8b": 0.1667,
+          "gemma3:4b": 0.1667,
+          "mistral:7b": 0.1667
+        },
+        "new_unsupported": 0,
+        "must_fix": 0,
+        "visible": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "fields": {
+          "title": "Rivet Black and White London Underground Map, 26x18 Wall Art",
+          "item_highlights": "White and black London Underground map wall art",
+          "bullets": [
+            "26 in x 18 in black and white London Underground map",
+            "Perfect for above your sofa, adding a sophisticated touch to any space",
+            "Sturdy paper framed in sleek black; ideal for home or office decor",
+            "Ideal size: about 2.2 ft x 1.5 ft (67 x 46 cm) — perfect for large walls",
+            "Timeless design fits any London-themed room, enhancing your interior with classic elegance"
+          ],
+          "description": "Discover the iconic black and white London Underground map in a sleek 26 in x 18 in frame. Perfectly suited for above your sofa or any spacious wall, this elegant art piece adds sophistication to both home and office settings. Its sturdy paper construction ensures durability while maintaining timeless appeal. Fill large empty walls with this stunning multi-panel set that brings the classic London Underground into every corner of your space, making it a perfect addition to any London-themed decor room or office environment.",
+          "search_terms": "black and white london underground map, 26x18 wall art, rivet wall decor, london tube map, underground wall art"
+        },
+        "eval_errors": []
+      }
+    },
+    "seconds": 129
+  }
+]

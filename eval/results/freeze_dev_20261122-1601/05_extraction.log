@@ -1,0 +1,36 @@
+eval set: /Users/luyan/Desktop/ShelfReady/shelfready-latest/data/eval/abo100/eval_set.json (22 items, split dev)
+[extraction] writing to /Users/luyan/Desktop/ShelfReady/shelfready-latest/eval/results/extraction_20261122-161321
+{
+  "products": 3,
+  "color": {
+    "accuracy_on_scored": [
+      0.20654329147389294,
+      1.0
+    ],
+    "right": 1,
+    "wrong": 0,
+    "empty": 0,
+    "unscorable": 2
+  },
+  "material": {
+    "accuracy_on_scored": [
+      0.34237195288961925,
+      1.0
+    ],
+    "right": 2,
+    "wrong": 0,
+    "empty": 0,
+    "unscorable": 1
+  },
+  "product_type": {
+    "accuracy_on_scored": [
+      0.0614903152761605,
+      0.7923450448735121
+    ],
+    "right": 1,
+    "wrong": 2,
+    "empty": 0,
+    "unscorable": 0
+  },
+  "products_with_invented_sizes": 0
+}

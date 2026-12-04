@@ -1,0 +1,39 @@
+{
+  "products": 10,
+  "platforms": [
+    "walmart"
+  ],
+  "note": null,
+  "full": {
+    "listings": 10,
+    "rule_pass": {
+      "rate": 1.0,
+      "ci": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "must_fix_free": {
+      "rate": 0.8,
+      "ci": [
+        0.49015684672072335,
+        0.9433190520193067
+      ]
+    },
+    "unsupported_rate": 0.36231884057971014,
+    "attribute_accuracy": 0.9920634920634921,
+    "score": {
+      "estimate": 91.5,
+      "low": 87.5,
+      "high": 95.01249999999982,
+      "n": 10,
+      "clusters": 10
+    },
+    "per_platform_rule_pass": {
+      "walmart": 1.0
+    },
+    "cross_platform_consistent": null,
+    "mean_repair_attempts": 0.2,
+    "needs_manual_review": 0.2
+  }
+}

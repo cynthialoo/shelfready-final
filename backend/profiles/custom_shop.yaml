@@ -1,0 +1,30 @@
+# Example custom platform: the seller's own website.
+# Platforms created in the web form are saved in this same format (in data/custom_profiles/).
+id: custom_shop
+name: My Own Store (example)
+custom: true
+version: example-1
+fields:
+  - key: title
+    label: Product name
+    required: true
+    max_chars: 60
+    level: hard
+  - key: short_description
+    label: Short description
+    required: true
+    max_chars: 160
+    level: hard
+  - key: description
+    label: Full description
+    required: true
+    max_chars: 3000
+    level: soft
+banned_words: []
+main_image:
+  background: "#F5F5F5"
+  min_long_edge: 800
+  output_size: 1200
+  target_fill_ratio: 0.8
+  allow_text: false
+tone: "Warm brand voice, like a small independent shop talking to a customer."

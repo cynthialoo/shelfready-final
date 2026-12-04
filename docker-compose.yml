@@ -1,0 +1,12 @@
+services:
+  shelfready:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false        # starts without a .env file; defaults to demo mode
+    volumes:
+      - ./data:/app/data       # cache and data are kept in the data folder on your computer
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # lets the container reach Ollama running on your computer

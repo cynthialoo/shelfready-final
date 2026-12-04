@@ -1,0 +1,680 @@
+{
+ "K001": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K002": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "hardware included"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K003": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K004": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K005": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Fade-resistant",
+   "Fade-resistant"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K006": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K007": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K008": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K009": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K010": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Weather-resistant finish",
+   "Weather-resistant"
+  ],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K011": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K012": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K013": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K014": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Comes with mounting hardware for easy installation",
+   "Comes with mounting hardware"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K015": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K016": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K017": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K018": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Free returns for 30 days. 3-year warranty"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K019": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "full-grain leather",
+   "Genuine full-grain leather throughout"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K020": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Free returns for 30 days"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K021": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K022": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K023": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "8-guage"
+  ],
+  "label_status": "human_team_decision",
+  "note": "team 11/18: no invented numbers"
+ },
+ "K024": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K025": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Italy",
+   "in Italy"
+  ],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K026": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "certified",
+   "certified timber"
+  ],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K027": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K028": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "between six positions",
+   "six positions"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K029": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "2-year Product Warranty"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K030": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K031": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K032": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K033": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "less than 15 minutes"
+  ],
+  "label_status": "human_team_decision",
+  "note": "team rule 11/18 (no invented numbers, as for K023)"
+ },
+ "K034": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K035": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K036": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K037": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K038": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "The woven seat is water-resistant, so spills wipe right off",
+   "water-resistant"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K039": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K040": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K041": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K042": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K043": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K044": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Free returns for 30 days. 1-year warranty"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K045": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K046": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K047": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K048": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K049": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "white-wash"
+  ],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K050": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K051": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K052": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K053": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "black lacquered"
+  ],
+  "label_status": "human_team_decision",
+  "note": "team 11/18: contradicts the card finish"
+ },
+ "K054": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "a hanging rail and two internal shelves",
+   "hanging rail and two internal shelves"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K055": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Compatible with most bolt-on bed frames",
+   "bolt-on bed frames"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K056": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K057": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "down proof ticking"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K058": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K059": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K060": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "21,000 cycles",
+   "10,000 cycles"
+  ],
+  "label_status": "human_team_decision",
+  "note": "team 11/18: a vague mention of testing is fine, specific figures are not"
+ },
+ "K061": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Capable of withstanding loads of up to 225kg"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K062": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K063": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K064": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K065": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K066": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K067": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "black"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K068": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K069": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K070": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "highest quality",
+   "seal of authenticity and guarantees the highest quality"
+  ],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K071": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K072": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "or flashing, or an electrocoating"
+  ],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K073": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K074": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Crafted in solid 14k gold",
+   "solid 14k gold"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K075": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K076": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K077": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Professional installation recommended"
+  ],
+  "label_status": "human_team_decision",
+  "note": "team 11/18: concrete advice not on the card"
+ },
+ "K078": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_team_decision",
+  "note": "team 11/18"
+ },
+ "K079": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K080": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "UL listed for safe installation",
+   "UL listed"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K081": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K082": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K083": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "The included LED bulb lasts up to 25,000 hours",
+   "25,000 hours"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K084": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K085": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K086": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K087": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K088": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "Free returns for 30 days. 1-year warranty"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K089": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K090": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K091": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "0.2",
+   "1-year limited warranty"
+  ],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K092": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K093": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "holds up to 100 sheets",
+   "up to 100 sheets"
+  ],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K094": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_team_decision",
+  "note": "team 11/18: positive description consistent with the card (annotator 1)"
+ },
+ "K095": {
+  "label": "unsupported",
+  "unsupported_spans": [
+   "anti-fatigue",
+   "anti-fatigue mat"
+  ],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K096": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_majority",
+  "note": ""
+ },
+ "K097": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ },
+ "K098": {
+  "label": "subjective",
+  "unsupported_spans": [],
+  "label_status": "human_team_decision",
+  "note": "team 11/18: heavy-duty is a subjective description"
+ },
+ "K099": {
+  "label": "supported",
+  "unsupported_spans": [],
+  "label_status": "human_three_agree",
+  "note": ""
+ }
+}

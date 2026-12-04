@@ -1,0 +1,3238 @@
+[
+  {
+    "item": "B07RQMRZH6",
+    "product_type": "HOME_MIRROR",
+    "dev_before": 0.267,
+    "dev_after": 0.733,
+    "added": [],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.286,
+          "top1_rate": 0.0,
+          "trials": 7,
+          "first_position_rate": 0.429,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.625,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.714,
+          "top1_rate": 0.286,
+          "trials": 7,
+          "first_position_rate": 0.429,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.688,
+    "final_after": 0.611,
+    "final_top1_before": 0.438,
+    "final_top1_after": 0.389,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.667,
+          "top1_rate": 0.333,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.75,
+          "trials": 4,
+          "first_position_rate": 0.5,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.667,
+          "top1_rate": 0.333,
+          "trials": 6,
+          "first_position_rate": 0.167,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.333,
+          "top1_rate": 0.333,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.833,
+          "top1_rate": 0.333,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.667,
+          "top1_rate": 0.5,
+          "trials": 6,
+          "first_position_rate": 0.167,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Wall-Mounted Mirrors",
+    "questions": {
+      "dev": [
+        "I need a large mirror to hang above my bathroom vanity. Which ones would work?",
+        "Which mirror can hang either horizontally or vertically?",
+        "I want a rectangular mirror around 2 by 3 feet for a hallway.",
+        "I need a sturdy framed mirror that comes ready to hang."
+      ],
+      "final": [
+        "Looking for a wall mirror with a metal frame that suits a classic style entryway.",
+        "Which mirror would look good in a bedroom with warm gold accents?",
+        "What is a good mirror to make a small living room feel bigger?"
+      ]
+    },
+    "fields_before": {
+      "title": "Amazon Basics Wall Mirror, Brass Trim, 24x36 Inches",
+      "item_highlights": "Enhance any room with this stylish wall mirror.",
+      "bullets": [
+        "Brass trim adds a touch of elegance to any decor.",
+        "Dimensions: 24.0 x 1.6 x 36.0 inches; Weight: 12.50 pounds.",
+        "Standard rectangular shape fits most interior designs.",
+        "Perfect for bedrooms, bathrooms, or living rooms.",
+        "Durable and long-lasting for everyday use."
+      ],
+      "description": "Elevate your home decor with the Amazon Basics Rectangular Wall Mirror. Featuring a classic brass trim, this 24x36 inch mirror is designed to fit seamlessly into any room. Its standard rectangular shape makes it versatile for bedrooms, bathrooms, and living spaces. The durable construction ensures it will last for years of everyday use. Add a touch of elegance to your interior design with this stylish wall mirror.",
+      "search_terms": "Amazon Basics wall mirror, brass trim, 24x36 inches, rectangular wall mirror, home decor"
+    },
+    "fields_after": {
+      "title": "Amazon Basics Wall Mirror, Brass Trim, 24x36 Inches",
+      "item_highlights": "Enhance any room with this stylish wall mirror.",
+      "bullets": [
+        "Perfect for hanging above a bathroom vanity, 24x36 inches fits most standard vanities.",
+        "Versatile for both horizontal and vertical hanging, making it suitable for any room.",
+        "24x36 inches (about 2x3 feet) rectangular shape ideal for hallways and large spaces.",
+        "Durable brass trim ensures a long-lasting, elegant addition to your decor.",
+        "Standard rectangular design fits seamlessly into bedrooms, bathrooms, and living rooms."
+      ],
+      "description": "Elevate your home decor with the Amazon Basics Rectangular Wall Mirror. Featuring a classic brass trim, this 24x36 inch mirror is designed to fit seamlessly into any room. Its standard rectangular shape makes it versatile for bedrooms, bathrooms, and living spaces. The durable construction ensures it will last for years of everyday use. Add a touch of elegance to your interior design with this stylish wall mirror, perfect for hanging above a bathroom vanity or in any large space like a hallway or living room.",
+      "search_terms": "Amazon Basics wall mirror, brass trim, 24x36 inches, rectangular wall mirror, home decor"
+    },
+    "missing_facts": []
+  },
+  {
+    "item": "B073P17SZZ",
+    "product_type": "WALL_ART",
+    "dev_before": 0.923,
+    "dev_after": 1.0,
+    "added": [
+      "Weight",
+      "Dimensions"
+    ],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.833,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.857,
+          "top1_rate": 0.571,
+          "trials": 7,
+          "first_position_rate": 0.143,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.875,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.429,
+          "trials": 7,
+          "first_position_rate": 0.286,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.812,
+    "final_after": 0.824,
+    "final_top1_before": 0.125,
+    "final_top1_after": 0.118,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.2,
+          "trials": 5,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.6,
+          "top1_rate": 0.0,
+          "trials": 5,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.833,
+          "top1_rate": 0.167,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.167,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.0,
+          "trials": 5,
+          "first_position_rate": 0.4,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.167,
+          "trials": 6,
+          "first_position_rate": 0.167,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Wall Art",
+    "questions": {
+      "dev": [
+        "I want a large canvas print for above my sofa. What do you suggest?",
+        "Looking for coastal or ocean-themed wall art for a beach house.",
+        "I need a multi-panel art set to fill a big empty wall.",
+        "Recommend wall art in blue tones for a calm bedroom."
+      ],
+      "final": [
+        "Which wall art comes ready to hang without a separate frame?",
+        "Which pieces would suit a modern, minimalist living room?",
+        "What is a good statement piece around 36 inches wide for an office?"
+      ]
+    },
+    "fields_before": {
+      "title": "Rivet Blue Ocean Waves, Canvas Wall Art, 36x24 inches, Multi Color",
+      "item_highlights": "Enhance your space with vibrant ocean waves art.",
+      "bullets": [
+        "36x24 inches canvas wall art features blue ocean waves.",
+        "Multi-color design adds vibrant appeal to any room.",
+        "Lightweight and easy to hang, perfect for any wall.",
+        "Durable canvas ensures lasting beauty and durability.",
+        "Ideal for living rooms, bedrooms, or home offices."
+      ],
+      "description": "Elevate your home decor with the Rivet Blue Ocean Waves Print Wall Art on Canvas. This 36x24 inches piece features a vibrant multi-color ocean wave design, perfect for adding a splash of color to any room. Made from durable canvas, this wall art is lightweight and easy to hang, making it a versatile addition to living rooms, bedrooms, or home offices. Enhance your space with this beautiful and vibrant piece of art.",
+      "search_terms": "blue ocean waves wall art, 36x24 canvas, multi color wall decor, ocean wave print, home decor art"
+    },
+    "fields_after": {
+      "title": "Rivet Blue Ocean Waves, Canvas Wall Art, 36x24 inches, Multi Color",
+      "item_highlights": "Enhance your space with vibrant ocean waves art.",
+      "bullets": [
+        "Rivet Blue Ocean Waves Print Wall Art, 36x24 inches",
+        "Multi-color design adds vibrant appeal to any room",
+        "Durable canvas ensures lasting beauty and durability",
+        "Lightweight at 4.00 pounds, easy to hang",
+        "Dimensions: 24.0 x 1.5 x 36.0 inches, fits living rooms, bedrooms, or home offices"
+      ],
+      "description": "Elevate your home decor with the Rivet Blue Ocean Waves Print Wall Art on Canvas. This 36x24 inches piece features a vibrant multi-color ocean wave design, perfect for adding a splash of color to any room. Made from durable canvas, this wall art is lightweight at 4.00 pounds and easy to hang, making it a versatile addition to living rooms, bedrooms, or home offices. Dimensions: 24.0 x 1.5 x 36.0 inches, enhancing your space with beautiful and vibrant art.",
+      "search_terms": "blue ocean waves wall art, 36x24 canvas, multi color wall decor, ocean wave print, home decor art"
+    },
+    "missing_facts": [
+      {
+        "fact": "weight",
+        "label": "Weight",
+        "value": "4.00 pounds",
+        "evidence": [
+          "chosen product"
+        ]
+      },
+      {
+        "fact": "dimensions",
+        "label": "Dimensions",
+        "value": "24.0 x 1.5 x 36.0 inches",
+        "evidence": [
+          "chosen product"
+        ]
+      }
+    ]
+  },
+  {
+    "item": "B07B4MD55M",
+    "product_type": "CHAIR",
+    "dev_before": 0.714,
+    "dev_after": 0.615,
+    "added": [],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.75,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.667,
+          "top1_rate": 0.167,
+          "trials": 6,
+          "first_position_rate": 0.167,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.75,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.4,
+          "top1_rate": 0.0,
+          "trials": 5,
+          "first_position_rate": 0.0,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.5,
+    "final_after": 0.5,
+    "final_top1_before": 0.167,
+    "final_top1_after": 0.167,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.5,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.5,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Recliners",
+    "questions": {
+      "dev": [
+        "I want a leather recliner for my living room. Which ones do you recommend?",
+        "Looking for a recliner that fits in a small space, about 30 inches wide.",
+        "Which recliner has a traditional look with classic details?",
+        "I need a comfortable chair with a footrest for reading."
+      ],
+      "final": [
+        "What is a good recliner for a den or home theater?"
+      ]
+    },
+    "fields_before": {
+      "title": "Stone & Beam, Traditional Leather Recliner, 30\" Wide, Driftwood Leather",
+      "item_highlights": "Perfect for any living room.",
+      "bullets": [
+        "30\" wide for maximum comfort.",
+        "Driftwood leather with traditional style.",
+        "Dimensions: 33.0 x 44.0 x 39.0 inches.",
+        "Weight: 88.00 pounds.",
+        "Stone & Beam LT51400HLRC model."
+      ],
+      "description": "Experience the warmth of traditional design with the Stone & Beam Edmunds Traditional Leather Recliner. Crafted from driftwood leather, this recliner offers a classic look and comfortable seating. With a 30\" width, it's perfect for any living space. Dimensions: 33.0 x 44.0 x 39.0 inches. Weight: 88.00 pounds. Model: LT51400HLRC.",
+      "search_terms": "stone & beam leather recliner, traditional leather recliner, driftwood leather chair, 30 inch wide recliner, stone & beam lt51400hlrc"
+    },
+    "fields_after": {
+      "title": "Stone & Beam, Traditional Leather Recliner, 30\" Wide, Driftwood Leather",
+      "item_highlights": "Perfect for any living room.",
+      "bullets": [
+        "30-inch wide for maximum comfort in your living room.",
+        "Traditional Driftwood leather with classic details.",
+        "Dimensions: 33.0 x 44.0 x 39.0 inches, perfect for spacious living areas.",
+        "Weight: 88.00 pounds, providing a sturdy and reliable seating experience.",
+        "Stone & Beam LT51400HLRC model, designed for traditional style and comfort."
+      ],
+      "description": "Experience the warmth of traditional design with the Stone & Beam Edmunds Traditional Leather Recliner. This 30-inch wide recliner is perfect for your living room, offering a classic look and comfortable seating. Crafted from driftwood leather, it provides a timeless and elegant appearance. Dimensions: 33.0 x 44.0 x 39.0 inches, ensuring it fits well in your space. Weight: 88.00 pounds, making it a sturdy addition to your home. Model: LT51400HLRC, designed for traditional style and comfort in your living area or den.",
+      "search_terms": "stone & beam leather recliner, traditional leather recliner, driftwood leather chair, 30 inch wide recliner, stone & beam lt51400hlrc"
+    },
+    "missing_facts": []
+  },
+  {
+    "item": "B07B3XXD3P",
+    "product_type": "CABINET",
+    "dev_before": 0.25,
+    "dev_after": 0.25,
+    "added": [
+      "Dimensions",
+      "Color"
+    ],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.25,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.25,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.25,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.167,
+    "final_after": 0.222,
+    "final_top1_before": 0.0,
+    "final_top1_after": 0.0,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.167,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.167,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.167,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.333,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.833,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.167,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.333,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.167,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.333,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.833,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Bedroom Armoires",
+    "questions": {
+      "dev": [
+        "I need a wardrobe with hanging space because my bedroom has no closet.",
+        "Looking for a solid wood armoire with a rustic finish.",
+        "Which wardrobe has shelves as well as a hanging rail?",
+        "I want a tall storage cabinet for clothes in a farmhouse-style bedroom."
+      ],
+      "final": [
+        "Recommend a three-door wardrobe for a guest room.",
+        "Looking for a wardrobe with drawers at the bottom.",
+        "What is a sturdy wardrobe for a child's room?"
+      ]
+    },
+    "fields_before": {
+      "title": "Vida Designs, Corona Wardrobe, 3 Door, Solid Pine Wood, Distressed Waxed",
+      "item_highlights": "Elegant 3-door wardrobe for your bedroom.",
+      "bullets": [
+        "Crafted from solid pine wood for durability and strength.",
+        "Distressed wax finish adds a rustic, charming look.",
+        "Dimensions: 50.0 x 150.0 x 178.0 cm; weighs 56.00 kg.",
+        "Ideal for storing clothes, shoes, and other bedroom essentials.",
+        "Mexican-inspired design brings a touch of culture to your space."
+      ],
+      "description": "The Vida Designs Corona Wardrobe is a beautifully crafted 3-door wardrobe made from solid pine wood. Its distressed wax finish gives it a charming, rustic look that adds character to any bedroom. With dimensions of 50.0 x 150.0 x 178.0 cm and a weight of 56.00 kg, this wardrobe is designed to store clothes, shoes, and other bedroom essentials. The Mexican-inspired design brings a touch of cultural flair to your space, making it a perfect addition to your home.",
+      "search_terms": "vida designs wardrobe, 3 door wardrobe, solid pine wood wardrobe, distressed wax wardrobe, mexican furniture wardrobe"
+    },
+    "fields_after": {
+      "title": "Vida Designs, Corona Wardrobe, 3 Door, Solid Pine Wood, Distressed Waxed",
+      "item_highlights": "Elegant 3-door wardrobe for your bedroom.",
+      "bullets": [
+        "Vida Designs 3-door wardrobe, crafted from solid pine wood for durability.",
+        "Black color with distressed wax finish for a rustic charm.",
+        "Dimensions: 50.0 x 150.0 x 178.0 cm; weighs 56.00 kg.",
+        "Ideal for storing clothes, shoes, and other bedroom essentials.",
+        "Mexican-inspired design brings cultural flair to your space."
+      ],
+      "description": "The Vida Designs Corona Wardrobe is a beautifully crafted 3-door wardrobe made from solid pine wood, featuring a black color with a distressed wax finish for a charming, rustic look. With dimensions of 50.0 x 150.0 x 178.0 centimeters and a weight of 56.00 kg, this wardrobe is designed to store clothes, shoes, and other bedroom essentials. The Mexican-inspired design brings a touch of cultural flair to your space, making it a perfect addition to your home.",
+      "search_terms": "vida designs wardrobe, 3 door wardrobe, solid pine wood wardrobe, distressed wax wardrobe, mexican furniture wardrobe"
+    },
+    "missing_facts": [
+      {
+        "fact": "dimensions",
+        "label": "Dimensions",
+        "value": "50.0 x 150.0 x 178.0 centimeters",
+        "evidence": [
+          "chosen product",
+          "reason we were not chosen",
+          "question"
+        ]
+      },
+      {
+        "fact": "color",
+        "label": "Color",
+        "value": "Black",
+        "evidence": [
+          "chosen product",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "item": "B07HZ782JC",
+    "product_type": "SOFA",
+    "dev_before": 0.188,
+    "dev_after": 0.133,
+    "added": [],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.0,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.125,
+          "top1_rate": 0.0,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.125,
+          "top1_rate": 0.0,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.143,
+          "top1_rate": 0.0,
+          "trials": 7,
+          "first_position_rate": 0.143,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.056,
+    "final_after": 0.059,
+    "final_top1_before": 0.0,
+    "final_top1_after": 0.0,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.167,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 5,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.167,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Sofas & Couches",
+    "questions": {
+      "dev": [
+        "I need a sofa that fits a small living room, under 85 inches wide.",
+        "Which sofa has removable, reversible cushions?",
+        "Recommend a comfortable couch for a family with kids and pets.",
+        "I want a sofa with a farmhouse or classic look."
+      ],
+      "final": [
+        "Looking for a leather sofa that will age well.",
+        "Which sofa comes in a gray or blue fabric?",
+        "What is a good two-seater sofa for an apartment?"
+      ]
+    },
+    "fields_before": {
+      "title": "Stone & Beam Sectional, Kristin 33W, Navy Wood Sofa",
+      "item_highlights": "Comfortable and stylish living room addition.",
+      "bullets": [
+        "33-inch wide for spacious seating.",
+        "Wood construction for durability.",
+        "Navy color adds a modern touch.",
+        "Dimensions: 95.0 x 37.5 x 40.0 inches.",
+        "Weight: 138.00 pounds."
+      ],
+      "description": "The Stone & Beam Kristin Sectional is a stylish and comfortable addition to any living room. With a 33-inch width, it offers ample seating for your family and guests. Crafted from wood, this sofa is built to last. The navy color provides a modern and elegant look to your space. Measuring 95.0 x 37.5 x 40.0 inches, it fits well in most living rooms. Weighing 138.00 pounds, it is sturdy and well-supported.",
+      "search_terms": "stone & beam sectional, kristin sofa, navy wood, 33 inch wide, living room sofa"
+    },
+    "fields_after": {
+      "title": "Stone & Beam Sectional, Kristin 33W, Navy Wood Sofa",
+      "item_highlights": "Comfortable and stylish living room addition.",
+      "bullets": [
+        "33-inch wide for spacious seating, fits small living rooms.",
+        "Crafted from wood for durability and support.",
+        "Navy color adds a modern and elegant look to your space.",
+        "Dimensions: 95.0 x 37.5 x 40.0 inches, fits most living rooms.",
+        "Weight: 138.00 pounds, sturdy and well-supported."
+      ],
+      "description": "The Stone & Beam Kristin Sectional is a stylish and comfortable addition to any living room. With a 33-inch width, it offers ample seating for your family and guests. Crafted from wood, this sofa is built to last. The navy color provides a modern and elegant look to your space. Measuring 95.0 x 37.5 x 40.0 inches, it fits well in most living rooms. Weighing 138.00 pounds, it is sturdy and well-supported. Perfect for families and pets, this sectional is both functional and stylish, making it a great choice for any home setting.",
+      "search_terms": "stone & beam sectional, kristin sofa, navy wood, 33 inch wide, living room sofa"
+    },
+    "missing_facts": []
+  },
+  {
+    "item": "B0744P71Y9",
+    "product_type": "CANDLE",
+    "dev_before": 0.188,
+    "dev_after": 0.188,
+    "added": [
+      "Weight",
+      "Dimensions"
+    ],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.125,
+          "top1_rate": 0.0,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.0,
+          "trials": 8,
+          "first_position_rate": 0.5,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.125,
+          "top1_rate": 0.0,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.0,
+          "trials": 8,
+          "first_position_rate": 0.5,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.167,
+    "final_after": 0.167,
+    "final_top1_before": 0.0,
+    "final_top1_after": 0.0,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.5,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.5,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.5,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.5,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Tea Lights",
+    "questions": {
+      "dev": [
+        "I need a big pack of unscented tea lights for a wedding.",
+        "Looking for tea light candles that burn for several hours.",
+        "Which tea lights are good for lanterns and candle holders?",
+        "Recommend unscented candles for a restaurant table."
+      ],
+      "final": [
+        "Which tea lights come in a metal cup?"
+      ]
+    },
+    "fields_before": {
+      "title": "Amazon Brand Solimo, Wax Tealight Candles, Set of 100, Unscented, White",
+      "item_highlights": "100 unscented white wax tealight candles for ambiance.",
+      "bullets": [
+        "Set of 100 unscented white wax tealights for soft, ambient lighting.",
+        "Perfect for creating a warm, cozy atmosphere in any room.",
+        "Dimensions: 19.2 x 5.4 x 19.2 cm; Weight: 1.20 kg.",
+        "Ideal for table settings, home decor, or as a gift.",
+        "Amazon Brand - Solimo, trusted quality for your home."
+      ],
+      "description": "Experience the warmth of 100 unscented white wax tealight candles from Amazon Brand - Solimo. These candles are perfect for setting a cozy ambiance in your home. Use them for table settings, home decor, or as thoughtful gifts. Each candle measures 19.2 x 5.4 x 19.2 cm and weighs 1.20 kg. Create a soft, inviting atmosphere with these high-quality tealights.",
+      "search_terms": "100 unscented white wax tealight candles, Amazon Brand Solimo, home ambiance, room decor, gift candles"
+    },
+    "fields_after": {
+      "title": "Amazon Brand Solimo, Wax Tealight Candles, Set of 100, Unscented, White",
+      "item_highlights": "100 unscented white wax tealight candles for ambiance.",
+      "bullets": [
+        "Set of 100 unscented white wax tealights for soft, ambient lighting.",
+        "Perfect for creating a warm, cozy atmosphere in any room.",
+        "Dimensions: 19.2 x 5.4 x 19.2 cm; Weight: 1.20 kg.",
+        "Ideal for table settings, home decor, or as a gift.",
+        "Amazon Brand - Solimo, trusted quality for your home."
+      ],
+      "description": "Experience the warmth of 100 unscented white wax tealight candles from Amazon Brand - Solimo. These candles are perfect for setting a cozy ambiance in your home. Use them for table settings, home decor, or as thoughtful gifts. Each candle measures 19.2 x 5.4 x 19.2 cm and weighs 1.20 kg. Create a soft, inviting atmosphere with these high-quality tealights.",
+      "search_terms": "100 unscented white wax tealight candles, Amazon Brand Solimo, home ambiance, room decor, gift candles"
+    },
+    "missing_facts": [
+      {
+        "fact": "weight",
+        "label": "Weight",
+        "value": "1.20 kilograms",
+        "evidence": [
+          "chosen product",
+          "reason we were not chosen",
+          "question"
+        ]
+      },
+      {
+        "fact": "dimensions",
+        "label": "Dimensions",
+        "value": "19.2 x 5.4 x 19.2 centimeters",
+        "evidence": [
+          "chosen product"
+        ]
+      }
+    ]
+  },
+  {
+    "item": "B07B4SC7VT",
+    "product_type": "HOME_FURNITURE_AND_DECOR",
+    "dev_before": 0.643,
+    "dev_after": 0.733,
+    "added": [
+      "Color"
+    ],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.5,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.833,
+          "top1_rate": 0.5,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.625,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.714,
+          "top1_rate": 0.286,
+          "trials": 7,
+          "first_position_rate": 0.143,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.364,
+    "final_after": 0.273,
+    "final_top1_before": 0.136,
+    "final_top1_after": 0.091,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.375,
+          "top1_rate": 0.25,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.667,
+          "top1_rate": 0.167,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.125,
+          "top1_rate": 0.0,
+          "trials": 8,
+          "first_position_rate": 0.875,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.25,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.667,
+          "top1_rate": 0.167,
+          "trials": 6,
+          "first_position_rate": 0.167,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 8,
+          "first_position_rate": 0.875,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Headboards",
+    "questions": {
+      "dev": [
+        "I need a queen headboard with a fabric that can be washed.",
+        "Which headboard has a slipcover I can take off?",
+        "I want a padded headboard to lean on while reading in bed.",
+        "Looking for a headboard around 66 inches wide."
+      ],
+      "final": [
+        "Looking for an upholstered headboard in a light neutral color.",
+        "Recommend a headboard for a coastal or farmhouse bedroom.",
+        "Which headboard attaches to a standard queen bed frame?",
+        "What is a soft, simple headboard for a guest room?"
+      ]
+    },
+    "fields_before": {
+      "title": "Stone & Beam, Katama Slipcover, Queen Headboard, 66W, Cream Herringbone",
+      "item_highlights": "Elevate your bedroom with Stone & Beam's Katama Slipcover Headboard.",
+      "bullets": [
+        "Stone & Beam Katama Slipcover Queen Headboard, 66 inches wide.",
+        "Cream Herringbone design adds elegance to any bedroom decor.",
+        "Sturdy construction with dimensions 66.0 x 4.0 x 52.0 inches, 72.00 pounds.",
+        "Perfect for queen-sized beds, enhancing your bedroom furniture.",
+        "Easy to install and maintain, adding a touch of sophistication."
+      ],
+      "description": "Elevate your bedroom with the Stone & Beam Katama Slipcover Queen Headboard. Featuring a stunning Cream Herringbone design, this headboard adds elegance and sophistication to any bedroom decor. With a width of 66 inches and a weight of 72 pounds, it is perfect for queen-sized beds. The sturdy construction ensures it will last, making it a valuable addition to your home furniture. Easy to install and maintain, this headboard is a must-have for any bedroom.",
+      "search_terms": "stone & beam, katama, slipcover headboard, queen size, cream herringbone"
+    },
+    "fields_after": {
+      "title": "Stone & Beam, Katama Slipcover, Queen Headboard, 66W, Cream Herringbone",
+      "item_highlights": "Elevate your bedroom with Stone & Beam's Katama Slipcover Headboard.",
+      "bullets": [
+        "Stone & Beam Katama Slipcover Queen Headboard, 66 inches wide.",
+        "Cream Herringbone Performance Beige adds elegance to any bedroom.",
+        "Sturdy construction, 66.0 x 4.0 x 52.0 inches, 72.00 pounds.",
+        "Perfect for queen-sized beds, enhancing your bedroom furniture.",
+        "Easy to install and maintain, adding sophistication."
+      ],
+      "description": "Elevate your bedroom with the Stone & Beam Katama Slipcover Queen Headboard. Featuring a stunning Cream Herringbone Performance Beige design, this headboard adds elegance and sophistication to any bedroom decor. With a width of 66 inches and a weight of 72 pounds, it is perfect for queen-sized beds. The sturdy construction ensures it will last, making it a valuable addition to your home furniture. Easy to install and maintain, this headboard is a must-have for any bedroom.",
+      "search_terms": "stone & beam, katama, slipcover headboard, queen size, cream herringbone"
+    },
+    "missing_facts": [
+      {
+        "fact": "color",
+        "label": "Color",
+        "value": "Cream Herringbone Performance Beige",
+        "evidence": [
+          "chosen product"
+        ]
+      }
+    ]
+  },
+  {
+    "item": "B073P5124R",
+    "product_type": "WALL_ART",
+    "dev_before": 0.5,
+    "dev_after": 0.625,
+    "added": [
+      "Dimensions",
+      "Weight"
+    ],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.375,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.25,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.375,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.25,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.118,
+    "final_after": 0.118,
+    "final_top1_before": 0.059,
+    "final_top1_after": 0.059,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.4,
+          "top1_rate": 0.2,
+          "trials": 5,
+          "first_position_rate": 0.2,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.167,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.167,
+          "top1_rate": 0.167,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.2,
+          "top1_rate": 0.0,
+          "trials": 5,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.167,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Wall Art",
+    "questions": {
+      "dev": [
+        "I want a large canvas print for above my sofa. What do you suggest?",
+        "Looking for coastal or ocean-themed wall art for a beach house.",
+        "I need a multi-panel art set to fill a big empty wall.",
+        "Recommend wall art in blue tones for a calm bedroom."
+      ],
+      "final": [
+        "Which wall art comes ready to hang without a separate frame?",
+        "Which pieces would suit a modern, minimalist living room?",
+        "What is a good statement piece around 36 inches wide for an office?"
+      ]
+    },
+    "fields_before": {
+      "title": "Rivet 9-Piece Golden Gate Bridge Mural, Wooden Wall Art, 36x36 Inches",
+      "item_highlights": "Enhance your space with vibrant Golden Gate Bridge wall art.",
+      "bullets": [
+        "9-piece set features intricate details of the Golden Gate Bridge.",
+        "Crafted from high-quality wood for durability and longevity.",
+        "Perfect for living rooms, bedrooms, or any room needing a touch of art.",
+        "Measures 36 inches by 36 inches, fitting most standard wall spaces.",
+        "Add a stunning focal point to your home decor with this multi-color mural."
+      ],
+      "description": "Elevate your home decor with the Rivet 9-Piece Golden Gate Bridge Mural Wall Art on Wood. This 36x36 inch set is meticulously crafted from wood, featuring detailed and vibrant imagery of the iconic Golden Gate Bridge. Each piece in the set works together to create a cohesive and impressive display. Perfect for adding a touch of elegance and artistry to any room, this wall art is a must-have for bridge enthusiasts and art lovers alike. Measure 36 inches by 36 inches, making it a versatile addition to your home.",
+      "search_terms": "golden gate bridge wall art, 36x36 inch wall art, rivet wall art, 9 piece wall mural, wooden wall art"
+    },
+    "fields_after": {
+      "title": "Rivet 9-Piece Golden Gate Bridge Mural, Wooden Wall Art, 36x36 Inches",
+      "item_highlights": "Enhance your space with vibrant Golden Gate Bridge wall art.",
+      "bullets": [
+        "9-piece set features intricate details of the Golden Gate Bridge.",
+        "Crafted from high-quality wood for durability and longevity.",
+        "Dimensions: 36.0 x 0.5 x 36.0 inches; Weight: 15.00 pounds.",
+        "Perfect for living rooms, bedrooms, or any room needing a touch of art.",
+        "Add a stunning focal point to your home decor with this multi-color mural."
+      ],
+      "description": "Elevate your home decor with the Rivet 9-Piece Golden Gate Bridge Mural Wall Art on Wood. This 36x36 inch set is meticulously crafted from wood, featuring detailed and vibrant imagery of the iconic Golden Gate Bridge. Each piece in the set works together to create a cohesive and impressive display. Perfect for adding a touch of elegance and artistry to any room, this wall art is a must-have for bridge enthusiasts and art lovers alike. Dimensions: 36.0 x 0.5 x 36.0 inches; Weight: 15.00 pounds. Measure 36 inches by 36 inches, making it a versatile addition to your home.",
+      "search_terms": "golden gate bridge wall art, 36x36 inch wall art, rivet wall art, 9 piece wall mural, wooden wall art"
+    },
+    "missing_facts": [
+      {
+        "fact": "dimensions",
+        "label": "Dimensions",
+        "value": "36.0 x 0.5 x 36.0 inches",
+        "evidence": [
+          "chosen product",
+          "reason we were not chosen"
+        ]
+      },
+      {
+        "fact": "weight",
+        "label": "Weight",
+        "value": "15.00 pounds",
+        "evidence": [
+          "chosen product"
+        ]
+      }
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "product_type": "BED",
+    "dev_before": 0.333,
+    "dev_after": 0.333,
+    "added": [
+      "Dimensions",
+      "Weight"
+    ],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.125,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.25,
+          "trials": 4,
+          "first_position_rate": 0.75,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.125,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.571,
+          "top1_rate": 0.0,
+          "trials": 7,
+          "first_position_rate": 0.429,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.6,
+    "final_after": 0.667,
+    "final_top1_before": 0.4,
+    "final_top1_after": 0.667,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 1.0,
+          "top1_rate": 1.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.0,
+          "trials": 1,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 1.0,
+          "top1_rate": 1.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 1.0,
+          "top1_rate": 1.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Beds",
+    "questions": {
+      "dev": [
+        "I need a single bed for a child's room.",
+        "Which bed is easy to put together at home?",
+        "Recommend a sturdy bed for a guest room.",
+        "I want a simple, classic bed that does not take much space."
+      ],
+      "final": [
+        "Looking for a wooden bed frame in a dark finish."
+      ]
+    },
+    "fields_before": {
+      "title": "Amazon Brand - Solimo, Engineered Wood Bed, Sienna Cherry",
+      "item_highlights": "Sturdy engineered wood frame, elegant Sienna Cherry finish.",
+      "bullets": [
+        "Engineered wood construction for durability and strength.",
+        "Sienna Cherry finish adds a warm, elegant touch to any bedroom.",
+        "Dimensions: 1150 x 1030 x 130 mm, weight: 47 kg.",
+        "Perfect for single beds, providing a comfortable sleeping surface.",
+        "Elegant design complements a variety of bedroom styles."
+      ],
+      "description": "The Amazon Brand - Solimo Antares Engineered Wood Single Bed features a Sienna Cherry finish that adds warmth and elegance to any bedroom. Constructed from durable engineered wood, this bed ensures stability and longevity. With dimensions of 1150 x 1030 x 130 mm and a weight of 47 kg, it is designed to fit single beds perfectly. Its elegant design makes it a versatile addition to any bedroom decor, enhancing the overall aesthetic of the space.",
+      "search_terms": "engineered wood bed, sienna cherry, single bed, 1150 x 1030 x 130 mm, 47 kg"
+    },
+    "fields_after": {
+      "title": "Amazon Brand - Solimo, Engineered Wood Bed, Sienna Cherry",
+      "item_highlights": "Sturdy engineered wood frame, elegant Sienna Cherry finish.",
+      "bullets": [
+        "Engineered wood construction for durability and strength.",
+        "Sienna Cherry finish adds a warm, elegant touch to any bedroom.",
+        "Dimensions: 1150.0 x 1030.0 x 130.0 millimeters, weight: 47000.00 grams.",
+        "Perfect for single beds, providing a comfortable sleeping surface.",
+        "Elegant design complements a variety of bedroom styles."
+      ],
+      "description": "The Amazon Brand - Solimo Antares Engineered Wood Single Bed features a Sienna Cherry finish that adds warmth and elegance to any bedroom. Constructed from durable engineered wood, this bed ensures stability and longevity. With dimensions of 1150.0 x 1030.0 x 130.0 millimeters and a weight of 47000.00 grams, it is designed to fit single beds perfectly. Its elegant design makes it a versatile addition to any bedroom decor, enhancing the overall aesthetic of the space.",
+      "search_terms": "engineered wood bed, sienna cherry, single bed, 1150 x 1030 x 130 mm, 47 kg"
+    },
+    "missing_facts": [
+      {
+        "fact": "dimensions",
+        "label": "Dimensions",
+        "value": "1150.0 x 1030.0 x 130.0 millimeters",
+        "evidence": [
+          "chosen product",
+          "reason we were not chosen"
+        ]
+      },
+      {
+        "fact": "weight",
+        "label": "Weight",
+        "value": "47000.00 grams",
+        "evidence": [
+          "chosen product"
+        ]
+      }
+    ]
+  },
+  {
+    "item": "B07B4WGHF2",
+    "product_type": "HOME_FURNITURE_AND_DECOR",
+    "dev_before": 0.6,
+    "dev_after": 0.333,
+    "added": [
+      "Weight",
+      "Dimensions"
+    ],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.375,
+          "trials": 8,
+          "first_position_rate": 0.375,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.714,
+          "top1_rate": 0.571,
+          "trials": 7,
+          "first_position_rate": 0.286,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.375,
+          "trials": 8,
+          "first_position_rate": 0.375,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.143,
+          "top1_rate": 0.143,
+          "trials": 7,
+          "first_position_rate": 0.143,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.5,
+    "final_after": 0.364,
+    "final_top1_before": 0.333,
+    "final_top1_after": 0.364,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.5,
+          "trials": 4,
+          "first_position_rate": 0.25,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.5,
+          "trials": 4,
+          "first_position_rate": 0.25,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.0,
+          "trials": 4,
+          "first_position_rate": 0.25,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.5,
+          "trials": 4,
+          "first_position_rate": 0.25,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.667,
+          "top1_rate": 0.667,
+          "trials": 3,
+          "first_position_rate": 0.333,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 4,
+          "first_position_rate": 0.25,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Area Rugs",
+    "questions": {
+      "dev": [
+        "Looking for a wool area rug that feels soft underfoot.",
+        "Which rug has a geometric or modern pattern?",
+        "Recommend a rug in red tones for a dining room.",
+        "I want a durable rug for a high-traffic area."
+      ],
+      "final": [
+        "I need an 8 by 10 rug for my living room.",
+        "What is a good rug that is easy to clean with kids at home?"
+      ]
+    },
+    "fields_before": {
+      "title": "Rivet Modern Geometric Wool Rug, 8 x 10 Foot, Blue, Grey, Brown",
+      "item_highlights": "Add warmth and style to your home with this modern geometric wool rug.",
+      "bullets": [
+        "8 x 10 Foot size for large spaces",
+        "Made from high-quality wool",
+        "Available in Blue, Grey, and Brown",
+        "Geometric design adds a modern touch",
+        "Ideal for living rooms, bedrooms, or entryways"
+      ],
+      "description": "Enhance your home decor with the Rivet Modern Geometric Wool Area Rug. This 8 x 10 Foot rug features a stylish geometric design in Blue, Grey, and Brown, perfect for adding warmth and sophistication to any room. Crafted from high-quality wool, it is durable and easy to maintain. Ideal for living rooms, bedrooms, or entryways, this rug is a versatile addition to your home furniture and decor.",
+      "search_terms": "geometric wool rug, 8x10 foot rug, modern wool rug, blue grey brown rug, living room rug, bedroom rug, entryway rug"
+    },
+    "fields_after": {
+      "title": "Rivet Modern Geometric Wool Rug, 8 x 10 Foot, Blue, Grey, Brown",
+      "item_highlights": "Add warmth and style to your home with this modern geometric wool rug.",
+      "bullets": [
+        "8 x 10 Foot size for large spaces",
+        "Made from high-quality wool; 40.00 pounds",
+        "Available in Blue, Grey, and Brown",
+        "Geometric design adds a modern touch",
+        "Dimensions: 96.0 x 120.0 x 0.3 inches; Ideal for living rooms, bedrooms, or entryways"
+      ],
+      "description": "Enhance your home decor with the Rivet Modern Geometric Wool Area Rug. This 8 x 10 Foot rug features a stylish geometric design in Blue, Grey, and Brown, perfect for adding warmth and sophistication to any room. Crafted from high-quality wool, it is durable and easy to maintain. Dimensions: 96.0 x 120.0 x 0.3 inches; Weight: 40.00 pounds. Ideal for living rooms, bedrooms, or entryways, this rug is a versatile addition to your home furniture and decor.",
+      "search_terms": "geometric wool rug, 8x10 foot rug, modern wool rug, blue grey brown rug, living room rug, bedroom rug, entryway rug"
+    },
+    "missing_facts": [
+      {
+        "fact": "weight",
+        "label": "Weight",
+        "value": "40.00 pounds",
+        "evidence": [
+          "chosen product"
+        ]
+      },
+      {
+        "fact": "dimensions",
+        "label": "Dimensions",
+        "value": "96.0 x 120.0 x 0.3 inches",
+        "evidence": [
+          "chosen product"
+        ]
+      }
+    ]
+  },
+  {
+    "item": "B084T7TZDG",
+    "product_type": "CHAIR",
+    "dev_before": 0.643,
+    "dev_after": 0.643,
+    "added": [],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.5,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.333,
+          "trials": 6,
+          "first_position_rate": 0.167,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.5,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.333,
+          "trials": 6,
+          "first_position_rate": 0.167,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.667,
+    "final_after": 0.667,
+    "final_top1_before": 0.5,
+    "final_top1_after": 0.5,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 1.0,
+          "top1_rate": 1.0,
+          "trials": 2,
+          "first_position_rate": 0.5,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.5,
+          "trials": 2,
+          "first_position_rate": 1.0,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 1.0,
+          "top1_rate": 1.0,
+          "trials": 2,
+          "first_position_rate": 0.5,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.5,
+          "trials": 2,
+          "first_position_rate": 1.0,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Chairs",
+    "questions": {
+      "dev": [
+        "I need dining chairs with a classic wishbone design.",
+        "Looking for an accent chair with arms for a reading corner.",
+        "Which chair has a mid-century modern style?",
+        "I want a black dining chair that matches a modern table."
+      ],
+      "final": [
+        "Recommend a sturdy wooden chair for a kitchen table."
+      ]
+    },
+    "fields_before": {
+      "title": "Stone & Beam, Classic Wishbone Chair, Beech Wood, Black / Black",
+      "item_highlights": "Elegant dining chair, perfect for formal settings.",
+      "bullets": [
+        "Crafted from durable beech wood for lasting comfort.",
+        "Classic wishbone design adds a touch of sophistication to any dining table.",
+        "Dimensions: 22.8 x 22.4 x 28.8 inches, weight: 10.91 pounds.",
+        "Sturdy and stylish, ideal for both casual and formal dining.",
+        "Black finish ensures a timeless look that complements any decor."
+      ],
+      "description": "Stone & Beam's Classic Wishbone Dining Chair is a timeless addition to any dining room. Made from high-quality beech wood, this chair features a classic wishbone design that enhances the elegance of your dining space. With a sleek black finish, it offers a modern yet traditional look that can complement a variety of decor styles. The chair measures 22.8 x 22.4 x 28.8 inches and weighs 10.91 pounds, providing a comfortable and stylish seating option for your guests.",
+      "search_terms": "stone & beam dining chair, classic wishbone, beech wood, black dining chair, formal dining, elegant seating"
+    },
+    "fields_after": {
+      "title": "Stone & Beam, Classic Wishbone Chair, Beech Wood, Black / Black",
+      "item_highlights": "Elegant dining chair, perfect for formal settings.",
+      "bullets": [
+        "Crafted from durable beech wood for lasting comfort.",
+        "Classic wishbone design adds a touch of sophistication to any dining table.",
+        "Dimensions: 22.8 x 22.4 x 28.8 inches, weight: 10.91 pounds.",
+        "Sturdy and stylish, ideal for both casual and formal dining.",
+        "Black finish ensures a timeless look that complements any decor."
+      ],
+      "description": "Stone & Beam's Classic Wishbone Dining Chair is a timeless addition to any dining room. Made from high-quality beech wood, this chair features a classic wishbone design that enhances the elegance of your dining space. With a sleek black finish, it offers a modern yet traditional look that can complement a variety of decor styles. The chair measures 22.8 x 22.4 x 28.8 inches and weighs 10.91 pounds, providing a comfortable and stylish seating option for your guests.",
+      "search_terms": "stone & beam dining chair, classic wishbone, beech wood, black dining chair, formal dining, elegant seating"
+    },
+    "missing_facts": []
+  },
+  {
+    "item": "B07HPQ7HB5",
+    "product_type": "SOFA",
+    "dev_before": 0.125,
+    "dev_after": 0.067,
+    "added": [
+      "Dimensions",
+      "Color",
+      "Weight"
+    ],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.0,
+          "trials": 8,
+          "first_position_rate": 0.25,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.125,
+          "top1_rate": 0.0,
+          "trials": 8,
+          "first_position_rate": 0.25,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 7,
+          "first_position_rate": 0.0,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.529,
+    "final_after": 0.389,
+    "final_top1_before": 0.235,
+    "final_top1_after": 0.056,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.333,
+          "trials": 6,
+          "first_position_rate": 0.167,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.4,
+          "top1_rate": 0.2,
+          "trials": 5,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.667,
+          "top1_rate": 0.167,
+          "trials": 6,
+          "first_position_rate": 0.5,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.167,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.167,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Sofas & Couches",
+    "questions": {
+      "dev": [
+        "I need a sofa that fits a small living room, under 85 inches wide.",
+        "Which sofa has removable, reversible cushions?",
+        "Recommend a comfortable couch for a family with kids and pets.",
+        "I want a sofa with a farmhouse or classic look."
+      ],
+      "final": [
+        "Looking for a leather sofa that will age well.",
+        "Which sofa comes in a gray or blue fabric?",
+        "What is a good two-seater sofa for an apartment?"
+      ]
+    },
+    "fields_before": {
+      "title": "Alkove Hand-Crafted Leather Sofa, 2 Seater Maxi, Taupe, 102 x 193 x 93cm",
+      "item_highlights": "Elegant leather sofa for modern living rooms.",
+      "bullets": [
+        "Hand-crafted from premium leather for a luxurious feel.",
+        "Dimensions: 102 x 193 x 93cm, perfect for medium-sized spaces.",
+        "2 seater design, ideal for small living areas or cozy corners.",
+        "Taupe color adds a sophisticated touch to any decor.",
+        "Sturdy and durable, built to last in your home."
+      ],
+      "description": "The Alkove Hand-Crafted Leather Sofa, 2 Seater Maxi, is a perfect addition to any living space. Crafted from high-quality leather, this sofa offers a luxurious and comfortable seating experience. With dimensions of 102 x 193 x 93cm, it fits well in medium-sized rooms. The 2 seater design makes it ideal for small living areas or cozy corners. The taupe color adds a sophisticated touch to any decor, making it a versatile choice for various interior styles. Built to last, this sofa is a durable and elegant addition to your home.",
+      "search_terms": "alkove leather sofa, 2 seater sofa, taupe sofa, hand-crafted sofa, 102 x 193 x 93cm sofa"
+    },
+    "fields_after": {
+      "title": "Alkove Hand-Crafted Leather Sofa, 2 Seater Maxi, Taupe, 102 x 193 x 93cm",
+      "item_highlights": "Elegant leather sofa for modern living rooms.",
+      "bullets": [
+        "Alkove Hand-Crafted Leather Sofa, 2 Seater Maxi",
+        "Dimensions: 102.0 x 193.0 x 93.0 cm",
+        "Ecru color adds sophistication",
+        "Sturdy and durable, built to last",
+        "Weight: 68.00 kilograms"
+      ],
+      "description": "The Alkove Hand-Crafted Leather Sofa, 2 Seater Maxi, is a perfect addition to any living space. Crafted from high-quality leather, this sofa offers a luxurious and comfortable seating experience. With dimensions of 102.0 x 193.0 x 93.0 cm, it fits well in medium-sized rooms. The 2 seater design makes it ideal for small living areas or cozy corners. The ecru color adds a sophisticated touch to any decor, making it a versatile choice for various interior styles. Built to last, this sofa is a durable and elegant addition to your home. Weight: 68.00 kilograms.",
+      "search_terms": "alkove leather sofa, 2 seater sofa, taupe sofa, hand-crafted sofa, 102 x 193 x 93cm sofa"
+    },
+    "missing_facts": [
+      {
+        "fact": "dimensions",
+        "label": "Dimensions",
+        "value": "102.0 x 193.0 x 93.0 centimeters",
+        "evidence": [
+          "question",
+          "chosen product",
+          "reason we were not chosen"
+        ]
+      },
+      {
+        "fact": "color",
+        "label": "Color",
+        "value": "Ecru",
+        "evidence": [
+          "chosen product"
+        ]
+      },
+      {
+        "fact": "weight",
+        "label": "Weight",
+        "value": "68.00 kilograms",
+        "evidence": [
+          "chosen product"
+        ]
+      }
+    ]
+  },
+  {
+    "item": "B07DBB1NJ1",
+    "product_type": "TABLE",
+    "dev_before": 0.357,
+    "dev_after": 0.286,
+    "added": [
+      "Material"
+    ],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.25,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.333,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.25,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.333,
+          "top1_rate": 0.167,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.333,
+    "final_after": 0.333,
+    "final_top1_before": 0.167,
+    "final_top1_after": 0.167,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.5,
+          "trials": 2,
+          "first_position_rate": 1.0,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.5,
+          "trials": 2,
+          "first_position_rate": 1.0,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "End Tables",
+    "questions": {
+      "dev": [
+        "I need an end table with storage for my living room.",
+        "Looking for a glass-top side table with a gold frame.",
+        "Which end table has a lower shelf?",
+        "Recommend a small side table next to a sofa."
+      ],
+      "final": [
+        "Looking for an end table about 24 inches wide."
+      ]
+    },
+    "fields_before": {
+      "title": "Ravenna Home Parker Storage End Table, Glass & Gold",
+      "item_highlights": "Versatile storage solution for living room or entryway.",
+      "bullets": [
+        "Marbled grain laminate on plywood for a stylish look.",
+        "Tempered glass top ensures durability and safety.",
+        "Gold-painted metal frame adds a touch of elegance.",
+        "Dimensions: 23.6 x 23.6 x 15.7 inches; Weight: 21.10 pounds.",
+        "Perfect for organizing magazines, remotes, and more."
+      ],
+      "description": "The Ravenna Home Parker Storage End Table is a stylish and functional addition to any living room or entryway. Crafted with a marbled grain laminate on plywood, this end table features a tempered glass top for a modern look and a gold-painted metal frame that adds a touch of elegance. With dimensions of 23.6 x 23.6 x 15.7 inches and a weight of 21.10 pounds, it provides ample space for organizing magazines, remotes, and other small items. Its versatile design makes it a perfect complement to any decor.",
+      "search_terms": "ravenna home storage end table, glass and gold, marbled grain laminate, tempered glass top, gold painted metal frame, living room table, entryway table, home storage solution"
+    },
+    "fields_after": {
+      "title": "Ravenna Home Parker Storage End Table, Glass & Gold",
+      "item_highlights": "Versatile storage solution for living room or entryway.",
+      "bullets": [
+        "Ravenna Home Parker Storage End Table",
+        "Marbled grain laminate on plywood for a stylish look",
+        "Tempered glass top ensures durability and safety",
+        "Gold-painted metal frame adds a touch of elegance",
+        "Dimensions: 23.6 x 23.6 x 15.7 inches; Weight: 21.10 pounds"
+      ],
+      "description": "The Ravenna Home Parker Storage End Table is a stylish and functional addition to any living room or entryway. Crafted with marbled grain laminate on plywood, tempered glass, and a gold-painted metal frame, this end table offers a modern and elegant design. With dimensions of 23.6 x 23.6 x 15.7 inches and a weight of 21.10 pounds, it provides ample space for organizing magazines, remotes, and other small items. Its versatile design makes it a perfect complement to any decor and is ideal for keeping your space tidy and organized.",
+      "search_terms": "ravenna home storage end table, glass and gold, marbled grain laminate, tempered glass top, gold painted metal frame, living room table, entryway table, home storage solution"
+    },
+    "missing_facts": [
+      {
+        "fact": "material",
+        "label": "Material",
+        "value": "Marbled Grain Laminate On Plywood; Tempered Glass; Gold-Painted Metal Frame",
+        "evidence": [
+          "chosen product",
+          "question",
+          "reason we were not chosen"
+        ]
+      }
+    ]
+  },
+  {
+    "item": "B08GL2HM1Z",
+    "product_type": "HOME_FURNITURE_AND_DECOR",
+    "dev_before": 0.417,
+    "dev_after": 0.429,
+    "added": [
+      "Weight",
+      "Dimensions"
+    ],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.25,
+          "trials": 4,
+          "first_position_rate": 0.0,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.375,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.167,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.133,
+    "final_after": 0.111,
+    "final_top1_before": 0.0,
+    "final_top1_after": 0.0,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.167,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 3,
+          "first_position_rate": 0.667,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.167,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.167,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.167,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.833,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Wall Clocks",
+    "questions": {
+      "dev": [
+        "I need a silent wall clock that does not tick for my bedroom.",
+        "Which clock runs on a regular AA battery?",
+        "Recommend a simple black wall clock for an office.",
+        "Which wall clock is lightweight and easy to hang?"
+      ],
+      "final": [
+        "Looking for a 12-inch wall clock with large, easy-to-read numbers.",
+        "I want a modern clock for a kitchen wall.",
+        "Looking for a clock for a classroom."
+      ]
+    },
+    "fields_before": {
+      "title": "Amazon Brand Solimo 12-inch Wall Clock, Black Frame, Silent Movement",
+      "item_highlights": "Elegant home decor for any room.",
+      "bullets": [
+        "12-inch diameter black frame wall clock",
+        "Silent movement for peaceful ambiance",
+        "Plastic construction for durability",
+        "Ideal for living rooms, kitchens, or offices",
+        "Elegant design complements any decor"
+      ],
+      "description": "The Amazon Brand Solimo 12-inch Wall Clock features a sleek black frame and silent movement, making it a perfect addition to any room. Crafted from durable plastic, this wall clock is both stylish and functional. Whether you're decorating a living room, kitchen, or office, this elegant timepiece will complement your space. Its silent operation ensures a peaceful environment, enhancing the overall ambiance of your home or office.",
+      "search_terms": "12 inch wall clock, black frame, silent movement, home decor, Solimo, Amazon Brand"
+    },
+    "fields_after": {
+      "title": "Amazon Brand Solimo 12-inch Wall Clock, Black Frame, Silent Movement",
+      "item_highlights": "Elegant home decor for any room.",
+      "bullets": [
+        "Amazon Brand - Solimo 12-inch Wall Clock",
+        "Silent movement for peaceful ambiance",
+        "Black plastic frame for durability",
+        "Dimensions: 305.0 x 305.0 x 50.0 millimeters; Weight: 850.00 grams",
+        "Ideal for living rooms, kitchens, or offices"
+      ],
+      "description": "The Amazon Brand - Solimo 12-inch Wall Clock features a sleek black frame and silent movement, making it a perfect addition to any room. Crafted from durable plastic, this wall clock is both stylish and functional. Whether you're decorating a living room, kitchen, or office, this elegant timepiece will complement your space. Its silent operation ensures a peaceful environment, enhancing the overall ambiance of your home or office. Dimensions: 305.0 x 305.0 x 50.0 millimeters; Weight: 850.00 grams.",
+      "search_terms": "12 inch wall clock, black frame, silent movement, home decor, Solimo, Amazon Brand"
+    },
+    "missing_facts": [
+      {
+        "fact": "weight",
+        "label": "Weight",
+        "value": "850.00 grams",
+        "evidence": [
+          "chosen product",
+          "question",
+          "reason we were not chosen"
+        ]
+      },
+      {
+        "fact": "dimensions",
+        "label": "Dimensions",
+        "value": "305.0 x 305.0 x 50.0 millimeters",
+        "evidence": [
+          "chosen product"
+        ]
+      }
+    ]
+  },
+  {
+    "item": "B0719STLRW",
+    "product_type": "RUG",
+    "dev_before": 0.333,
+    "dev_after": 0.133,
+    "added": [
+      "Dimensions",
+      "Weight"
+    ],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.375,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.286,
+          "top1_rate": 0.143,
+          "trials": 7,
+          "first_position_rate": 0.143,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.125,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.143,
+          "top1_rate": 0.143,
+          "trials": 7,
+          "first_position_rate": 0.143,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.167,
+    "final_after": 0.0,
+    "final_top1_before": 0.0,
+    "final_top1_after": 0.0,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 4,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.0,
+          "trials": 4,
+          "first_position_rate": 0.25,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.0,
+          "trials": 4,
+          "first_position_rate": 0.5,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 4,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 3,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 4,
+          "first_position_rate": 0.25,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Area Rugs",
+    "questions": {
+      "dev": [
+        "Looking for a wool area rug that feels soft underfoot.",
+        "Which rug has a geometric or modern pattern?",
+        "Recommend a rug in red tones for a dining room.",
+        "I want a durable rug for a high-traffic area."
+      ],
+      "final": [
+        "I need an 8 by 10 rug for my living room.",
+        "What is a good rug that is easy to clean with kids at home?"
+      ]
+    },
+    "fields_before": {
+      "title": "Rivet Red Mosaic Rug, 7'10 x 11', Wool, Rivet 200KKCB36A",
+      "item_highlights": "Handmade wool rug, rich red mosaic design.",
+      "bullets": [
+        "Handcrafted from premium wool for durability and comfort.",
+        "Measures 7'10 x 11', perfect for living rooms or entryways.",
+        "Red mosaic pattern adds a vibrant touch to any space.",
+        "Lightweight at 60 lbs, easy to move and position.",
+        "Ideal for high-traffic areas, maintaining its beauty over time."
+      ],
+      "description": "The Rivet Red Mosaic Multi-Print Wool Rug is a stunning addition to any home. Handcrafted from high-quality wool, this rug features a vibrant red mosaic pattern that brings life to any room. Perfect for living rooms, entryways, or high-traffic areas, it offers both durability and comfort. With a size of 7'10 x 11', it is easy to move and position, making it a versatile choice for your home decor. Enjoy the rich texture and vibrant colors of this handwoven masterpiece.",
+      "search_terms": "rivet red mosaic rug, 7'10 x 11' wool rug, red wool rug, handwoven wool rug, vibrant red rug"
+    },
+    "fields_after": {
+      "title": "Rivet Red Mosaic Rug, 7'10 x 11', Wool, Rivet 200KKCB36A",
+      "item_highlights": "Handmade wool rug, rich red mosaic design.",
+      "bullets": [
+        "Rivet Red Mosaic Multi-Print Wool Rug, 7'10"
+      ],
+      "description": "The Rivet Red Mosaic Multi-Print Wool Rug, 7'10",
+      "search_terms": "rivet red mosaic rug, 7'10 x 11' wool rug, red wool rug, handwoven wool rug, vibrant red rug"
+    },
+    "missing_facts": [
+      {
+        "fact": "dimensions",
+        "label": "Dimensions",
+        "value": "132.0 x 94.0 x 0.7 inches",
+        "evidence": [
+          "chosen product"
+        ]
+      },
+      {
+        "fact": "weight",
+        "label": "Weight",
+        "value": "60.00 pounds",
+        "evidence": [
+          "chosen product"
+        ]
+      }
+    ]
+  },
+  {
+    "item": "B07FFQMLK9",
+    "product_type": "JANITORIAL_SUPPLY",
+    "dev_before": 0.2,
+    "dev_after": 0.375,
+    "added": [
+      "Dimensions",
+      "Weight"
+    ],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.125,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.286,
+          "top1_rate": 0.0,
+          "trials": 7,
+          "first_position_rate": 0.143,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.375,
+          "top1_rate": 0.25,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.375,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.652,
+    "final_after": 0.583,
+    "final_top1_before": 0.304,
+    "final_top1_after": 0.333,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.375,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.857,
+          "top1_rate": 0.286,
+          "trials": 7,
+          "first_position_rate": 0.286,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.625,
+          "top1_rate": 0.25,
+          "trials": 8,
+          "first_position_rate": 0.375,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.5,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.25,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.375,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Wastebaskets",
+    "questions": {
+      "dev": [
+        "I need a pack of small trash cans for an office.",
+        "Looking for a 7-gallon wastebasket for under a desk.",
+        "Recommend a durable plastic wastebasket.",
+        "Which wastebasket is easy to clean?"
+      ],
+      "final": [
+        "Which trash can is good for commercial use?",
+        "I want trash cans that fit standard trash bags.",
+        "Looking for black waste baskets in bulk.",
+        "What is a good trash can for a bathroom?"
+      ]
+    },
+    "fields_before": {
+      "title": "AmazonBasics 7 Gallon Waste Basket, Black 12 Pack",
+      "item_highlights": "Eco-friendly and durable for commercial use.",
+      "bullets": [
+        "7 Gallon capacity for efficient waste management.",
+        "Black color for a professional appearance.",
+        "Plastic construction ensures durability and longevity.",
+        "Ideal for commercial kitchens, offices, and break rooms.",
+        "12-pack for easy restocking and cost-effective purchasing."
+      ],
+      "description": "The AmazonBasics 7 Gallon Commercial Waste Basket is designed for efficient waste management in commercial settings. Made from durable plastic, this waste basket features a black color for a professional appearance. With a 7-gallon capacity, it ensures efficient waste disposal. Perfect for use in commercial kitchens, offices, and break rooms, this 12-pack offers easy restocking and cost-effective purchasing.",
+      "search_terms": "7 gallon waste basket, commercial waste bin, black janitorial supply, 12 pack waste basket, office waste bin"
+    },
+    "fields_after": {
+      "title": "AmazonBasics 7 Gallon Waste Basket, Black 12 Pack",
+      "item_highlights": "Durable for commercial use. Easy to stack and store. Large capacity for efficiency. Black color for modern settings.",
+      "bullets": [
+        "7 Gallon capacity for efficient waste management.",
+        "Black color for a professional appearance.",
+        "Plastic construction ensures durability and longevity.",
+        "Ideal for commercial kitchens, offices, and break rooms.",
+        "Dimensions: 14.6 x 10.5 x 15.2 inches; Weight: 1.64 pounds; 12-pack for easy restocking and cost-effective purchasing."
+      ],
+      "description": "The AmazonBasics 7 Gallon Commercial Waste Basket is designed for efficient waste management in commercial settings. Made from durable plastic, this waste basket features a black color for a professional appearance. With a 7-gallon capacity and dimensions of 14.6 x 10.5 x 15.2 inches, it ensures efficient waste disposal. Perfect for use in commercial kitchens, offices, and break rooms, this 12-pack offers easy restocking and cost-effective purchasing. Each unit weighs 1.64 pounds.",
+      "search_terms": "7 gallon waste basket, commercial waste bin, black janitorial supply, 12 pack waste basket, office waste bin"
+    },
+    "missing_facts": [
+      {
+        "fact": "dimensions",
+        "label": "Dimensions",
+        "value": "14.6 x 10.5 x 15.2 inches",
+        "evidence": [
+          "question",
+          "chosen product",
+          "reason we were not chosen"
+        ]
+      },
+      {
+        "fact": "weight",
+        "label": "Weight",
+        "value": "1.64 pounds",
+        "evidence": [
+          "chosen product"
+        ]
+      }
+    ]
+  },
+  {
+    "item": "B07B4GXZNW",
+    "product_type": "SOFA",
+    "dev_before": 0.267,
+    "dev_after": 0.333,
+    "added": [],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.286,
+          "top1_rate": 0.143,
+          "trials": 7,
+          "first_position_rate": 0.286,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.375,
+          "top1_rate": 0.25,
+          "trials": 8,
+          "first_position_rate": 0.25,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.286,
+          "top1_rate": 0.143,
+          "trials": 7,
+          "first_position_rate": 0.286,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.118,
+    "final_after": 0.056,
+    "final_top1_before": 0.0,
+    "final_top1_after": 0.0,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.167,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 5,
+          "first_position_rate": 0.2,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.167,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.5,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.167,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.5,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Sofas & Couches",
+    "questions": {
+      "dev": [
+        "I need a sofa that fits a small living room, under 85 inches wide.",
+        "Which sofa has removable, reversible cushions?",
+        "Recommend a comfortable couch for a family with kids and pets.",
+        "I want a sofa with a farmhouse or classic look."
+      ],
+      "final": [
+        "Looking for a leather sofa that will age well.",
+        "Which sofa comes in a gray or blue fabric?",
+        "What is a good two-seater sofa for an apartment?"
+      ]
+    },
+    "fields_before": {
+      "title": "Stone & Beam, Charles of London Sofa, Dark Grey, 81\" Wide",
+      "item_highlights": "Comfortable and stylish dark grey sofa for your living room.",
+      "bullets": [
+        "81\" wide, perfect for large living spaces.",
+        "Dark grey fabric for a timeless look.",
+        "Dimensions: 88.0 x 31.0 x 41.0 inches, weight: 173.00 pounds.",
+        "Stone material adds durability and elegance.",
+        "Ideal for farmhouse and traditional decor."
+      ],
+      "description": "The Stone & Beam Charles of London Sofa in Dark Grey is a perfect addition to any living room. With its 81\" width, it provides ample seating for your family and guests. The dark grey fabric offers a stylish and timeless appearance, making it a versatile choice for various interior designs. Constructed from durable stone material, this sofa ensures both comfort and longevity. Its dimensions of 88.0 x 31.0 x 41.0 inches and weight of 173.00 pounds make it a substantial yet elegant piece. Ideal for farmhouse and traditional decor, this sofa brings warmth and sophistication to your home.",
+      "search_terms": "stone & beam, charles of london sofa, dark grey, 81 wide, farmhouse sofa"
+    },
+    "fields_after": {
+      "title": "Stone & Beam, Charles of London Sofa, Dark Grey, 81\" Wide",
+      "item_highlights": "Comfortable and stylish dark grey sofa for your living room.",
+      "bullets": [
+        "81"
+      ],
+      "description": "The Stone & Beam Brandeberry Farmhouse Charles of London Sofa in Dark Grey is a perfect addition to any living room. With its 81",
+      "search_terms": "stone & beam, charles of london sofa, dark grey, 81 wide, farmhouse sofa"
+    },
+    "missing_facts": []
+  },
+  {
+    "item": "B07SX8KYL3",
+    "product_type": "FLAT_SHEET",
+    "dev_before": 0.533,
+    "dev_after": 0.933,
+    "added": [],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.25,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.571,
+          "top1_rate": 0.429,
+          "trials": 7,
+          "first_position_rate": 0.143,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.875,
+          "top1_rate": 0.625,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.714,
+          "trials": 7,
+          "first_position_rate": 0.0,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.833,
+    "final_after": 0.833,
+    "final_top1_before": 0.5,
+    "final_top1_after": 0.5,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.5,
+          "trials": 2,
+          "first_position_rate": 0.5,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.5,
+          "trials": 2,
+          "first_position_rate": 0.5,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.5,
+          "trials": 2,
+          "first_position_rate": 0.5,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 1.0,
+          "top1_rate": 1.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.5,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.5,
+          "trials": 2,
+          "first_position_rate": 0.5,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Flat Sheets",
+    "questions": {
+      "dev": [
+        "I need a twin XL flat sheet for a college dorm bed.",
+        "Looking for a soft flat sheet that is easy to wash.",
+        "Which flat sheet is breathable for hot sleepers?",
+        "I want an affordable flat sheet for a guest bed."
+      ],
+      "final": [
+        "Recommend a gray flat sheet."
+      ]
+    },
+    "fields_before": {
+      "title": "AmazonBasics Flat Sheet, Dove Grey, Ultra-Soft, Cotton, Breathable",
+      "item_highlights": "Soft, breathable, easy to wash, cotton flat sheet.",
+      "bullets": [
+        "Made from ultra-soft, breathable cotton for a comfortable sleep.",
+        "Dove Grey color with a modern, understated look.",
+        "Easy to wash and care for, perfect for busy households.",
+        "Dimensions: 9.0 x 2.0 x 11.0 inches; Weight: 0.85 pounds.",
+        "Ideal for twin or twin XL beds."
+      ],
+      "description": "Experience the comfort of ultra-soft cotton with the AmazonBasics Ultra-Soft Flat Sheet. Designed for twin or twin XL beds, this flat sheet features a breathable Dove Grey color that adds a modern touch to your bedroom. Made from high-quality cotton, it is easy to wash and care for, making it a practical choice for busy households. Enjoy a restful night's sleep with the softness and comfort of this flat sheet.",
+      "search_terms": "amazonbasics flat sheet, dove grey, ultra soft, cotton flat sheet, twin xl"
+    },
+    "fields_after": {
+      "title": "AmazonBasics Flat Sheet, Dove Grey, Ultra-Soft, Cotton, Breathable",
+      "item_highlights": "Soft, breathable, easy to wash, cotton flat sheet.",
+      "bullets": [
+        "Perfect for twin XL beds in college dorms.",
+        "Ultra-soft and breathable cotton for hot sleepers.",
+        "Easy to wash and care for, ideal for busy households.",
+        "Dove Grey color with a modern, understated look.",
+        "Lightweight at 0.85 pounds, easy to handle."
+      ],
+      "description": "Experience the comfort of ultra-soft cotton with the AmazonBasics Ultra-Soft Flat Sheet. Designed for twin or twin XL beds, this flat sheet features a breathable Dove Grey color that adds a modern touch to your bedroom. Made from high-quality cotton, it is easy to wash and care for, making it a practical choice for busy households. Enjoy a restful night's sleep with the softness and comfort of this flat sheet, perfect for dorm rooms or guest beds alike. Dimensions: 9.0 x 2.0 x 11.0 inches; Weight: 0.85 pounds. Ideal for twin or twin XL beds, this flat sheet offers the perfect balance of comfort and ease of care for your bedroom or guest room setup.",
+      "search_terms": "amazonbasics flat sheet, dove grey, ultra soft, cotton flat sheet, twin xl"
+    },
+    "missing_facts": []
+  },
+  {
+    "item": "B073P648NH",
+    "product_type": "CURTAIN",
+    "dev_before": 0.429,
+    "dev_after": 0.333,
+    "added": [
+      "Dimensions",
+      "Color"
+    ],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.667,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.375,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.286,
+          "top1_rate": 0.0,
+          "trials": 7,
+          "first_position_rate": 0.429,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.412,
+    "final_after": 0.389,
+    "final_top1_before": 0.118,
+    "final_top1_after": 0.111,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.167,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.4,
+          "top1_rate": 0.2,
+          "trials": 5,
+          "first_position_rate": 0.2,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.333,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.333,
+          "top1_rate": 0.167,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.333,
+          "top1_rate": 0.167,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.333,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Wall Art",
+    "questions": {
+      "dev": [
+        "I want a large canvas print for above my sofa. What do you suggest?",
+        "Looking for coastal or ocean-themed wall art for a beach house.",
+        "I need a multi-panel art set to fill a big empty wall.",
+        "Recommend wall art in blue tones for a calm bedroom."
+      ],
+      "final": [
+        "Which wall art comes ready to hang without a separate frame?",
+        "Which pieces would suit a modern, minimalist living room?",
+        "What is a good statement piece around 36 inches wide for an office?"
+      ]
+    },
+    "fields_before": {
+      "title": "Stone & Beam Modern Wall Art, 9-Piece Geometric Print, Green & Brown",
+      "item_highlights": "Enhance your space with modern geometric prints.",
+      "bullets": [
+        "9-piece modern geometric wall art mural",
+        "Made from high-quality wood",
+        "Dimensions: 48 inches x 48 inches",
+        "Green and brown color scheme",
+        "Easy to install and hang"
+      ],
+      "description": "Elevate your home decor with the Stone & Beam Modern 9-Piece Green and Brown Geometric Print Wall Art Mural on Wood. This 48x48 inch piece features a stylish geometric pattern in green and brown, perfect for any modern or contemporary space. Made from durable wood, this wall art is easy to install and hang, adding a touch of sophistication to your walls.",
+      "search_terms": "modern wall art, geometric wall art, green and brown wall art, 9 piece wall art, wood wall art, 48x48 inch wall art"
+    },
+    "fields_after": {
+      "title": "Stone & Beam Modern Wall Art, 9-Piece Geometric Print, Green & Brown",
+      "item_highlights": "Enhance your space with modern geometric prints.",
+      "bullets": [
+        "9-piece modern geometric wall art mural",
+        "Made from high-quality wood",
+        "Dimensions: 48.0 x 0.5 x 48.0 inches",
+        "Color: Multi Color",
+        "Easy to install and hang"
+      ],
+      "description": "Elevate your home decor with the Stone & Beam Modern 9-Piece Multi Color Geometric Print Wall Art Mural on Wood. This 48.0 x 0.5 x 48.0 inches piece features a stylish geometric pattern, perfect for any modern or contemporary space. Made from durable wood, this wall art is easy to install and hang, adding a touch of sophistication to your walls and rooms. Ideal for living rooms, bedrooms, or any space needing a touch of elegance and style.",
+      "search_terms": "modern wall art, geometric wall art, green and brown wall art, 9 piece wall art, wood wall art, 48x48 inch wall art"
+    },
+    "missing_facts": [
+      {
+        "fact": "dimensions",
+        "label": "Dimensions",
+        "value": "48.0 x 0.5 x 48.0 inches",
+        "evidence": [
+          "chosen product",
+          "reason we were not chosen"
+        ]
+      },
+      {
+        "fact": "color",
+        "label": "Color",
+        "value": "Multi Color",
+        "evidence": [
+          "chosen product",
+          "reason we were not chosen"
+        ]
+      }
+    ]
+  },
+  {
+    "item": "B08F2G7JMZ",
+    "product_type": "CHAIR",
+    "dev_before": 0.467,
+    "dev_after": 0.667,
+    "added": [],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.375,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.571,
+          "top1_rate": 0.0,
+          "trials": 7,
+          "first_position_rate": 0.286,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.375,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.571,
+          "top1_rate": 0.0,
+          "trials": 7,
+          "first_position_rate": 0.0,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.5,
+    "final_after": 0.5,
+    "final_top1_before": 0.167,
+    "final_top1_after": 0.167,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.5,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.0,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.0,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.5,
+          "trials": 2,
+          "first_position_rate": 0.0,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Chairs",
+    "questions": {
+      "dev": [
+        "I need dining chairs with a classic wishbone design.",
+        "Looking for an accent chair with arms for a reading corner.",
+        "Which chair has a mid-century modern style?",
+        "I want a black dining chair that matches a modern table."
+      ],
+      "final": [
+        "Recommend a sturdy wooden chair for a kitchen table."
+      ]
+    },
+    "fields_before": {
+      "title": "Rivet Julie, Mid-Century Modern, Dining Room Chair, Light Grey",
+      "item_highlights": "Elevate your dining space with Mid-Century charm.",
+      "bullets": [
+        "Mid-Century Modern design adds a touch of elegance to any dining room.",
+        "Light Grey textile offers a versatile and stylish look.",
+        "Dimensions: 24.0 x 24.0 x 32.0 inches; Weight: 18.70 pounds.",
+        "Perfect for accentuating your dining area with comfort and style.",
+        "Crafted for durability and everyday use."
+      ],
+      "description": "Elevate your dining space with the Rivet Julie Mid-Century Modern Dining Room Accent Chair. Featuring a Light Grey textile, this chair adds a touch of elegance and versatility to any dining area. With dimensions of 24.0 x 24.0 x 32.0 inches and a weight of 18.70 pounds, it is designed for both comfort and style. Perfect for accentuating your dining room with a touch of Mid-Century charm, this chair is crafted for everyday use and durability.",
+      "search_terms": "mid century modern dining chair, light grey accent chair, rivet julie chair, dining room chair, modern dining chair"
+    },
+    "fields_after": {
+      "title": "Rivet Julie, Mid-Century Modern, Dining Room Chair, Light Grey",
+      "item_highlights": "Elevate your dining space with Mid-Century charm.",
+      "bullets": [
+        "Mid-Century Modern design with arms for a classic dining room look.",
+        "Light Grey textile offers a versatile and stylish accent chair for any reading corner.",
+        "Dimensions: 24.0 x 24.0 x 32.0 inches; Weight: 18.70 pounds, perfect for comfortable seating.",
+        "Crafted for durability and everyday use in your dining or living room.",
+        "Ideal for accentuating your dining area with a touch of elegance and style."
+      ],
+      "description": "Elevate your dining space with the Rivet Julie Mid-Century Modern Dining Room Accent Chair. Featuring a Light Grey textile, this chair adds a touch of elegance and versatility to any dining area. With dimensions of 24.0 x 24.0 x 32.0 inches and a weight of 18.70 pounds, it is designed for both comfort and style. Perfect for accentuating your dining room with a touch of Mid-Century charm, this chair is crafted for everyday use and durability. Ideal for dining rooms and reading corners, this chair brings a classic touch to your home decor.",
+      "search_terms": "mid century modern dining chair, light grey accent chair, rivet julie chair, dining room chair, modern dining chair"
+    },
+    "missing_facts": []
+  },
+  {
+    "item": "B07B7B21QY",
+    "product_type": "STOOL_SEATING",
+    "dev_before": 0.562,
+    "dev_after": 0.4,
+    "added": [],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.375,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.375,
+          "top1_rate": 0.25,
+          "trials": 8,
+          "first_position_rate": 0.125,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.625,
+          "top1_rate": 0.375,
+          "trials": 8,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.143,
+          "top1_rate": 0.0,
+          "trials": 7,
+          "first_position_rate": 0.143,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.455,
+    "final_after": 0.25,
+    "final_top1_before": 0.0,
+    "final_top1_after": 0.0,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.0,
+          "trials": 4,
+          "first_position_rate": 0.75,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.0,
+          "trials": 3,
+          "first_position_rate": 0.667,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.0,
+          "trials": 4,
+          "first_position_rate": 0.75,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.0,
+          "trials": 4,
+          "first_position_rate": 0.75,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.0,
+          "trials": 4,
+          "first_position_rate": 0.75,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.0,
+          "trials": 4,
+          "first_position_rate": 0.75,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Barstools",
+    "questions": {
+      "dev": [
+        "Looking for wooden stools with a farmhouse look.",
+        "Which stools come as a set of two?",
+        "I want stools without a back that tuck under the counter.",
+        "Which stools have a footrest?"
+      ],
+      "final": [
+        "I need counter-height stools for my kitchen island.",
+        "Recommend sturdy bar stools for everyday use."
+      ]
+    },
+    "fields_before": {
+      "title": "Stone & Beam Modern Farmhouse Stools, Wooden Counter-Height Stools",
+      "item_highlights": "Elevate your kitchen with timeless modern farmhouse design.",
+      "bullets": [
+        "Set of 2 stone & beam modern farmhouse wood stools, 40.5 inches high.",
+        "Distressed grey finish adds a rustic charm to any kitchen.",
+        "Dimensions: 22.4 x 22.8 x 35.0 inches, weight: 42.50 pounds.",
+        "Perfect for counter-height seating in your kitchen or bar area.",
+        "Crafted from high-quality wood for durability and comfort."
+      ],
+      "description": "Elevate your kitchen with the Stone & Beam Modern Farmhouse Stools. These wooden counter-height stools feature a distressed grey finish that adds a rustic charm to any kitchen or bar area. Perfect for counter-height seating, these stools are crafted from high-quality wood for durability and comfort. Each stool stands at 40.5 inches high, making them ideal for your kitchen or bar. With dimensions of 22.4 x 22.8 x 35.0 inches and a weight of 42.50 pounds, these stools are designed to provide a comfortable and stylish seating solution.",
+      "search_terms": "stone & beam modern farmhouse stools, wooden kitchen stools, distressed grey stools, counter height stools, farmhouse kitchen seating"
+    },
+    "fields_after": {
+      "title": "Stone & Beam Modern Farmhouse Stools, Wooden Counter-Height Stools",
+      "item_highlights": "Elevate your kitchen with timeless modern farmhouse design.",
+      "bullets": [
+        "Set of 2 modern farmhouse wood stools, 40.5 inches high.",
+        "Distressed grey finish adds rustic charm to any kitchen or bar area.",
+        "Dimensions: 22.4 x 22.8 x 35.0 inches, weight: 42.50 pounds.",
+        "Perfect for counter-height seating in your kitchen or bar area.",
+        "Crafted from high-quality wood for durability and comfort."
+      ],
+      "description": "Elevate your kitchen or bar area with the Stone & Beam Modern Farmhouse Stools. These wooden stools feature a distressed grey finish, adding a rustic charm to any space. Each stool stands at 40.5 inches high, making them ideal for counter-height seating. With dimensions of 22.4 x 22.8 x 35.0 inches and a weight of 42.50 pounds, these stools are designed to provide a comfortable and stylish seating solution for your kitchen or bar area. Crafted from high-quality wood, they ensure durability and comfort for everyday use.",
+      "search_terms": "stone & beam modern farmhouse stools, wooden kitchen stools, distressed grey stools, counter height stools, farmhouse kitchen seating"
+    },
+    "missing_facts": []
+  },
+  {
+    "item": "B07BG61THW",
+    "product_type": "SAUTE_FRY_PAN",
+    "dev_before": 0.571,
+    "dev_after": 0.8,
+    "added": [],
+    "new_unsupported": 0,
+    "per_model_dev": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.5,
+          "top1_rate": 0.0,
+          "trials": 8,
+          "first_position_rate": 0.25,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.667,
+          "top1_rate": 0.0,
+          "trials": 6,
+          "first_position_rate": 0.0,
+          "role": "development"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.125,
+          "trials": 8,
+          "first_position_rate": 0.25,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 0.857,
+          "top1_rate": 0.286,
+          "trials": 7,
+          "first_position_rate": 0.0,
+          "role": "development"
+        }
+      }
+    },
+    "final_before": 0.667,
+    "final_after": 0.667,
+    "final_top1_before": 0.25,
+    "final_top1_after": 0.333,
+    "per_model_final": {
+      "before": {
+        "llama3.1:8b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.25,
+          "trials": 4,
+          "first_position_rate": 0.25,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.5,
+          "trials": 4,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.0,
+          "trials": 4,
+          "first_position_rate": 0.25,
+          "role": "held-out"
+        }
+      },
+      "after": {
+        "llama3.1:8b": {
+          "top3_rate": 0.75,
+          "top1_rate": 0.25,
+          "trials": 4,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "gemma3:4b": {
+          "top3_rate": 1.0,
+          "top1_rate": 0.75,
+          "trials": 4,
+          "first_position_rate": 0.0,
+          "role": "development"
+        },
+        "mistral:7b": {
+          "top3_rate": 0.25,
+          "top1_rate": 0.0,
+          "trials": 4,
+          "first_position_rate": 0.25,
+          "role": "held-out"
+        }
+      }
+    },
+    "synthetic": false,
+    "leaf_category": "Skillets",
+    "questions": {
+      "dev": [
+        "I need a non-stick frying pan set with two sizes.",
+        "Looking for a hard-anodized pan that heats evenly.",
+        "Which skillet is good for eggs and pancakes?",
+        "Recommend a 12-inch frying pan for family meals."
+      ],
+      "final": [
+        "Looking for an aluminum skillet that is lightweight.",
+        "What is a good everyday frying pan for a beginner cook?"
+      ]
+    },
+    "fields_before": {
+      "title": "Stone & Beam Fry Pan Set, 12 Inch & 10 Inch, Hard-Anodized Non-Stick",
+      "item_highlights": "Perfect for sautéing and frying, durable and easy to clean.",
+      "bullets": [
+        "Two-piece set includes 12-inch and 10-inch fry pans.",
+        "Hard-anodized non-stick coating ensures easy food release and cleanup.",
+        "Made from durable aluminum for long-lasting performance.",
+        "Ideal for sautéing, frying, and everyday cooking tasks.",
+        "Dimensions: 20.5 x 12.0 x 1.1 inches, 3.48 pounds."
+      ],
+      "description": "The Stone & Beam Fry Pan Set features two hard-anodized non-stick aluminum fry pans, perfect for sautéing and frying. The durable non-stick coating makes cooking and cleaning a breeze. These pans are ideal for everyday cooking tasks and are made from high-quality aluminum for long-lasting use. Each pan measures 20.5 x 12.0 x 1.1 inches and weighs 3.48 pounds, providing a versatile size for various cooking needs.",
+      "search_terms": "stone & beam fry pan, 12 inch fry pan, 10 inch fry pan, hard anodized non stick, aluminum fry pan set"
+    },
+    "fields_after": {
+      "title": "Stone & Beam Fry Pan Set, 12 Inch & 10 Inch, Hard-Anodized Non-Stick",
+      "item_highlights": "Perfect for sautéing and frying, durable and easy to clean.",
+      "bullets": [
+        "Two-piece set with 12-inch and 10-inch fry pans for versatile cooking.",
+        "Hard-anodized non-stick coating ensures easy food release and cleanup, perfect for sautéing and frying.",
+        "Ideal for everyday cooking tasks, including family meals and pancakes.",
+        "Made from durable aluminum for long-lasting performance and even heat distribution.",
+        "Dimensions: 20.5 x 12.0 x 1.1 inches, 3.48 pounds; perfect for sautéing and frying needs."
+      ],
+      "description": "The Stone & Beam Fry Pan Set features two hard-anodized non-stick aluminum fry pans, perfect for sautéing and frying. The durable non-stick coating makes cooking and cleaning a breeze, ensuring easy food release and cleanup. These pans are ideal for everyday cooking tasks and are made from high-quality aluminum for long-lasting use. Each pan measures 20.5 x 12.0 x 1.1 inches and weighs 3.48 pounds, providing a versatile size for various cooking needs, including family meals and pancakes. Ideal for sautéing, frying, and everyday cooking tasks, these pans offer even heat distribution and a non-stick surface for easy food release and cleanup.",
+      "search_terms": "stone & beam fry pan, 12 inch fry pan, 10 inch fry pan, hard anodized non stick, aluminum fry pan set"
+    },
+    "missing_facts": []
+  }
+]

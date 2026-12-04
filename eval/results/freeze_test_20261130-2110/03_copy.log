@@ -1,0 +1,189 @@
+eval set: /Users/momo/Desktop/Columbia/Gen ai/Project/ShelfReady 2/shelfready-latest/data/eval/abo100/eval_set.json (78 items, split test)
+[copy] writing to /Users/momo/Desktop/Columbia/Gen ai/Project/ShelfReady 2/shelfready-latest/eval/results/copy_20261130-211042
+  1/78 B078J9MF2W
+  2/78 B079967QG5
+  3/78 B0799BDHFC
+  4/78 B07B4XK5V3
+  5/78 B075QDGZX9
+  6/78 B086TGRSBG
+  7/78 B073WRF565
+  8/78 B07K6H8618
+  9/78 B07V152DQ8
+  10/78 B07GFRKNR1
+  11/78 B07RD7FR2V
+  12/78 B005T60DJ8
+  13/78 B07QBQFBBV
+  14/78 B075YP32LQ
+  15/78 B076VCNL49
+  16/78 B07GFG6JMM
+  17/78 B07B7DL32P
+  18/78 B07QGFS4JC
+  19/78 B07QV37J6B
+  20/78 B07Q8Z74MQ
+  21/78 B079VNKB6Z
+  22/78 B07PYKLXGB
+  23/78 B08C1C8KZH
+  24/78 B08C3SW7V9
+  25/78 B07RFWLC72
+  26/78 B07CFR3TLC
+  27/78 B00Q88Q6A6
+  28/78 B078JB3CPD
+  29/78 B06XXL29J5
+  30/78 B085Z6C2J4
+  31/78 B000HCSMOW
+  32/78 B07KSSMXP9
+  33/78 B07B519FDQ
+  34/78 B07S69L94Q
+  35/78 B00IAHQHLQ
+  36/78 B07J2LRY15
+  37/78 B0835FBN3J
+  38/78 B00Q7OAPM6
+  39/78 B00MHV20ZI
+  40/78 B076VLCB22
+  41/78 B082YNV6F7
+  42/78 B08GKZ4FVZ
+  43/78 B073WH17GT
+  44/78 B07GWQMN1J
+  45/78 B07H8289CB
+  46/78 B0721K4S3J
+  47/78 B076HS68WW
+  48/78 B082QD6R9M
+  49/78 B07QCMB7LV
+  50/78 B0714QGLVP
+  51/78 B07JQX8S3L
+  52/78 B07JPGPBL2
+  53/78 B074VLRP5T
+  54/78 B07QTTLV6Z
+  55/78 B07VC8B7GP
+  56/78 B075HX7JHS
+  57/78 B075HWX45W
+  58/78 B075HWK9M3
+  59/78 B075ZBJL11
+  60/78 B0723DD7YV
+  61/78 B0732HV63Q
+  62/78 B07BG6Q98H
+  63/78 B073RKF5ZD
+  64/78 B073Q5DNR2
+  65/78 B088HBRF7Y
+  66/78 B072M1W877
+  67/78 B072635HS4
+  68/78 B07P7NVGFL
+  69/78 B07MR6W8ZW
+  70/78 B07L6BMW6Q
+  71/78 B07FQKSWZL
+  72/78 B07L35RYRQ
+  73/78 B07GG34GWD
+  74/78 B07DB9638P
+  75/78 B07L1DH1PX
+  76/78 B073P1BVJY
+  77/78 B073NZT56C
+  78/78 B073P14BGK
+{
+  "products": 78,
+  "failed_products": [],
+  "platforms": [
+    "amazon",
+    "walmart",
+    "custom_shop"
+  ],
+  "note": null,
+  "zero_shot": {
+    "listings": 234,
+    "rule_pass": {
+      "rate": 0.008547008547008548,
+      "ci": [
+        0.002346986722133978,
+        0.030622855391272595
+      ]
+    },
+    "must_fix_free": {
+      "rate": 0.004273504273504274,
+      "ci": [
+        0.0007547577629937775,
+        0.023806126455746764
+      ]
+    },
+    "unsupported_rate": 0.4366626065773447,
+    "attribute_accuracy": 0.9893942964883338,
+    "score": {
+      "estimate": 50.38461538461539,
+      "low": 47.5,
+      "high": 53.034188034188034,
+      "n": 234,
+      "clusters": 78
+    },
+    "per_platform_rule_pass": {
+      "amazon": 0.01282051282051282,
+      "walmart": 0.01282051282051282,
+      "custom_shop": 0.0
+    },
+    "cross_platform_consistent": 0.9615384615384616
+  },
+  "facts_norag": {
+    "listings": 234,
+    "rule_pass": {
+      "rate": 0.9700854700854701,
+      "ci": [
+        0.9395498496104352,
+        0.985435518802828
+      ]
+    },
+    "must_fix_free": {
+      "rate": 0.7777777777777778,
+      "ci": [
+        0.7202645253894945,
+        0.8263177377637975
+      ]
+    },
+    "unsupported_rate": 0.1592442645074224,
+    "attribute_accuracy": 0.9873526875538948,
+    "score": {
+      "estimate": 90.87606837606837,
+      "low": 88.82478632478633,
+      "high": 92.75641025641026,
+      "n": 234,
+      "clusters": 78
+    },
+    "per_platform_rule_pass": {
+      "amazon": 1.0,
+      "walmart": 0.9102564102564102,
+      "custom_shop": 1.0
+    },
+    "cross_platform_consistent": 0.9871794871794872
+  },
+  "full": {
+    "listings": 234,
+    "rule_pass": {
+      "rate": 0.9700854700854701,
+      "ci": [
+        0.9395498496104352,
+        0.985435518802828
+      ]
+    },
+    "must_fix_free": {
+      "rate": 0.8675213675213675,
+      "ci": [
+        0.8180932647510479,
+        0.9050771141902307
+      ]
+    },
+    "unsupported_rate": 0.17353139770425388,
+    "attribute_accuracy": 0.9929390997352162,
+    "score": {
+      "estimate": 93.2051282051282,
+      "low": 91.96581196581197,
+      "high": 94.33760683760684,
+      "n": 234,
+      "clusters": 78
+    },
+    "per_platform_rule_pass": {
+      "amazon": 1.0,
+      "walmart": 0.9102564102564102,
+      "custom_shop": 1.0
+    },
+    "cross_platform_consistent": 1.0,
+    "mean_repair_attempts": 0.24358974358974358,
+    "needs_manual_review": 0.13247863247863248
+  }
+}
+Human audit sample: /Users/momo/Desktop/Columbia/Gen ai/Project/ShelfReady 2/shelfready-latest/eval/results/copy_20261130-211042/audit.csv

@@ -1,0 +1,286 @@
+eval set: /Users/momo/Desktop/Columbia/Gen ai/Project/ShelfReady 2/shelfready-latest/data/eval/abo100/eval_set.json (78 items, split test)
+[shopper2] writing to /Users/momo/Desktop/Columbia/Gen ai/Project/ShelfReady 2/shelfready-latest/eval/results/shopper2_20261130-233454
+  4/78 B07B4XK5V3 (Sofas & Couches)
+{
+  "partial": true,
+  "products_done": 1
+}
+  5/78 B075QDGZX9 (Headboards)
+{
+  "partial": true,
+  "products_done": 2
+}
+  6/78 B086TGRSBG (Beds)
+{
+  "partial": true,
+  "products_done": 3
+}
+  7/78 B073WRF565 (Beds)
+{
+  "partial": true,
+  "products_done": 4
+}
+  8/78 B07K6H8618 (Beds)
+{
+  "partial": true,
+  "products_done": 5
+}
+  12/78 B005T60DJ8 (Chairs)
+{
+  "partial": true,
+  "products_done": 6
+}
+  13/78 B07QBQFBBV (Chairs)
+{
+  "partial": true,
+  "products_done": 7
+}
+  14/78 B075YP32LQ (Chairs)
+{
+  "partial": true,
+  "products_done": 8
+}
+  15/78 B076VCNL49 (Wall Clocks)
+{
+  "partial": true,
+  "products_done": 9
+}
+  16/78 B07GFG6JMM (End Tables)
+{
+  "partial": true,
+  "products_done": 10
+}
+  17/78 B07B7DL32P (Sofas & Couches)
+{
+  "partial": true,
+  "products_done": 11
+}
+  21/78 B079VNKB6Z (End Tables)
+{
+  "partial": true,
+  "products_done": 12
+}
+  22/78 B07PYKLXGB (End Tables)
+{
+  "partial": true,
+  "products_done": 13
+}
+  25/78 B07RFWLC72 (Flat Sheets)
+{
+  "partial": true,
+  "products_done": 14
+}
+  26/78 B07CFR3TLC (Flat Sheets)
+{
+  "partial": true,
+  "products_done": 15
+}
+  27/78 B00Q88Q6A6 (Flat Sheets)
+{
+  "partial": true,
+  "products_done": 16
+}
+  30/78 B085Z6C2J4 (Chairs)
+{
+  "partial": true,
+  "products_done": 17
+}
+  32/78 B07KSSMXP9 (Headboards)
+{
+  "partial": true,
+  "products_done": 18
+}
+  33/78 B07B519FDQ (Headboards)
+{
+  "partial": true,
+  "products_done": 19
+}
+  37/78 B0835FBN3J (Flat Sheets)
+{
+  "partial": true,
+  "products_done": 20
+}
+  38/78 B00Q7OAPM6 (Flat Sheets)
+{
+  "partial": true,
+  "products_done": 21
+}
+  39/78 B00MHV20ZI (Flat Sheets)
+{
+  "partial": true,
+  "products_done": 22
+}
+  40/78 B076VLCB22 (Wall Clocks)
+  B076VLCB22 failed: AttributeError: 'float' object has no attribute 'split'
+  42/78 B08GKZ4FVZ (Wall Clocks)
+{
+  "partial": true,
+  "products_done": 23
+}
+  43/78 B073WH17GT (Wall-Mounted Mirrors)
+{
+  "partial": true,
+  "products_done": 24
+}
+  47/78 B076HS68WW (Skillets)
+{
+  "partial": true,
+  "products_done": 25
+}
+  48/78 B082QD6R9M (Sofas & Couches)
+{
+  "partial": true,
+  "products_done": 26
+}
+  49/78 B07QCMB7LV (Sofas & Couches)
+{
+  "partial": true,
+  "products_done": 27
+}
+  50/78 B0714QGLVP (End Tables)
+{
+  "partial": true,
+  "products_done": 28
+}
+  51/78 B07JQX8S3L (End Tables)
+{
+  "partial": true,
+  "products_done": 29
+}
+  53/78 B074VLRP5T (Wall Art)
+{
+  "partial": true,
+  "products_done": 30
+}
+  56/78 B075HX7JHS (Headboards)
+{
+  "partial": true,
+  "products_done": 31
+}
+  59/78 B075ZBJL11 (Area Rugs)
+{
+  "partial": true,
+  "products_done": 32
+}
+  60/78 B0723DD7YV (Area Rugs)
+{
+  "partial": true,
+  "products_done": 33
+}
+  61/78 B0732HV63Q (Area Rugs)
+{
+  "partial": true,
+  "products_done": 34
+}
+  62/78 B07BG6Q98H (Skillets)
+{
+  "partial": true,
+  "products_done": 35
+}
+  66/78 B072M1W877 (Sofas & Couches)
+{
+  "partial": true,
+  "products_done": 36
+}
+  67/78 B072635HS4 (Sofas & Couches)
+{
+  "partial": true,
+  "products_done": 37
+}
+  68/78 B07P7NVGFL (Sofas & Couches)
+{
+  "partial": true,
+  "products_done": 38
+}
+  69/78 B07MR6W8ZW (Barstools)
+{
+  "partial": true,
+  "products_done": 39
+}
+  70/78 B07L6BMW6Q (Barstools)
+{
+  "partial": true,
+  "products_done": 40
+}
+  73/78 B07GG34GWD (End Tables)
+{
+  "partial": true,
+  "products_done": 41
+}
+  74/78 B07DB9638P (End Tables)
+{
+  "partial": true,
+  "products_done": 42
+}
+  75/78 B07L1DH1PX (End Tables)
+{
+  "partial": true,
+  "products_done": 43
+}
+  76/78 B073P1BVJY (Wall Art)
+{
+  "partial": true,
+  "products_done": 44
+}
+  77/78 B073NZT56C (Wall Art)
+{
+  "partial": true,
+  "products_done": 45
+}
+  78/78 B073P14BGK (Wall Art)
+{
+  "partial": true,
+  "products_done": 46
+}
+{
+  "products": 46,
+  "models": [
+    "llama3.1:8b",
+    "gemma3:4b",
+    "mistral:7b"
+  ],
+  "chance_top3": 0.3,
+  "decision_rule": "adopt only if held-out change > 0, 95% CI lower bound > -1 pp, mistral not worse, 0 new must-fix",
+  "base": {
+    "top3_heldout": 0.1971,
+    "mistral": 0.2953,
+    "by_model": {
+      "llama3.1:8b": 0.1612,
+      "gemma3:4b": 0.1348,
+      "mistral:7b": 0.2953
+    },
+    "new_unsupported_total": 0,
+    "visible_fact_share": 0.4913
+  },
+  "v0": {
+    "top3_heldout": 0.1991,
+    "mistral": 0.2989,
+    "by_model": {
+      "llama3.1:8b": 0.1522,
+      "gemma3:4b": 0.1464,
+      "mistral:7b": 0.2989
+    },
+    "new_unsupported_total": 4,
+    "visible_fact_share": 0.4424,
+    "change_vs_base": {
+      "estimate": 0.0019565217391304362,
+      "low": -0.029300054347826083,
+      "high": 0.03516983695652173,
+      "n": 46,
+      "clusters": 46
+    },
+    "mistral_change_vs_base": {
+      "estimate": 0.0036282608695652153,
+      "low": -0.04347391304347826,
+      "high": 0.05073260869565217,
+      "n": 46,
+      "clusters": 46
+    },
+    "sign_test": {
+      "better": 13,
+      "worse": 11,
+      "ties": 22,
+      "p": 0.8388197422027588
+    }
+  }
+}

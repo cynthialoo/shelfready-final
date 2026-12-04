@@ -1,0 +1,85 @@
+{
+  "products": 20,
+  "failed_products": [
+    {
+      "item": "B07B4WGHF2",
+      "error": "LLMError('The model qwen2.5:7b did not return valid JSON: {\\n  \"item_highlights\": \"Geometric design, wool, modern, durable, stylish\",\\n  \"description\": \"The Rivet Modern Geometric Wool Area Rug brings sophistication to your home. Made from 100% wool, this rug ')"
+    },
+    {
+      "item": "B084T7TZDG",
+      "error": "LLMError('The model qwen2.5:7b did not return valid JSON: {\\n  \"bullets\": [\\n    \"Crafted from durable beech wood, this classic wishbone chair adds a touch of elegance to your dining space.\",\\n    \"Dimensions: 22.8 x 22.4 x 28.8 inches, weight: 10.91 pounds.\",\\n')"
+    }
+  ],
+  "platforms": [
+    "amazon",
+    "walmart",
+    "custom_shop"
+  ],
+  "note": null,
+  "facts_norag": {
+    "listings": 60,
+    "rule_pass": {
+      "rate": 0.95,
+      "ci": [
+        0.8629926537490016,
+        0.9828508088208587
+      ]
+    },
+    "must_fix_free": {
+      "rate": 0.8833333333333333,
+      "ci": [
+        0.7782097940014187,
+        0.9423235259654995
+      ]
+    },
+    "unsupported_rate": 0.16842105263157894,
+    "attribute_accuracy": 1.0,
+    "score": {
+      "estimate": 94.91666666666667,
+      "low": 93.08333333333333,
+      "high": 96.58333333333333,
+      "n": 60,
+      "clusters": 20
+    },
+    "per_platform_rule_pass": {
+      "amazon": 0.95,
+      "walmart": 0.9,
+      "custom_shop": 1.0
+    },
+    "cross_platform_consistent": 1.0
+  },
+  "full": {
+    "listings": 60,
+    "rule_pass": {
+      "rate": 0.9666666666666667,
+      "ci": [
+        0.8863601247107462,
+        0.9908108735098498
+      ]
+    },
+    "must_fix_free": {
+      "rate": 0.9166666666666666,
+      "ci": [
+        0.8193083153188752,
+        0.9638800759495141
+      ]
+    },
+    "unsupported_rate": 0.1631578947368421,
+    "attribute_accuracy": 0.9988913525498891,
+    "score": {
+      "estimate": 95.0,
+      "low": 93.5,
+      "high": 96.41666666666667,
+      "n": 60,
+      "clusters": 20
+    },
+    "per_platform_rule_pass": {
+      "amazon": 1.0,
+      "walmart": 0.9,
+      "custom_shop": 1.0
+    },
+    "cross_platform_consistent": 1.0,
+    "mean_repair_attempts": 0.06666666666666667,
+    "needs_manual_review": 0.08333333333333333
+  }
+}

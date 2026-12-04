@@ -1,0 +1,35 @@
+{
+ "product_id": "B07FFQMLK9",
+ "model": "qwen2.5:7b",
+ "listings": {
+  "amazon": {
+   "title": "AmazonBasics 7 Gallon Waste Baskets, 12-Pack Commercial Strength",
+   "item_highlights": "Eco-friendly, durable, compact design for efficient waste management.",
+   "bullets": [
+    "7-gallon capacity per basket, perfect for home, office, or facility use.",
+    "12-pack offers flexibility and convenience for multiple locations or users.",
+    "Rolled rim design adds strength and durability, ensuring long-lasting performance.",
+    "Black plastic construction provides a sleek, modern look and easy cleaning.",
+    "Compact footprint saves space without compromising on storage needs."
+   ],
+   "description": "The AmazonBasics 7 Gallon Commercial Waste Baskets are designed for efficient waste management in various settings. Each basket offers a 7-gallon capacity, making them ideal for home, office, or facility use. The 12-pack provides flexibility and convenience for multiple locations or users. The rolled rim design adds strength and durability, ensuring long-lasting performance. Made from black plastic, these baskets offer a sleek, modern look and are easy to clean. Their compact footprint saves space without compromising on storage needs.",
+   "search_terms": "7 gallon waste baskets, commercial waste baskets, 12 pack waste baskets, black waste baskets, office waste baskets, home waste baskets, facility waste baskets"
+  },
+  "walmart": {
+   "title": "AmazonBasics 7 Gallon Waste Baskets",
+   "key_features": [
+    "Pack of 12",
+    "7 Gallon Capacity",
+    "Rolled Rim for Strength",
+    "Small Footprint",
+    "Black Plastic"
+   ],
+   "description": "AmazonBasics offers a practical 7-gallon commercial waste basket in a 12-pack, perfect for home, office, or facility use. These waste baskets feature a rolled rim for added durability and a sleek black plastic finish. With a small footprint, they are easy to fit in tight spaces. Each basket provides ample storage for waste management needs, ensuring a clean and organized environment."
+  },
+  "custom_shop": {
+   "title": "AmazonBasics 7 Gallon Waste Baskets",
+   "short_description": "12-pack of durable 7-gallon AmazonBasics waste baskets, perfect for home or office use.",
+   "description": "Elevate your waste management with 12 AmazonBasics 7-gallon commercial waste baskets. These robust, black plastic waste baskets are designed for both home and office use, offering a small footprint and a rolled rim for added strength. Each basket holds up to 7 gallons, making them ideal for everyday use. With their sleek rectangular shape, these waste baskets fit seamlessly into any space, ensuring a clean and organized environment. Perfect for kitchens, bathrooms, offices, or facilities, these waste baskets are a practical and stylish addition to your storage needs."
+  }
+ }
+}

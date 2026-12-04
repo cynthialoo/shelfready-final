@@ -1,0 +1,502 @@
+[
+  {
+    "item": "B07BG61THW",
+    "main": {
+      "amazon": {
+        "status": "green",
+        "width": 2000,
+        "height": 2000,
+        "file_mb": 0.21,
+        "background_match": 1.0,
+        "fill_ratio": 0.88,
+        "hard": []
+      }
+    },
+    "scene": {
+      "paste:0": {
+        "method": "paste",
+        "file": "B07BG61THW_paste_0.png",
+        "passed": true,
+        "seconds": 59.2,
+        "similarity": 0.9986,
+        "sim_backend": "dinov2",
+        "delta_e": 0.308,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "controlnet:0": {
+        "method": "controlnet",
+        "file": "B07BG61THW_controlnet_0.png",
+        "passed": false,
+        "seconds": 52.3,
+        "similarity": 0.4751,
+        "sim_backend": "dinov2",
+        "delta_e": 27.065,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "img2img:0": {
+        "method": "img2img",
+        "file": "B07BG61THW_img2img_0.png",
+        "passed": false,
+        "seconds": 35.2,
+        "similarity": 0.7805,
+        "sim_backend": "dinov2",
+        "delta_e": 9.095,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      }
+    },
+    "prompt": "a clean modern kitchen counter with a stove in the background, natural window light"
+  },
+  {
+    "item": "B07B7B21QY",
+    "main": {
+      "amazon": {
+        "status": "green",
+        "width": 2000,
+        "height": 2000,
+        "file_mb": 0.44,
+        "background_match": 1.0,
+        "fill_ratio": 0.88,
+        "hard": []
+      }
+    },
+    "scene": {
+      "paste:0": {
+        "method": "paste",
+        "file": "B07B7B21QY_paste_0.png",
+        "passed": true,
+        "seconds": 57.9,
+        "similarity": 0.9991,
+        "sim_backend": "dinov2",
+        "delta_e": 0.309,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "controlnet:0": {
+        "method": "controlnet",
+        "file": "B07B7B21QY_controlnet_0.png",
+        "passed": false,
+        "seconds": 58.4,
+        "similarity": 0.9557,
+        "sim_backend": "dinov2",
+        "delta_e": 12.777,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "img2img:0": {
+        "method": "img2img",
+        "file": "B07B7B21QY_img2img_0.png",
+        "passed": false,
+        "seconds": 39.2,
+        "similarity": 0.6226,
+        "sim_backend": "dinov2",
+        "delta_e": 10.298,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      }
+    },
+    "prompt": "a bright kitchen with a wooden island, warm natural light, farmhouse style"
+  },
+  {
+    "item": "B08GL2HM1Z",
+    "main": {
+      "amazon": {
+        "status": "green",
+        "width": 2000,
+        "height": 2000,
+        "file_mb": 0.74,
+        "background_match": 1.0,
+        "fill_ratio": 0.88,
+        "hard": []
+      }
+    },
+    "scene": {
+      "paste:0": {
+        "method": "paste",
+        "file": "B08GL2HM1Z_paste_0.png",
+        "passed": true,
+        "seconds": 57.3,
+        "similarity": 0.9998,
+        "sim_backend": "dinov2",
+        "delta_e": 0.097,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "controlnet:0": {
+        "method": "controlnet",
+        "file": "B08GL2HM1Z_controlnet_0.png",
+        "passed": false,
+        "seconds": 57.0,
+        "similarity": 0.7216,
+        "sim_backend": "dinov2",
+        "delta_e": 33.937,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "img2img:0": {
+        "method": "img2img",
+        "file": "B08GL2HM1Z_img2img_0.png",
+        "passed": false,
+        "seconds": 39.8,
+        "similarity": 0.7274,
+        "sim_backend": "dinov2",
+        "delta_e": 17.011,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      }
+    },
+    "prompt": "a calm living room wall above a sofa, soft daylight, minimalist decor"
+  },
+  {
+    "item": "B07RQMRZH6",
+    "main": {
+      "amazon": {
+        "status": "green",
+        "width": 2000,
+        "height": 2000,
+        "file_mb": 0.14,
+        "background_match": 1.0,
+        "fill_ratio": 0.88,
+        "hard": []
+      }
+    },
+    "scene": {
+      "paste:0": {
+        "method": "paste",
+        "file": "B07RQMRZH6_paste_0.png",
+        "passed": true,
+        "seconds": 56.9,
+        "similarity": 1.0,
+        "sim_backend": "dinov2",
+        "delta_e": 0.09,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "controlnet:0": {
+        "method": "controlnet",
+        "file": "B07RQMRZH6_controlnet_0.png",
+        "passed": false,
+        "seconds": 60.4,
+        "similarity": 0.2273,
+        "sim_backend": "dinov2",
+        "delta_e": 28.468,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "img2img:0": {
+        "method": "img2img",
+        "file": "B07RQMRZH6_img2img_0.png",
+        "passed": false,
+        "seconds": 41.6,
+        "similarity": 0.7663,
+        "sim_backend": "dinov2",
+        "delta_e": 5.664,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      }
+    },
+    "prompt": "a bright bathroom wall above a white vanity, soft daylight, clean modern style"
+  },
+  {
+    "item": "B0744P71Y9",
+    "main": {
+      "amazon": {
+        "status": "green",
+        "width": 2000,
+        "height": 2000,
+        "file_mb": 0.22,
+        "background_match": 1.0,
+        "fill_ratio": 0.88,
+        "hard": []
+      }
+    },
+    "scene": {
+      "paste:0": {
+        "method": "paste",
+        "file": "B0744P71Y9_paste_0.png",
+        "passed": true,
+        "seconds": 56.5,
+        "similarity": 0.9995,
+        "sim_backend": "dinov2",
+        "delta_e": 0.052,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "controlnet:0": {
+        "method": "controlnet",
+        "file": "B0744P71Y9_controlnet_0.png",
+        "passed": false,
+        "seconds": 62.1,
+        "similarity": 0.6344,
+        "sim_backend": "dinov2",
+        "delta_e": 17.764,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "img2img:0": {
+        "method": "img2img",
+        "file": "B0744P71Y9_img2img_0.png",
+        "passed": false,
+        "seconds": 40.2,
+        "similarity": 0.7533,
+        "sim_backend": "dinov2",
+        "delta_e": 10.297,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      }
+    },
+    "prompt": "a cozy dining table in the evening, warm ambient light, soft focus background"
+  },
+  {
+    "item": "B07FFQMLK9",
+    "main": {
+      "amazon": {
+        "status": "green",
+        "width": 2000,
+        "height": 2000,
+        "file_mb": 0.13,
+        "background_match": 1.0,
+        "fill_ratio": 0.88,
+        "hard": []
+      }
+    },
+    "scene": {
+      "paste:0": {
+        "method": "paste",
+        "file": "B07FFQMLK9_paste_0.png",
+        "passed": true,
+        "seconds": 56.8,
+        "similarity": 0.9992,
+        "sim_backend": "dinov2",
+        "delta_e": 0.1,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "controlnet:0": {
+        "method": "controlnet",
+        "file": "B07FFQMLK9_controlnet_0.png",
+        "passed": false,
+        "seconds": 58.3,
+        "similarity": 0.6142,
+        "sim_backend": "dinov2",
+        "delta_e": 36.941,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "img2img:0": {
+        "method": "img2img",
+        "file": "B07FFQMLK9_img2img_0.png",
+        "passed": false,
+        "seconds": 41.7,
+        "similarity": 0.923,
+        "sim_backend": "dinov2",
+        "delta_e": 5.382,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      }
+    },
+    "prompt": "a tidy modern office floor next to a desk, bright daylight"
+  },
+  {
+    "item": "B07HZ782JC",
+    "main": {
+      "amazon": {
+        "status": "green",
+        "width": 2000,
+        "height": 2000,
+        "file_mb": 0.23,
+        "background_match": 1.0,
+        "fill_ratio": 0.88,
+        "hard": []
+      }
+    },
+    "scene": {
+      "paste:0": {
+        "method": "paste",
+        "file": "B07HZ782JC_paste_0.png",
+        "passed": true,
+        "seconds": 58.3,
+        "similarity": 0.9994,
+        "sim_backend": "dinov2",
+        "delta_e": 0.192,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "controlnet:0": {
+        "method": "controlnet",
+        "file": "B07HZ782JC_controlnet_0.png",
+        "passed": false,
+        "seconds": 62.1,
+        "similarity": 0.8445,
+        "sim_backend": "dinov2",
+        "delta_e": 32.623,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "img2img:0": {
+        "method": "img2img",
+        "file": "B07HZ782JC_img2img_0.png",
+        "passed": false,
+        "seconds": 41.1,
+        "similarity": 0.8744,
+        "sim_backend": "dinov2",
+        "delta_e": 7.868,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      }
+    },
+    "prompt": "a spacious living room with a wooden floor and large windows, soft daylight"
+  },
+  {
+    "item": "B07DBB1NJ1",
+    "main": {
+      "amazon": {
+        "status": "green",
+        "width": 2000,
+        "height": 2000,
+        "file_mb": 0.18,
+        "background_match": 1.0,
+        "fill_ratio": 0.88,
+        "hard": []
+      }
+    },
+    "scene": {
+      "paste:0": {
+        "method": "paste",
+        "file": "B07DBB1NJ1_paste_0.png",
+        "passed": true,
+        "seconds": 57.4,
+        "similarity": 0.9993,
+        "sim_backend": "dinov2",
+        "delta_e": 0.283,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "controlnet:0": {
+        "method": "controlnet",
+        "file": "B07DBB1NJ1_controlnet_0.png",
+        "passed": false,
+        "seconds": 58.9,
+        "similarity": 0.7794,
+        "sim_backend": "dinov2",
+        "delta_e": 39.075,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "img2img:0": {
+        "method": "img2img",
+        "file": "B07DBB1NJ1_img2img_0.png",
+        "passed": false,
+        "seconds": 40.5,
+        "similarity": 0.8913,
+        "sim_backend": "dinov2",
+        "delta_e": 8.955,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      }
+    },
+    "prompt": "a modern living room next to a sofa, warm afternoon light, glam style"
+  },
+  {
+    "item": "B084T7TZDG",
+    "main": {
+      "amazon": {
+        "status": "green",
+        "width": 2000,
+        "height": 2000,
+        "file_mb": 0.19,
+        "background_match": 1.0,
+        "fill_ratio": 0.88,
+        "hard": []
+      }
+    },
+    "scene": {
+      "paste:0": {
+        "method": "paste",
+        "file": "B084T7TZDG_paste_0.png",
+        "passed": true,
+        "seconds": 59.1,
+        "similarity": 0.9966,
+        "sim_backend": "dinov2",
+        "delta_e": 0.971,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "controlnet:0": {
+        "method": "controlnet",
+        "file": "B084T7TZDG_controlnet_0.png",
+        "passed": false,
+        "seconds": 59.2,
+        "similarity": 0.795,
+        "sim_backend": "dinov2",
+        "delta_e": 41.421,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "img2img:0": {
+        "method": "img2img",
+        "file": "B084T7TZDG_img2img_0.png",
+        "passed": false,
+        "seconds": 38.7,
+        "similarity": 0.8982,
+        "sim_backend": "dinov2",
+        "delta_e": 12.668,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      }
+    },
+    "prompt": "a bright dining room with a wooden floor, natural light, mid-century style"
+  },
+  {
+    "item": "B073P17SZZ",
+    "main": {
+      "amazon": {
+        "status": "green",
+        "width": 2000,
+        "height": 2000,
+        "file_mb": 0.78,
+        "background_match": 1.0,
+        "fill_ratio": 0.88,
+        "hard": []
+      }
+    },
+    "scene": {
+      "paste:0": {
+        "method": "paste",
+        "file": "B073P17SZZ_paste_0.png",
+        "passed": true,
+        "seconds": 60.2,
+        "similarity": 0.9994,
+        "sim_backend": "dinov2",
+        "delta_e": 0.089,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "controlnet:0": {
+        "method": "controlnet",
+        "file": "B073P17SZZ_controlnet_0.png",
+        "passed": false,
+        "seconds": 57.2,
+        "similarity": 0.2532,
+        "sim_backend": "dinov2",
+        "delta_e": 22.509,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      },
+      "img2img:0": {
+        "method": "img2img",
+        "file": "B073P17SZZ_img2img_0.png",
+        "passed": false,
+        "seconds": 38.1,
+        "similarity": 0.3652,
+        "sim_backend": "dinov2",
+        "delta_e": 17.425,
+        "ocr": null,
+        "ocr_status": "not checked (no OCR installed)"
+      }
+    },
+    "prompt": "a calm living room wall above a grey sofa, coastal style, soft daylight"
+  }
+]

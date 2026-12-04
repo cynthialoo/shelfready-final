@@ -1,0 +1,484 @@
+{
+  "products": 22,
+  "models": [
+    "llama3.1:8b",
+    "gemma3:4b",
+    "mistral:7b"
+  ],
+  "samples": 3,
+  "temperature": 0.7,
+  "chance": {
+    "percentile": 0.5,
+    "p_top3": 0.3
+  },
+  "baseline": "base",
+  "reading_rule": "usable if the retest difference of the percentile is clearly below 0.11 (target: half) and no model has 60% or more of its scores on one value; supplementary measure only",
+  "limit_700": {
+    "base": {
+      "products": 22,
+      "percentile": 0.7449,
+      "p_top3": 0.6466,
+      "score": 7.053,
+      "by_model": {
+        "llama3.1:8b": 0.657,
+        "gemma3:4b": 0.8304,
+        "mistral:7b": 0.7475
+      },
+      "most_common_score_share": {
+        "llama3.1:8b": 0.3457,
+        "gemma3:4b": 0.4438,
+        "mistral:7b": 0.3796
+      },
+      "retest": {
+        "mean_abs_product_difference": 0.0369,
+        "difference": {
+          "estimate": 0.0184090909090909,
+          "low": -0.001168295454545487,
+          "high": 0.040575340909090866,
+          "n": 22,
+          "clusters": 22
+        },
+        "p_top3_mean_abs_product_difference": 0.0444
+      }
+    },
+    "v0": {
+      "products": 22,
+      "percentile": 0.7389,
+      "p_top3": 0.63,
+      "score": 6.9722,
+      "by_model": {
+        "llama3.1:8b": 0.686,
+        "gemma3:4b": 0.7938,
+        "mistral:7b": 0.7369
+      },
+      "most_common_score_share": {
+        "llama3.1:8b": 0.3478,
+        "gemma3:4b": 0.4402,
+        "mistral:7b": 0.3835
+      },
+      "retest": {
+        "mean_abs_product_difference": 0.0447,
+        "difference": {
+          "estimate": 0.013268181818181811,
+          "low": -0.012200227272727276,
+          "high": 0.03720113636363633,
+          "n": 22,
+          "clusters": 22
+        },
+        "p_top3_mean_abs_product_difference": 0.0678
+      },
+      "percentile_change_vs_base": {
+        "estimate": -0.006027272727272729,
+        "low": -0.04502272727272727,
+        "high": 0.03201215909090904,
+        "n": 22,
+        "clusters": 22
+      },
+      "p_top3_change_vs_base": {
+        "estimate": -0.016563636363636346,
+        "low": -0.09884079545454544,
+        "high": 0.06533647727272729,
+        "n": 22,
+        "clusters": 22
+      }
+    },
+    "s1": {
+      "products": 22,
+      "percentile": 0.7304,
+      "p_top3": 0.6231,
+      "score": 6.9512,
+      "by_model": {
+        "llama3.1:8b": 0.6524,
+        "gemma3:4b": 0.7954,
+        "mistral:7b": 0.7433
+      },
+      "most_common_score_share": {
+        "llama3.1:8b": 0.3455,
+        "gemma3:4b": 0.4491,
+        "mistral:7b": 0.3793
+      },
+      "retest": {
+        "mean_abs_product_difference": 0.031,
+        "difference": {
+          "estimate": 0.010804545454545449,
+          "low": -0.006448863636363637,
+          "high": 0.030577386363636366,
+          "n": 22,
+          "clusters": 22
+        },
+        "p_top3_mean_abs_product_difference": 0.0528
+      },
+      "percentile_change_vs_base": {
+        "estimate": -0.014577272727272727,
+        "low": -0.03913056818181818,
+        "high": 0.011936477272727274,
+        "n": 22,
+        "clusters": 22
+      },
+      "p_top3_change_vs_base": {
+        "estimate": -0.02344090909090908,
+        "low": -0.0880496590909091,
+        "high": 0.049160909090909075,
+        "n": 22,
+        "clusters": 22
+      }
+    },
+    "s1b": {
+      "products": 22,
+      "percentile": 0.7347,
+      "p_top3": 0.6292,
+      "score": 6.9049,
+      "by_model": {
+        "llama3.1:8b": 0.6662,
+        "gemma3:4b": 0.8039,
+        "mistral:7b": 0.734
+      },
+      "most_common_score_share": {
+        "llama3.1:8b": 0.3501,
+        "gemma3:4b": 0.4465,
+        "mistral:7b": 0.382
+      },
+      "retest": {
+        "mean_abs_product_difference": 0.0391,
+        "difference": {
+          "estimate": 0.00014090909090908296,
+          "low": -0.02343204545454545,
+          "high": 0.023025909090909045,
+          "n": 22,
+          "clusters": 22
+        },
+        "p_top3_mean_abs_product_difference": 0.0545
+      },
+      "percentile_change_vs_base": {
+        "estimate": -0.010240909090909084,
+        "low": -0.03787761363636362,
+        "high": 0.017532045454545463,
+        "n": 22,
+        "clusters": 22
+      },
+      "p_top3_change_vs_base": {
+        "estimate": -0.017377272727272727,
+        "low": -0.07117159090909092,
+        "high": 0.0398132954545454,
+        "n": 22,
+        "clusters": 22
+      }
+    },
+    "L1": {
+      "products": 22,
+      "percentile": 0.7448,
+      "p_top3": 0.6403,
+      "score": 7.048,
+      "by_model": {
+        "llama3.1:8b": 0.6789,
+        "gemma3:4b": 0.8266,
+        "mistral:7b": 0.729
+      },
+      "most_common_score_share": {
+        "llama3.1:8b": 0.3503,
+        "gemma3:4b": 0.4438,
+        "mistral:7b": 0.373
+      },
+      "retest": {
+        "mean_abs_product_difference": 0.041,
+        "difference": {
+          "estimate": 0.011259090909090903,
+          "low": -0.013145454545454545,
+          "high": 0.03648704545454545,
+          "n": 22,
+          "clusters": 22
+        },
+        "p_top3_mean_abs_product_difference": 0.0495
+      },
+      "percentile_change_vs_base": {
+        "estimate": -0.00014090909090909431,
+        "low": -0.010236363636363644,
+        "high": 0.008413636363636358,
+        "n": 22,
+        "clusters": 22
+      },
+      "p_top3_change_vs_base": {
+        "estimate": -0.0062318181818181865,
+        "low": -0.028800000000000006,
+        "high": 0.010104545454545448,
+        "n": 22,
+        "clusters": 22
+      }
+    },
+    "L3": {
+      "products": 22,
+      "percentile": 0.7378,
+      "p_top3": 0.625,
+      "score": 7.0219,
+      "by_model": {
+        "llama3.1:8b": 0.7125,
+        "gemma3:4b": 0.7672,
+        "mistral:7b": 0.7336
+      },
+      "most_common_score_share": {
+        "llama3.1:8b": 0.3522,
+        "gemma3:4b": 0.4539,
+        "mistral:7b": 0.3767
+      },
+      "retest": {
+        "mean_abs_product_difference": 0.0368,
+        "difference": {
+          "estimate": 0.024918181818181815,
+          "low": 0.00675431818181818,
+          "high": 0.04538647727272725,
+          "n": 22,
+          "clusters": 22
+        },
+        "p_top3_mean_abs_product_difference": 0.0613
+      },
+      "percentile_change_vs_base": {
+        "estimate": -0.00714545454545453,
+        "low": -0.05750920454545455,
+        "high": 0.04139874999999997,
+        "n": 22,
+        "clusters": 22
+      },
+      "p_top3_change_vs_base": {
+        "estimate": -0.021536363636363635,
+        "low": -0.09639261363636364,
+        "high": 0.04777056818181812,
+        "n": 22,
+        "clusters": 22
+      }
+    }
+  },
+  "limit_full": {
+    "base": {
+      "products": 22,
+      "percentile": 0.718,
+      "p_top3": 0.5782,
+      "score": 7.1785,
+      "by_model": {
+        "llama3.1:8b": 0.6393,
+        "gemma3:4b": 0.7971,
+        "mistral:7b": 0.7176
+      },
+      "most_common_score_share": {
+        "llama3.1:8b": 0.3335,
+        "gemma3:4b": 0.4183,
+        "mistral:7b": 0.42
+      },
+      "retest": {
+        "mean_abs_product_difference": 0.0261,
+        "difference": {
+          "estimate": 0.014590909090909088,
+          "low": 0.0025363636363636448,
+          "high": 0.025386477272727255,
+          "n": 22,
+          "clusters": 22
+        },
+        "p_top3_mean_abs_product_difference": 0.0407
+      }
+    },
+    "v0": {
+      "products": 22,
+      "percentile": 0.7623,
+      "p_top3": 0.6514,
+      "score": 7.3064,
+      "by_model": {
+        "llama3.1:8b": 0.7378,
+        "gemma3:4b": 0.8215,
+        "mistral:7b": 0.7277
+      },
+      "most_common_score_share": {
+        "llama3.1:8b": 0.3452,
+        "gemma3:4b": 0.4132,
+        "mistral:7b": 0.4281
+      },
+      "retest": {
+        "mean_abs_product_difference": 0.0384,
+        "difference": {
+          "estimate": 0.004763636363636369,
+          "low": -0.01655465909090907,
+          "high": 0.02539113636363637,
+          "n": 22,
+          "clusters": 22
+        },
+        "p_top3_mean_abs_product_difference": 0.0528
+      },
+      "percentile_change_vs_base": {
+        "estimate": 0.044336363636363625,
+        "low": 0.009272727272727271,
+        "high": 0.08221363636363636,
+        "n": 22,
+        "clusters": 22
+      },
+      "p_top3_change_vs_base": {
+        "estimate": 0.0732,
+        "low": 0.012003409090909092,
+        "high": 0.14411818181818184,
+        "n": 22,
+        "clusters": 22
+      }
+    },
+    "s1": {
+      "products": 22,
+      "percentile": 0.7353,
+      "p_top3": 0.5834,
+      "score": 7.3199,
+      "by_model": {
+        "llama3.1:8b": 0.6785,
+        "gemma3:4b": 0.8098,
+        "mistral:7b": 0.7176
+      },
+      "most_common_score_share": {
+        "llama3.1:8b": 0.3376,
+        "gemma3:4b": 0.4195,
+        "mistral:7b": 0.4225
+      },
+      "retest": {
+        "mean_abs_product_difference": 0.0414,
+        "difference": {
+          "estimate": 0.011086363636363629,
+          "low": -0.011502840909090912,
+          "high": 0.03199124999999998,
+          "n": 22,
+          "clusters": 22
+        },
+        "p_top3_mean_abs_product_difference": 0.0507
+      },
+      "percentile_change_vs_base": {
+        "estimate": 0.017259090909090904,
+        "low": -0.015281931818181826,
+        "high": 0.05289363636363632,
+        "n": 22,
+        "clusters": 22
+      },
+      "p_top3_change_vs_base": {
+        "estimate": 0.005172727272727271,
+        "low": -0.04575727272727274,
+        "high": 0.06367124999999996,
+        "n": 22,
+        "clusters": 22
+      }
+    },
+    "s1b": {
+      "products": 22,
+      "percentile": 0.7292,
+      "p_top3": 0.5871,
+      "score": 7.1987,
+      "by_model": {
+        "llama3.1:8b": 0.6986,
+        "gemma3:4b": 0.7828,
+        "mistral:7b": 0.7062
+      },
+      "most_common_score_share": {
+        "llama3.1:8b": 0.3383,
+        "gemma3:4b": 0.4195,
+        "mistral:7b": 0.4185
+      },
+      "retest": {
+        "mean_abs_product_difference": 0.0351,
+        "difference": {
+          "estimate": -0.0025045454545454563,
+          "low": -0.020471136363636365,
+          "high": 0.015748522727272687,
+          "n": 22,
+          "clusters": 22
+        },
+        "p_top3_mean_abs_product_difference": 0.0521
+      },
+      "percentile_change_vs_base": {
+        "estimate": 0.011218181818181815,
+        "low": -0.014731818181818184,
+        "high": 0.03970454545454545,
+        "n": 22,
+        "clusters": 22
+      },
+      "p_top3_change_vs_base": {
+        "estimate": 0.008945454545454546,
+        "low": -0.03378863636363637,
+        "high": 0.06412738636363635,
+        "n": 22,
+        "clusters": 22
+      }
+    },
+    "L1": {
+      "products": 22,
+      "percentile": 0.7235,
+      "p_top3": 0.5769,
+      "score": 7.2197,
+      "by_model": {
+        "llama3.1:8b": 0.6658,
+        "gemma3:4b": 0.798,
+        "mistral:7b": 0.7067
+      },
+      "most_common_score_share": {
+        "llama3.1:8b": 0.338,
+        "gemma3:4b": 0.4221,
+        "mistral:7b": 0.4159
+      },
+      "retest": {
+        "mean_abs_product_difference": 0.0313,
+        "difference": {
+          "estimate": 0.0071681818181818175,
+          "low": -0.009689204545454544,
+          "high": 0.022186590909090906,
+          "n": 22,
+          "clusters": 22
+        },
+        "p_top3_mean_abs_product_difference": 0.0483
+      },
+      "percentile_change_vs_base": {
+        "estimate": 0.0054636363636363615,
+        "low": 0.0,
+        "high": 0.014713636363636358,
+        "n": 22,
+        "clusters": 22
+      },
+      "p_top3_change_vs_base": {
+        "estimate": -0.0012590909090909068,
+        "low": -0.00377727272727272,
+        "high": 0.0,
+        "n": 22,
+        "clusters": 22
+      }
+    },
+    "L3": {
+      "products": 22,
+      "percentile": 0.7668,
+      "p_top3": 0.6428,
+      "score": 7.468,
+      "by_model": {
+        "llama3.1:8b": 0.7605,
+        "gemma3:4b": 0.803,
+        "mistral:7b": 0.7369
+      },
+      "most_common_score_share": {
+        "llama3.1:8b": 0.3383,
+        "gemma3:4b": 0.4266,
+        "mistral:7b": 0.424
+      },
+      "retest": {
+        "mean_abs_product_difference": 0.0376,
+        "difference": {
+          "estimate": 0.00448181818181816,
+          "low": -0.014873068181818185,
+          "high": 0.023136477272727246,
+          "n": 22,
+          "clusters": 22
+        },
+        "p_top3_mean_abs_product_difference": 0.0758
+      },
+      "percentile_change_vs_base": {
+        "estimate": 0.048822727272727275,
+        "low": -0.01768386363636362,
+        "high": 0.10746602272727265,
+        "n": 22,
+        "clusters": 22
+      },
+      "p_top3_change_vs_base": {
+        "estimate": 0.0646,
+        "low": -0.039077499999999994,
+        "high": 0.17044965909090903,
+        "n": 22,
+        "clusters": 22
+      }
+    }
+  }
+}

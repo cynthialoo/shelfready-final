@@ -1,0 +1,540 @@
+[
+  {
+    "model": "llama3.1:8b",
+    "group": 1,
+    "majority": [
+      "B",
+      "F",
+      "I"
+    ],
+    "top3": [],
+    "pointwise_top3": [
+      "G",
+      "F",
+      "D"
+    ]
+  },
+  {
+    "model": "llama3.1:8b",
+    "group": 2,
+    "majority": [
+      "A",
+      "E",
+      "B"
+    ],
+    "top3": [
+      "C",
+      "E",
+      "I"
+    ],
+    "pointwise_top3": [
+      "A",
+      "B",
+      "E"
+    ]
+  },
+  {
+    "model": "llama3.1:8b",
+    "group": 3,
+    "majority": [
+      "F",
+      "J",
+      "A"
+    ],
+    "top3": [
+      "E",
+      "J",
+      "A"
+    ],
+    "pointwise_top3": [
+      "I",
+      "A",
+      "J"
+    ]
+  },
+  {
+    "model": "llama3.1:8b",
+    "group": 4,
+    "majority": [
+      "H",
+      "A",
+      "D"
+    ],
+    "top3": [],
+    "pointwise_top3": [
+      "H",
+      "J",
+      "D"
+    ]
+  },
+  {
+    "model": "llama3.1:8b",
+    "group": 5,
+    "majority": [
+      "B",
+      "J",
+      "A"
+    ],
+    "top3": [],
+    "pointwise_top3": [
+      "J",
+      "B",
+      "E"
+    ]
+  },
+  {
+    "model": "llama3.1:8b",
+    "group": 6,
+    "majority": [
+      "I",
+      "B",
+      "F"
+    ],
+    "top3": [
+      "B",
+      "H",
+      "I"
+    ],
+    "pointwise_top3": [
+      "B",
+      "I",
+      "D"
+    ]
+  },
+  {
+    "model": "llama3.1:8b",
+    "group": 7,
+    "majority": [
+      "A",
+      "D",
+      "I"
+    ],
+    "top3": [
+      "A",
+      "D",
+      "I"
+    ],
+    "pointwise_top3": [
+      "I",
+      "H",
+      "A"
+    ]
+  },
+  {
+    "model": "llama3.1:8b",
+    "group": 8,
+    "majority": [
+      "A",
+      "C",
+      "H"
+    ],
+    "top3": [
+      "A",
+      "B",
+      "F"
+    ],
+    "pointwise_top3": [
+      "A",
+      "C",
+      "J"
+    ]
+  },
+  {
+    "model": "llama3.1:8b",
+    "group": 9,
+    "majority": [
+      "C",
+      "G",
+      "J"
+    ],
+    "top3": [
+      "G",
+      "H",
+      "F"
+    ],
+    "pointwise_top3": [
+      "C",
+      "G",
+      "H"
+    ]
+  },
+  {
+    "model": "llama3.1:8b",
+    "group": 10,
+    "majority": [
+      "C",
+      "E",
+      "J"
+    ],
+    "top3": [
+      "E",
+      "F",
+      "C"
+    ],
+    "pointwise_top3": [
+      "C",
+      "J",
+      "H"
+    ]
+  },
+  {
+    "model": "gemma3:4b",
+    "group": 1,
+    "majority": [
+      "B",
+      "F",
+      "I"
+    ],
+    "top3": [
+      "B",
+      "F",
+      "I"
+    ],
+    "pointwise_top3": [
+      "F",
+      "G",
+      "B"
+    ]
+  },
+  {
+    "model": "gemma3:4b",
+    "group": 2,
+    "majority": [
+      "A",
+      "E",
+      "B"
+    ],
+    "top3": [
+      "B",
+      "A",
+      "E"
+    ],
+    "pointwise_top3": [
+      "B",
+      "A",
+      "C"
+    ]
+  },
+  {
+    "model": "gemma3:4b",
+    "group": 3,
+    "majority": [
+      "F",
+      "J",
+      "A"
+    ],
+    "top3": [
+      "A",
+      "I",
+      "E"
+    ],
+    "pointwise_top3": [
+      "A",
+      "J",
+      "E"
+    ]
+  },
+  {
+    "model": "gemma3:4b",
+    "group": 4,
+    "majority": [
+      "H",
+      "A",
+      "D"
+    ],
+    "top3": [],
+    "pointwise_top3": [
+      "H",
+      "A",
+      "F"
+    ]
+  },
+  {
+    "model": "gemma3:4b",
+    "group": 5,
+    "majority": [
+      "B",
+      "J",
+      "A"
+    ],
+    "top3": [],
+    "pointwise_top3": [
+      "B",
+      "J",
+      "E"
+    ]
+  },
+  {
+    "model": "gemma3:4b",
+    "group": 6,
+    "majority": [
+      "I",
+      "B",
+      "F"
+    ],
+    "top3": [],
+    "pointwise_top3": [
+      "B",
+      "D",
+      "A"
+    ]
+  },
+  {
+    "model": "gemma3:4b",
+    "group": 7,
+    "majority": [
+      "A",
+      "D",
+      "I"
+    ],
+    "top3": [
+      "D",
+      "I",
+      "A"
+    ],
+    "pointwise_top3": [
+      "I",
+      "A",
+      "D"
+    ]
+  },
+  {
+    "model": "gemma3:4b",
+    "group": 8,
+    "majority": [
+      "A",
+      "C",
+      "H"
+    ],
+    "top3": [],
+    "pointwise_top3": [
+      "C",
+      "F",
+      "B"
+    ]
+  },
+  {
+    "model": "gemma3:4b",
+    "group": 9,
+    "majority": [
+      "C",
+      "G",
+      "J"
+    ],
+    "top3": [
+      "G",
+      "A",
+      "F"
+    ],
+    "pointwise_top3": [
+      "G",
+      "C",
+      "B"
+    ]
+  },
+  {
+    "model": "gemma3:4b",
+    "group": 10,
+    "majority": [
+      "C",
+      "E",
+      "J"
+    ],
+    "top3": [],
+    "pointwise_top3": [
+      "J",
+      "C",
+      "E"
+    ]
+  },
+  {
+    "model": "mistral:7b",
+    "group": 1,
+    "majority": [
+      "B",
+      "F",
+      "I"
+    ],
+    "top3": [
+      "B",
+      "A",
+      "D"
+    ],
+    "pointwise_top3": [
+      "B",
+      "F",
+      "G"
+    ]
+  },
+  {
+    "model": "mistral:7b",
+    "group": 2,
+    "majority": [
+      "A",
+      "E",
+      "B"
+    ],
+    "top3": [
+      "A",
+      "B",
+      "D"
+    ],
+    "pointwise_top3": [
+      "B",
+      "E",
+      "H"
+    ]
+  },
+  {
+    "model": "mistral:7b",
+    "group": 3,
+    "majority": [
+      "F",
+      "J",
+      "A"
+    ],
+    "top3": [
+      "A",
+      "B",
+      "C"
+    ],
+    "pointwise_top3": [
+      "A",
+      "I",
+      "J"
+    ]
+  },
+  {
+    "model": "mistral:7b",
+    "group": 4,
+    "majority": [
+      "H",
+      "A",
+      "D"
+    ],
+    "top3": [
+      "A",
+      "D",
+      "H"
+    ],
+    "pointwise_top3": [
+      "F",
+      "A",
+      "H"
+    ]
+  },
+  {
+    "model": "mistral:7b",
+    "group": 5,
+    "majority": [
+      "B",
+      "J",
+      "A"
+    ],
+    "top3": [
+      "B",
+      "C",
+      "F"
+    ],
+    "pointwise_top3": [
+      "B",
+      "J",
+      "A"
+    ]
+  },
+  {
+    "model": "mistral:7b",
+    "group": 6,
+    "majority": [
+      "I",
+      "B",
+      "F"
+    ],
+    "top3": [
+      "A",
+      "B",
+      "I"
+    ],
+    "pointwise_top3": [
+      "A",
+      "B",
+      "D"
+    ]
+  },
+  {
+    "model": "mistral:7b",
+    "group": 7,
+    "majority": [
+      "A",
+      "D",
+      "I"
+    ],
+    "top3": [
+      "A",
+      "D",
+      "I"
+    ],
+    "pointwise_top3": [
+      "I",
+      "B",
+      "D"
+    ]
+  },
+  {
+    "model": "mistral:7b",
+    "group": 8,
+    "majority": [
+      "A",
+      "C",
+      "H"
+    ],
+    "top3": [
+      "B",
+      "C",
+      "F"
+    ],
+    "pointwise_top3": [
+      "B",
+      "C",
+      "F"
+    ]
+  },
+  {
+    "model": "mistral:7b",
+    "group": 9,
+    "majority": [
+      "C",
+      "G",
+      "J"
+    ],
+    "top3": [
+      "G",
+      "B",
+      "A"
+    ],
+    "pointwise_top3": [
+      "G",
+      "H",
+      "J"
+    ]
+  },
+  {
+    "model": "mistral:7b",
+    "group": 10,
+    "majority": [
+      "C",
+      "E",
+      "J"
+    ],
+    "top3": [
+      "E",
+      "B",
+      "C"
+    ],
+    "pointwise_top3": [
+      "C",
+      "E",
+      "J"
+    ]
+  }
+]

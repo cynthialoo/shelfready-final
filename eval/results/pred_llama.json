@@ -1,0 +1,1832 @@
+{
+ "model": "llama3.1:8b",
+ "split": "dev",
+ "seconds": 200.7,
+ "verdicts": {
+  "J001": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J002": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J003": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J004": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J005": {
+   "label": "subjective",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "subjective"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "subjective",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J006": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J007": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J008": {
+   "label": "unsupported",
+   "words": [
+    "iPhone SE"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "iPhone 8",
+      "iPhone SE"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J009": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J010": {
+   "label": "subjective",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "subjective"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "subjective",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J011": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J012": {
+   "label": "unverified",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "made in India"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J013": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J014": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J015": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J016": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J017": {
+   "label": "unverified",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "beautiful",
+      "durable"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J018": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J019": {
+   "label": "unsupported",
+   "words": [
+    "handcrafted"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "handcrafted"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J020": {
+   "label": "unsupported",
+   "words": [
+    "blue"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "blue"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J021": {
+   "label": "unsupported",
+   "words": [
+    "2.4 x 3.4 meters"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "2.4 x 3.4 meters"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J022": {
+   "label": "unsupported",
+   "words": [
+    "lifetime warranty"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "lifetime warranty"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J023": {
+   "label": "unsupported",
+   "words": [
+    "2.5 hours"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "2.5 hours"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J024": {
+   "label": "unsupported",
+   "words": [
+    "2.5 hours"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "2.5 hours"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J025": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J026": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J027": {
+   "label": "subjective",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "subjective"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "subjective",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J028": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J029": {
+   "label": "subjective",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "subjective"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "subjective",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J030": {
+   "label": "unsupported",
+   "words": [
+    "8 hours"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "8 hours"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J031": {
+   "label": "unsupported",
+   "words": [
+    "100% natural soy wax"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "100% natural soy wax"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J032": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J033": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J034": {
+   "label": "unsupported",
+   "words": [
+    "perfect cooking every time"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "perfect cooking every time"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J035": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J036": {
+   "label": "unsupported",
+   "words": [
+    "best results",
+    "performance",
+    "longevity"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "best results",
+      "performance",
+      "longevity"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J037": {
+   "label": "unsupported",
+   "words": [
+    "easy cleaning",
+    "must-have"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "perfect cooking every time",
+      "easy cleaning",
+      "must-have"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J038": {
+   "label": "supported",
+   "words": [],
+   "votes": {},
+   "skipped": true
+  },
+  "J039": {
+   "label": "subjective",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "subjective"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "subjective",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J040": {
+   "label": "unsupported",
+   "words": [
+    "500°F",
+    "induction cooktops"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "500°F",
+      "induction cooktops"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J041": {
+   "label": "unsupported",
+   "words": [
+    "25 cm",
+    "30 cm"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "25 cm",
+      "30 cm"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J042": {
+   "label": "unsupported",
+   "words": [
+    "eco-friendly",
+    "compact design"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "eco-friendly",
+      "durable",
+      "compact design"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J043": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J044": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J045": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J046": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J047": {
+   "label": "unsupported",
+   "words": [
+    "kitchens",
+    "bathrooms",
+    "practical and stylish addition",
+    "storage needs"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "kitchens",
+      "bathrooms",
+      "practical and stylish addition",
+      "storage needs"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J048": {
+   "label": "unsupported",
+   "words": [
+    "ample storage",
+    "clean and organized environment"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "ample storage",
+      "clean and organized environment"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J049": {
+   "label": "unsupported",
+   "words": [
+    "standard 7-gallon trash bags"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "standard 7-gallon trash bags"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J050": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J051": {
+   "label": "unsupported",
+   "words": [
+    "BPA-free",
+    "eco-friendly"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "BPA-free",
+      "eco-friendly"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J052": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J053": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J054": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J055": {
+   "label": "subjective",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "subjective"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "subjective",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J056": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J057": {
+   "label": "unsupported",
+   "words": [
+    "maintain the temperature",
+    "stays warm longer"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "maintain the temperature",
+      "stays warm longer"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J058": {
+   "label": "supported",
+   "words": [],
+   "votes": {},
+   "skipped": true
+  },
+  "J059": {
+   "label": "supported",
+   "words": [],
+   "votes": {},
+   "skipped": true
+  },
+  "J060": {
+   "label": "unsupported",
+   "words": [
+    "about 296 ml"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "about 296 ml"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J061": {
+   "label": "unsupported",
+   "words": [
+    "FDA-approved",
+    "certified compostable"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "FDA-approved",
+      "certified compostable"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J062": {
+   "label": "unsupported",
+   "words": [
+    "matching lids"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "matching lids"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K001": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K002": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K003": {
+   "label": "subjective",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "subjective"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "subjective",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K004": {
+   "label": "unsupported",
+   "words": [
+    "91 x 61 cm"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "91 x 61 cm"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K005": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K006": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K007": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K008": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K009": {
+   "label": "subjective",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "subjective"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "subjective",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K010": {
+   "label": "unsupported",
+   "words": [
+    "weather-resistant"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "weather-resistant"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K015": {
+   "label": "supported",
+   "words": [],
+   "votes": {},
+   "skipped": true
+  },
+  "K016": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K017": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K018": {
+   "label": "unsupported",
+   "words": [
+    "Free returns for 30 days",
+    "3-year warranty"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "Free returns for 30 days",
+      "3-year warranty"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K019": {
+   "label": "unsupported",
+   "words": [
+    "Genuine full-grain leather"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "Genuine full-grain leather"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K020": {
+   "label": "unsupported",
+   "words": [
+    "30 days"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "30 days",
+      "3-year warranty"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K021": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K022": {
+   "label": "subjective",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "subjective"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "subjective",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K023": {
+   "label": "unverified",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "8-gauge"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K024": {
+   "label": "unsupported",
+   "words": [
+    "made to order just for you"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "made to order just for you"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K030": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K031": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K032": {
+   "label": "unsupported",
+   "words": [
+    "years of fun with friends, family and pets"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "years of fun with friends, family and pets"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K033": {
+   "label": "unsupported",
+   "words": [
+    "less than 15 minutes"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "less than 15 minutes"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K034": {
+   "label": "unsupported",
+   "words": [
+    "43 x 81 x 38 inches"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "43 x 81 x 38 inches"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K035": {
+   "label": "supported",
+   "words": [],
+   "votes": {},
+   "skipped": true
+  },
+  "K036": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K037": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K038": {
+   "label": "unsupported",
+   "words": [
+    "water-resistant"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "water-resistant"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K039": {
+   "label": "unsupported",
+   "words": [
+    "46 cm"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "46 cm"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K040": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K045": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K046": {
+   "label": "supported",
+   "words": [],
+   "votes": {},
+   "skipped": true
+  },
+  "K047": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K048": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K049": {
+   "label": "unsupported",
+   "words": [
+    "distressed white-wash"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "distressed white-wash"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K055": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K056": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K057": {
+   "label": "unsupported",
+   "words": [
+    "down proof ticking"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "down proof ticking"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K058": {
+   "label": "subjective",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "subjective"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "subjective",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K059": {
+   "label": "unsupported",
+   "words": [
+    "machine-wash"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "machine-wash"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K060": {
+   "label": "unsupported",
+   "words": [
+    "21,000 cycles",
+    "10,000 cycles"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "21,000 cycles",
+      "10,000 cycles"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K061": {
+   "label": "unsupported",
+   "words": [
+    "225kg"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "225kg"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K062": {
+   "label": "unsupported",
+   "words": [
+    "harmful chemicals and toxins"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "harmful chemicals and toxins"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K063": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K064": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K085": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K086": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K087": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K088": {
+   "label": "unsupported",
+   "words": [
+    "Free returns for 30 days",
+    "1-year warranty"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "Free returns for 30 days",
+      "1-year warranty"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K089": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K090": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K091": {
+   "label": "unsupported",
+   "words": [
+    "1-year limited warranty"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "1-year limited warranty"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K092": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K093": {
+   "label": "unsupported",
+   "words": [
+    "100 sheets"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "100 sheets"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K094": {
+   "label": "unsupported",
+   "words": [
+    "acid-free",
+    "archiving"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "acid-free",
+      "archiving"
+     ]
+    }
+   },
+   "skipped": false
+  }
+ }
+}

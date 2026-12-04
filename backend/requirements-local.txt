@@ -1,0 +1,12 @@
+# Optional: real image models for local runs on your own machine (not needed for demo mode or Docker).
+# Install inside the same virtual environment as backend/requirements.txt:
+#   pip install -r backend/requirements.txt -r backend/requirements-local.txt
+# Apple Silicon: PyTorch uses the GPU through MPS (set DEVICE=mps). First use downloads model weights (~5-8 GB).
+torch>=2.3
+torchvision>=0.18
+diffusers>=0.30
+transformers>=4.44
+accelerate>=0.33
+safetensors>=0.4
+rembg[cpu]>=2.0.57          # product segmentation (U^2-Net); falls back to a colour flood fill without it
+easyocr>=1.7                # text on product/packaging for the fidelity check (or install pytesseract + tesseract)

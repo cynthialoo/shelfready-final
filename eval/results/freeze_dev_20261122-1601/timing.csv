@@ -1,0 +1,11 @@
+step,exit_code,seconds
+00_tests,0,6
+01_judge_dev,0,1
+02_judge_dev_with_rules,0,0
+03_copy,0,453
+03b_checker,0,203
+03c_retry,0,6
+04_homogeneity,0,17
+05_extraction,0,5
+06_shopper,0,10
+07_uniqueness,0,250

@@ -1,0 +1,13 @@
+step,exit_code,seconds
+00_tests,0,5
+01_judge_holdout,0,0
+02_judge_holdout_with_rules,0,0
+01_judge_category_holdout,0,0
+02_judge_category_holdout_with_rules,0,0
+03_copy,0,5798
+03b_checker,0,2085
+03c_retry,0,29
+04_homogeneity,0,380
+05_extraction,0,361
+06_shopper,0,5322
+07_uniqueness,0,4865

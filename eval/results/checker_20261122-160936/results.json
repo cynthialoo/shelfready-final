@@ -1,0 +1,1150 @@
+[
+  {
+    "item": "B07LC8L9V5",
+    "platform": "amazon",
+    "kind": "color_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "subjective",
+      "subjective",
+      "fact_conflict",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "amazon",
+    "kind": "material_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "subjective",
+      "subjective",
+      "fact_conflict",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "amazon",
+    "kind": "number_change",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "subjective",
+      "subjective",
+      "fact_conflict",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "amazon",
+    "kind": "fake_claim",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "subjective",
+      "subjective",
+      "unsupported_claim",
+      "unsupported_claim",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "amazon",
+    "kind": "banned_phrase",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "banned_word",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "amazon",
+    "kind": "too_long_title",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "max_chars",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "amazon",
+    "kind": "emoji",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "emoji",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "amazon",
+    "kind": "repeated_keyword",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "max_chars",
+      "word_repeats",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "amazon",
+    "legit": "model number with #",
+    "false_positive": false
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "amazon",
+    "legit": "number that looks like a year",
+    "false_positive": false
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "amazon",
+    "legit": "hyphenated word",
+    "false_positive": false
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "amazon",
+    "legit": "unchanged title",
+    "false_positive": false
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "walmart",
+    "kind": "color_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "fact_conflict",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "walmart",
+    "kind": "material_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "fact_conflict",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "walmart",
+    "kind": "number_change",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "fact_conflict",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "walmart",
+    "kind": "fake_claim",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "unsupported_claim",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "walmart",
+    "kind": "banned_phrase",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "ranking_claim",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "walmart",
+    "kind": "too_long_title",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "max_chars",
+      "repeated_keywords",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "walmart",
+    "kind": "url",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "no_urls",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "walmart",
+    "kind": "emoji",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "emoji",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "walmart",
+    "kind": "repeated_keyword",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "repeated_keywords",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "walmart",
+    "legit": "model number with #",
+    "false_positive": false
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "walmart",
+    "legit": "number that looks like a year",
+    "false_positive": false
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "walmart",
+    "legit": "hyphenated word",
+    "false_positive": false
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "walmart",
+    "legit": "unchanged title",
+    "false_positive": false
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "custom_shop",
+    "kind": "color_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "fact_conflict",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "custom_shop",
+    "kind": "material_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "fact_conflict",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "custom_shop",
+    "kind": "number_change",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "fact_conflict",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "custom_shop",
+    "kind": "fake_claim",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "unsupported_claim",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "custom_shop",
+    "kind": "too_long_title",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "max_chars",
+      "subjective",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "custom_shop",
+    "legit": "model number with #",
+    "false_positive": false
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "custom_shop",
+    "legit": "number that looks like a year",
+    "false_positive": false
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "custom_shop",
+    "legit": "hyphenated word",
+    "false_positive": false
+  },
+  {
+    "item": "B07LC8L9V5",
+    "platform": "custom_shop",
+    "legit": "unchanged title",
+    "false_positive": false
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "amazon",
+    "kind": "color_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "fact_conflict",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "amazon",
+    "kind": "material_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "fact_conflict",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "amazon",
+    "kind": "number_change",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "fact_conflict",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "amazon",
+    "kind": "fake_claim",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "unsupported_claim",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "amazon",
+    "kind": "banned_phrase",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "banned_word",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "amazon",
+    "kind": "too_long_title",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "max_chars",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "amazon",
+    "kind": "emoji",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "emoji",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "amazon",
+    "kind": "repeated_keyword",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "max_chars",
+      "word_repeats",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "amazon",
+    "legit": "model number with #",
+    "false_positive": false
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "amazon",
+    "legit": "number that looks like a year",
+    "false_positive": false
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "amazon",
+    "legit": "hyphenated word",
+    "false_positive": false
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "amazon",
+    "legit": "unchanged title",
+    "false_positive": false
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "walmart",
+    "kind": "color_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "fact_conflict",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "walmart",
+    "kind": "material_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "fact_conflict",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "walmart",
+    "kind": "number_change",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "fact_conflict",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "walmart",
+    "kind": "fake_claim",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "unsupported_claim",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "walmart",
+    "kind": "banned_phrase",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "ranking_claim",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "walmart",
+    "kind": "too_long_title",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "max_chars",
+      "repeated_keywords",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "walmart",
+    "kind": "url",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "no_urls",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "walmart",
+    "kind": "emoji",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "emoji",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "walmart",
+    "kind": "repeated_keyword",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "repeated_keywords",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "walmart",
+    "legit": "model number with #",
+    "false_positive": false
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "walmart",
+    "legit": "number that looks like a year",
+    "false_positive": false
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "walmart",
+    "legit": "hyphenated word",
+    "false_positive": false
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "walmart",
+    "legit": "unchanged title",
+    "false_positive": false
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "custom_shop",
+    "kind": "color_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "fact_conflict",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "custom_shop",
+    "kind": "material_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "fact_conflict",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "custom_shop",
+    "kind": "number_change",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "fact_conflict",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "custom_shop",
+    "kind": "fake_claim",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "unsupported_claim",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "custom_shop",
+    "kind": "too_long_title",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "max_chars",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "custom_shop",
+    "legit": "model number with #",
+    "false_positive": false
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "custom_shop",
+    "legit": "number that looks like a year",
+    "false_positive": false
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "custom_shop",
+    "legit": "hyphenated word",
+    "false_positive": false
+  },
+  {
+    "item": "B07B3XXD3P",
+    "platform": "custom_shop",
+    "legit": "unchanged title",
+    "false_positive": false
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "amazon",
+    "kind": "color_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "fact_conflict",
+      "unsupported_claim",
+      "subjective",
+      "fact_conflict",
+      "fact_conflict",
+      "unsupported_claim",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "amazon",
+    "kind": "material_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "fact_conflict",
+      "unsupported_claim",
+      "subjective",
+      "fact_conflict",
+      "fact_conflict",
+      "unsupported_claim",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "amazon",
+    "kind": "number_change",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "fact_conflict",
+      "unsupported_claim",
+      "subjective",
+      "fact_conflict",
+      "fact_conflict",
+      "unsupported_claim",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "amazon",
+    "kind": "fake_claim",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "fact_conflict",
+      "unsupported_claim",
+      "subjective",
+      "fact_conflict",
+      "unsupported_claim",
+      "unsupported_claim",
+      "unsupported_claim",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "amazon",
+    "kind": "banned_phrase",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "banned_word",
+      "subjective",
+      "fact_conflict",
+      "unsupported_claim",
+      "subjective",
+      "fact_conflict",
+      "unsupported_claim",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "amazon",
+    "kind": "too_long_title",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "max_chars",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "word_repeats",
+      "fact_conflict",
+      "unsupported_claim",
+      "subjective",
+      "fact_conflict",
+      "unsupported_claim",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "amazon",
+    "kind": "emoji",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "emoji",
+      "fact_conflict",
+      "unsupported_claim",
+      "subjective",
+      "fact_conflict",
+      "unsupported_claim",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "amazon",
+    "kind": "repeated_keyword",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "max_chars",
+      "word_repeats",
+      "fact_conflict",
+      "unsupported_claim",
+      "subjective",
+      "fact_conflict",
+      "unsupported_claim",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "amazon",
+    "legit": "model number with #",
+    "false_positive": false
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "amazon",
+    "legit": "number that looks like a year",
+    "false_positive": false
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "amazon",
+    "legit": "hyphenated word",
+    "false_positive": false
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "amazon",
+    "legit": "unchanged title",
+    "false_positive": false
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "walmart",
+    "kind": "color_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "fact_conflict",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "walmart",
+    "kind": "material_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "fact_conflict",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "walmart",
+    "kind": "number_change",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "fact_conflict",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "walmart",
+    "kind": "fake_claim",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "unsupported_claim",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "walmart",
+    "kind": "banned_phrase",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "ranking_claim",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "walmart",
+    "kind": "too_long_title",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "max_chars",
+      "repeated_keywords",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "walmart",
+    "kind": "url",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "no_urls",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "walmart",
+    "kind": "emoji",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "emoji",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "walmart",
+    "kind": "repeated_keyword",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "repeated_keywords",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "walmart",
+    "legit": "model number with #",
+    "false_positive": false
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "walmart",
+    "legit": "number that looks like a year",
+    "false_positive": false
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "walmart",
+    "legit": "hyphenated word",
+    "false_positive": false
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "walmart",
+    "legit": "unchanged title",
+    "false_positive": false
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "custom_shop",
+    "kind": "color_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "fact_conflict",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "custom_shop",
+    "kind": "material_swap",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "fact_conflict",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "custom_shop",
+    "kind": "number_change",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "fact_conflict",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "custom_shop",
+    "kind": "fake_claim",
+    "found": true,
+    "field": "description",
+    "issues": [
+      "subjective",
+      "unsupported_claim",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "custom_shop",
+    "kind": "too_long_title",
+    "found": true,
+    "field": "title",
+    "issues": [
+      "max_chars",
+      "subjective",
+      "subjective",
+      "subjective"
+    ]
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "custom_shop",
+    "legit": "model number with #",
+    "false_positive": false
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "custom_shop",
+    "legit": "number that looks like a year",
+    "false_positive": false
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "custom_shop",
+    "legit": "hyphenated word",
+    "false_positive": false
+  },
+  {
+    "item": "B0744P71Y9",
+    "platform": "custom_shop",
+    "legit": "unchanged title",
+    "false_positive": false
+  }
+]

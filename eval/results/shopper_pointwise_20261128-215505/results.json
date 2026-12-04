@@ -1,0 +1,6335 @@
+[
+  {
+    "item": "B07LC8L9V5",
+    "leaf": "Beds",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.9444,
+          "p_top3": 1.0,
+          "score": 7.4443,
+          "per_model": {
+            "llama3.1:8b": 0.8889,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.9074,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.9629,
+          "p_top3": 1.0,
+          "score": 8.2223,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.9629,
+          "retest_p_top3": 1.0
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.9074,
+          "p_top3": 1.0,
+          "score": 7.0,
+          "per_model": {
+            "llama3.1:8b": 0.8889,
+            "gemma3:4b": 0.8889,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.9074,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.9074,
+          "p_top3": 1.0,
+          "score": 7.111,
+          "per_model": {
+            "llama3.1:8b": 0.8889,
+            "gemma3:4b": 0.8889,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.8704,
+          "retest_p_top3": 1.0
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.8704,
+          "p_top3": 1.0,
+          "score": 6.111,
+          "per_model": {
+            "llama3.1:8b": 0.8889,
+            "gemma3:4b": 0.8889,
+            "mistral:7b": 0.8333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.8519,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.9629,
+          "p_top3": 1.0,
+          "score": 8.0,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.963,
+          "retest_p_top3": 1.0
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.9074,
+          "p_top3": 1.0,
+          "score": 6.3333,
+          "per_model": {
+            "llama3.1:8b": 0.8889,
+            "gemma3:4b": 0.8889,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.8889,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.9629,
+          "p_top3": 1.0,
+          "score": 7.7777,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.9629,
+          "retest_p_top3": 1.0
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.9444,
+          "p_top3": 1.0,
+          "score": 7.4443,
+          "per_model": {
+            "llama3.1:8b": 0.8889,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.9074,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.9629,
+          "p_top3": 1.0,
+          "score": 8.2223,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.9629,
+          "retest_p_top3": 1.0
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.2
+        },
+        "700": {
+          "percentile": 0.9074,
+          "p_top3": 1.0,
+          "score": 6.889,
+          "per_model": {
+            "llama3.1:8b": 0.8889,
+            "gemma3:4b": 0.8889,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.8889,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.8889,
+          "p_top3": 0.8333,
+          "score": 7.889,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.7222
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.9259,
+          "retest_p_top3": 1.0
+        }
+      }
+    },
+    "seconds": 0
+  },
+  {
+    "item": "B07B3XXD3P",
+    "leaf": "Bedroom Armoires",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.7654,
+          "p_top3": 0.7333,
+          "score": 7.5927,
+          "per_model": {
+            "llama3.1:8b": 0.6667,
+            "gemma3:4b": 0.963,
+            "mistral:7b": 0.6667
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.522,
+            "gemma3:4b": 0.389,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.8333,
+          "retest_p_top3": 0.75
+        },
+        "full": {
+          "percentile": 0.8148,
+          "p_top3": 0.6611,
+          "score": 8.1852,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.7222
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.533,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.511
+          },
+          "errors": [],
+          "retest_percentile": 0.8457,
+          "retest_p_top3": 0.7698
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.6358,
+          "p_top3": 0.5,
+          "score": 7.2223,
+          "per_model": {
+            "llama3.1:8b": 0.3704,
+            "gemma3:4b": 0.9074,
+            "mistral:7b": 0.6296
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.422,
+            "mistral:7b": 0.422
+          },
+          "errors": [],
+          "retest_percentile": 0.6049,
+          "retest_p_top3": 0.463
+        },
+        "full": {
+          "percentile": 0.7963,
+          "p_top3": 0.6611,
+          "score": 8.1111,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.6667
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.533,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.5
+          },
+          "errors": [],
+          "retest_percentile": 0.8086,
+          "retest_p_top3": 0.7143
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.6975,
+          "p_top3": 0.6333,
+          "score": 6.7407,
+          "per_model": {
+            "llama3.1:8b": 0.6667,
+            "gemma3:4b": 0.8333,
+            "mistral:7b": 0.5926
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.522,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.6975,
+          "retest_p_top3": 0.6482
+        },
+        "full": {
+          "percentile": 0.7284,
+          "p_top3": 0.6611,
+          "score": 7.3703,
+          "per_model": {
+            "llama3.1:8b": 0.7037,
+            "gemma3:4b": 0.9259,
+            "mistral:7b": 0.5556
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.522,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.5
+          },
+          "errors": [],
+          "retest_percentile": 0.7407,
+          "retest_p_top3": 0.6667
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.7161,
+          "p_top3": 0.7333,
+          "score": 7.2593,
+          "per_model": {
+            "llama3.1:8b": 0.6296,
+            "gemma3:4b": 0.963,
+            "mistral:7b": 0.5556
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.522,
+            "gemma3:4b": 0.389,
+            "mistral:7b": 0.422
+          },
+          "errors": [],
+          "retest_percentile": 0.7346,
+          "retest_p_top3": 0.6944
+        },
+        "full": {
+          "percentile": 0.7716,
+          "p_top3": 0.6889,
+          "score": 7.6296,
+          "per_model": {
+            "llama3.1:8b": 0.6296,
+            "gemma3:4b": 0.963,
+            "mistral:7b": 0.7222
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.511,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.522
+          },
+          "errors": [],
+          "retest_percentile": 0.8025,
+          "retest_p_top3": 0.7222
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.7654,
+          "p_top3": 0.7333,
+          "score": 7.5927,
+          "per_model": {
+            "llama3.1:8b": 0.6667,
+            "gemma3:4b": 0.963,
+            "mistral:7b": 0.6667
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.522,
+            "gemma3:4b": 0.389,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.8333,
+          "retest_p_top3": 0.75
+        },
+        "full": {
+          "percentile": 0.8148,
+          "p_top3": 0.6611,
+          "score": 8.1852,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.7222
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.533,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.511
+          },
+          "errors": [],
+          "retest_percentile": 0.8457,
+          "retest_p_top3": 0.7698
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.8272,
+          "p_top3": 0.7778,
+          "score": 7.7038,
+          "per_model": {
+            "llama3.1:8b": 0.8519,
+            "gemma3:4b": 0.963,
+            "mistral:7b": 0.6667
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.533,
+            "gemma3:4b": 0.389,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.8827,
+          "retest_p_top3": 0.8611
+        },
+        "full": {
+          "percentile": 0.8333,
+          "p_top3": 0.7278,
+          "score": 8.2592,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 0.963,
+            "mistral:7b": 0.8148
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.544,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.533
+          },
+          "errors": [],
+          "retest_percentile": 0.8148,
+          "retest_p_top3": 0.7222
+        }
+      }
+    },
+    "seconds": 1118
+  },
+  {
+    "item": "B0744P71Y9",
+    "leaf": "Tea Lights",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "product_name",
+            "color",
+            "material",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.1667,
+          "p_top3": 0.0,
+          "score": 2.6667,
+          "per_model": {
+            "llama3.1:8b": 0.0,
+            "gemma3:4b": 0.2222,
+            "mistral:7b": 0.2778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.467
+          },
+          "errors": [],
+          "retest_percentile": 0.1852,
+          "retest_p_top3": 0.0
+        },
+        "full": {
+          "percentile": 0.1667,
+          "p_top3": 0.0,
+          "score": 2.6667,
+          "per_model": {
+            "llama3.1:8b": 0.0,
+            "gemma3:4b": 0.2222,
+            "mistral:7b": 0.2778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.333,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.2037,
+          "retest_p_top3": 0.0
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "product_name",
+            "color",
+            "material",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.2407,
+          "p_top3": 0.0,
+          "score": 2.6667,
+          "per_model": {
+            "llama3.1:8b": 0.4444,
+            "gemma3:4b": 0.0,
+            "mistral:7b": 0.2778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.467
+          },
+          "errors": [],
+          "retest_percentile": 0.0741,
+          "retest_p_top3": 0.0
+        },
+        "full": {
+          "percentile": 0.2037,
+          "p_top3": 0.0,
+          "score": 2.6667,
+          "per_model": {
+            "llama3.1:8b": 0.3333,
+            "gemma3:4b": 0.0,
+            "mistral:7b": 0.2778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.267,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.0926,
+          "retest_p_top3": 0.0
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "product_name",
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 1.0
+        },
+        "700": {
+          "percentile": 0.1667,
+          "p_top3": 0.0,
+          "score": 3.0,
+          "per_model": {
+            "llama3.1:8b": 0.0,
+            "gemma3:4b": 0.2222,
+            "mistral:7b": 0.2778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.467
+          },
+          "errors": [],
+          "retest_percentile": 0.1852,
+          "retest_p_top3": 0.0
+        },
+        "full": {
+          "percentile": 0.3518,
+          "p_top3": 0.0,
+          "score": 4.0,
+          "per_model": {
+            "llama3.1:8b": 0.3333,
+            "gemma3:4b": 0.4444,
+            "mistral:7b": 0.2778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.367,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.2222,
+          "retest_p_top3": 0.0
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "product_name",
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 1.0
+        },
+        "700": {
+          "percentile": 0.2222,
+          "p_top3": 0.0,
+          "score": 2.3333,
+          "per_model": {
+            "llama3.1:8b": 0.6667,
+            "gemma3:4b": 0.0,
+            "mistral:7b": 0.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.0926,
+          "retest_p_top3": 0.0
+        },
+        "full": {
+          "percentile": 0.1111,
+          "p_top3": 0.0,
+          "score": 2.0,
+          "per_model": {
+            "llama3.1:8b": 0.3333,
+            "gemma3:4b": 0.0,
+            "mistral:7b": 0.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.267,
+            "mistral:7b": 0.333
+          },
+          "errors": [],
+          "retest_percentile": 0.0556,
+          "retest_p_top3": 0.0
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "product_name",
+            "color",
+            "material",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.2222,
+          "p_top3": 0.0,
+          "score": 3.0,
+          "per_model": {
+            "llama3.1:8b": 0.4444,
+            "gemma3:4b": 0.2222,
+            "mistral:7b": 0.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.0926,
+          "retest_p_top3": 0.0
+        },
+        "full": {
+          "percentile": 0.2592,
+          "p_top3": 0.0,
+          "score": 3.3333,
+          "per_model": {
+            "llama3.1:8b": 0.3333,
+            "gemma3:4b": 0.4444,
+            "mistral:7b": 0.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.367,
+            "mistral:7b": 0.333
+          },
+          "errors": [],
+          "retest_percentile": 0.1667,
+          "retest_p_top3": 0.0
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "product_name",
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.3889,
+          "p_top3": 0.0,
+          "score": 4.0,
+          "per_model": {
+            "llama3.1:8b": 0.6667,
+            "gemma3:4b": 0.2222,
+            "mistral:7b": 0.2778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.467
+          },
+          "errors": [],
+          "retest_percentile": 0.3704,
+          "retest_p_top3": 0.0
+        },
+        "full": {
+          "percentile": 0.4259,
+          "p_top3": 0.0,
+          "score": 4.6667,
+          "per_model": {
+            "llama3.1:8b": 0.5556,
+            "gemma3:4b": 0.4444,
+            "mistral:7b": 0.2778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.367,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.3889,
+          "retest_p_top3": 0.0
+        }
+      }
+    },
+    "seconds": 335
+  },
+  {
+    "item": "B084T7TZDG",
+    "leaf": "Chairs",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.9259,
+          "p_top3": 1.0,
+          "score": 7.8887,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.9259,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.9629,
+          "p_top3": 1.0,
+          "score": 8.111,
+          "per_model": {
+            "llama3.1:8b": 0.9444,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.963,
+          "retest_p_top3": 1.0
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.9444,
+          "p_top3": 1.0,
+          "score": 7.5557,
+          "per_model": {
+            "llama3.1:8b": 0.8889,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.963,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.9074,
+          "p_top3": 1.0,
+          "score": 8.2223,
+          "per_model": {
+            "llama3.1:8b": 0.7778,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.9815,
+          "retest_p_top3": 1.0
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.9815,
+          "p_top3": 1.0,
+          "score": 7.7777,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.963,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.9629,
+          "p_top3": 1.0,
+          "score": 8.4443,
+          "per_model": {
+            "llama3.1:8b": 0.9444,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.9444,
+          "retest_p_top3": 1.0
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.9444,
+          "p_top3": 1.0,
+          "score": 7.889,
+          "per_model": {
+            "llama3.1:8b": 0.8889,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.963,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.9629,
+          "p_top3": 1.0,
+          "score": 8.4443,
+          "per_model": {
+            "llama3.1:8b": 0.9444,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.9444,
+          "retest_p_top3": 1.0
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.9259,
+          "p_top3": 1.0,
+          "score": 7.8887,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.9259,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.9629,
+          "p_top3": 1.0,
+          "score": 8.111,
+          "per_model": {
+            "llama3.1:8b": 0.9444,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.963,
+          "retest_p_top3": 1.0
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.8333,
+          "p_top3": 0.8333,
+          "score": 6.889,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.9074,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.8148,
+          "p_top3": 0.6667,
+          "score": 7.3333,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.7222
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.3
+          },
+          "errors": [],
+          "retest_percentile": 0.8518,
+          "retest_p_top3": 0.8333
+        }
+      }
+    },
+    "seconds": 372
+  },
+  {
+    "item": "B08F2G7JMZ",
+    "leaf": "Chairs",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.7037,
+          "p_top3": 0.5833,
+          "score": 5.1113,
+          "per_model": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.8333,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.167,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.467
+          },
+          "errors": [],
+          "retest_percentile": 0.7037,
+          "retest_p_top3": 0.5833
+        },
+        "full": {
+          "percentile": 0.6111,
+          "p_top3": 0.1333,
+          "score": 5.0,
+          "per_model": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.6667,
+            "mistral:7b": 0.6667
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.567,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.6482,
+          "retest_p_top3": 0.1667
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.463,
+          "p_top3": 0.0,
+          "score": 4.2223,
+          "per_model": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.6111,
+            "mistral:7b": 0.2778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.167,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.567
+          },
+          "errors": [],
+          "retest_percentile": 0.537,
+          "retest_p_top3": 0.0
+        },
+        "full": {
+          "percentile": 0.5556,
+          "p_top3": 0.1333,
+          "score": 4.5553,
+          "per_model": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.6667,
+            "mistral:7b": 0.5
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.567,
+            "mistral:7b": 0.467
+          },
+          "errors": [],
+          "retest_percentile": 0.6482,
+          "retest_p_top3": 0.1667
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.6111,
+          "p_top3": 0.1667,
+          "score": 4.6667,
+          "per_model": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.6111,
+            "mistral:7b": 0.7222
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.167,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.467
+          },
+          "errors": [],
+          "retest_percentile": 0.5741,
+          "retest_p_top3": 0.0
+        },
+        "full": {
+          "percentile": 0.5926,
+          "p_top3": 0.1333,
+          "score": 4.6667,
+          "per_model": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.6667,
+            "mistral:7b": 0.6111
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.567,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.6482,
+          "retest_p_top3": 0.1667
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.5555,
+          "p_top3": 0.25,
+          "score": 4.1113,
+          "per_model": {
+            "llama3.1:8b": 0.2222,
+            "gemma3:4b": 0.8333,
+            "mistral:7b": 0.6111
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.167,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.5
+          },
+          "errors": [],
+          "retest_percentile": 0.6296,
+          "retest_p_top3": 0.25
+        },
+        "full": {
+          "percentile": 0.6111,
+          "p_top3": 0.1333,
+          "score": 4.778,
+          "per_model": {
+            "llama3.1:8b": 0.5556,
+            "gemma3:4b": 0.6667,
+            "mistral:7b": 0.6111
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.567,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.6482,
+          "retest_p_top3": 0.1667
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.7037,
+          "p_top3": 0.5833,
+          "score": 5.1113,
+          "per_model": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.8333,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.167,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.467
+          },
+          "errors": [],
+          "retest_percentile": 0.7037,
+          "retest_p_top3": 0.5833
+        },
+        "full": {
+          "percentile": 0.6111,
+          "p_top3": 0.1333,
+          "score": 5.0,
+          "per_model": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.6667,
+            "mistral:7b": 0.6667
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.567,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.6482,
+          "retest_p_top3": 0.1667
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.8333,
+          "p_top3": 0.6667,
+          "score": 7.2223,
+          "per_model": {
+            "llama3.1:8b": 0.8889,
+            "gemma3:4b": 0.6111,
+            "mistral:7b": 1.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.467
+          },
+          "errors": [],
+          "retest_percentile": 0.8518,
+          "retest_p_top3": 0.6667
+        },
+        "full": {
+          "percentile": 0.8519,
+          "p_top3": 0.8,
+          "score": 7.5557,
+          "per_model": {
+            "llama3.1:8b": 0.8889,
+            "gemma3:4b": 0.6667,
+            "mistral:7b": 1.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.567,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.9074,
+          "retest_p_top3": 0.8333
+        }
+      }
+    },
+    "seconds": 243
+  },
+  {
+    "item": "B07B4MD55M",
+    "leaf": "Recliners",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "dimensions",
+            "weight"
+          ],
+          "facts": 3,
+          "share": 0.667
+        },
+        "700": {
+          "percentile": 0.9444,
+          "p_top3": 1.0,
+          "score": 7.3333,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.8889
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.533,
+            "mistral:7b": 0.533
+          },
+          "errors": [],
+          "retest_percentile": 0.9444,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.9815,
+          "p_top3": 1.0,
+          "score": 7.6667,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 1.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.5
+          },
+          "errors": [],
+          "retest_percentile": 0.9444,
+          "retest_p_top3": 1.0
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "dimensions",
+            "weight"
+          ],
+          "facts": 3,
+          "share": 0.667
+        },
+        "700": {
+          "percentile": 0.963,
+          "p_top3": 1.0,
+          "score": 7.4443,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8889
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.533,
+            "mistral:7b": 0.533
+          },
+          "errors": [],
+          "retest_percentile": 0.9444,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 1.0,
+          "p_top3": 1.0,
+          "score": 7.6667,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 1.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.5
+          },
+          "errors": [],
+          "retest_percentile": 0.9629,
+          "retest_p_top3": 1.0
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "dimensions",
+            "weight"
+          ],
+          "facts": 3,
+          "share": 0.667
+        },
+        "700": {
+          "percentile": 0.9815,
+          "p_top3": 1.0,
+          "score": 8.0,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.533,
+            "mistral:7b": 0.533
+          },
+          "errors": [],
+          "retest_percentile": 0.963,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 1.0,
+          "p_top3": 1.0,
+          "score": 8.0,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 1.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.5
+          },
+          "errors": [],
+          "retest_percentile": 0.963,
+          "retest_p_top3": 1.0
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "dimensions",
+            "weight"
+          ],
+          "facts": 3,
+          "share": 0.667
+        },
+        "700": {
+          "percentile": 0.9629,
+          "p_top3": 1.0,
+          "score": 7.6667,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.533,
+            "mistral:7b": 0.533
+          },
+          "errors": [],
+          "retest_percentile": 0.9629,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 1.0,
+          "p_top3": 1.0,
+          "score": 7.7777,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 1.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.5
+          },
+          "errors": [],
+          "retest_percentile": 0.963,
+          "retest_p_top3": 1.0
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "dimensions",
+            "weight"
+          ],
+          "facts": 3,
+          "share": 0.667
+        },
+        "700": {
+          "percentile": 0.9444,
+          "p_top3": 1.0,
+          "score": 7.3333,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.8889
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.533,
+            "mistral:7b": 0.533
+          },
+          "errors": [],
+          "retest_percentile": 0.9444,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.9815,
+          "p_top3": 1.0,
+          "score": 7.6667,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 1.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.5
+          },
+          "errors": [],
+          "retest_percentile": 0.9444,
+          "retest_p_top3": 1.0
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "dimensions",
+            "weight"
+          ],
+          "facts": 3,
+          "share": 0.667
+        },
+        "700": {
+          "percentile": 0.9444,
+          "p_top3": 1.0,
+          "score": 7.5557,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.8889
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.533,
+            "mistral:7b": 0.533
+          },
+          "errors": [],
+          "retest_percentile": 0.9629,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 1.0,
+          "p_top3": 1.0,
+          "score": 7.7777,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 1.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.5
+          },
+          "errors": [],
+          "retest_percentile": 1.0,
+          "retest_p_top3": 1.0
+        }
+      }
+    },
+    "seconds": 332
+  },
+  {
+    "item": "B073P648NH",
+    "leaf": "Wall Art",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.7654,
+          "p_top3": 0.6222,
+          "score": 6.6297,
+          "per_model": {
+            "llama3.1:8b": 0.8148,
+            "gemma3:4b": 0.7407,
+            "mistral:7b": 0.7407
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.289,
+            "gemma3:4b": 0.356,
+            "mistral:7b": 0.244
+          },
+          "errors": [],
+          "retest_percentile": 0.8025,
+          "retest_p_top3": 0.6944
+        },
+        "full": {
+          "percentile": 0.7407,
+          "p_top3": 0.6402,
+          "score": 6.8148,
+          "per_model": {
+            "llama3.1:8b": 0.8518,
+            "gemma3:4b": 0.6481,
+            "mistral:7b": 0.7222
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.311,
+            "mistral:7b": 0.311
+          },
+          "errors": [],
+          "retest_percentile": 0.7346,
+          "retest_p_top3": 0.537
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.8457,
+          "p_top3": 0.6963,
+          "score": 6.926,
+          "per_model": {
+            "llama3.1:8b": 0.7593,
+            "gemma3:4b": 0.9259,
+            "mistral:7b": 0.8519
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.289,
+            "gemma3:4b": 0.322,
+            "mistral:7b": 0.233
+          },
+          "errors": [],
+          "retest_percentile": 0.8642,
+          "retest_p_top3": 0.8611
+        },
+        "full": {
+          "percentile": 0.7346,
+          "p_top3": 0.4921,
+          "score": 7.0,
+          "per_model": {
+            "llama3.1:8b": 0.6296,
+            "gemma3:4b": 0.8148,
+            "mistral:7b": 0.7593
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.278,
+            "mistral:7b": 0.311
+          },
+          "errors": [],
+          "retest_percentile": 0.7407,
+          "retest_p_top3": 0.537
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.7778,
+          "p_top3": 0.5852,
+          "score": 6.6298,
+          "per_model": {
+            "llama3.1:8b": 0.8148,
+            "gemma3:4b": 0.7037,
+            "mistral:7b": 0.8148
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.278,
+            "gemma3:4b": 0.356,
+            "mistral:7b": 0.222
+          },
+          "errors": [],
+          "retest_percentile": 0.7778,
+          "retest_p_top3": 0.6389
+        },
+        "full": {
+          "percentile": 0.6605,
+          "p_top3": 0.381,
+          "score": 6.5556,
+          "per_model": {
+            "llama3.1:8b": 0.6667,
+            "gemma3:4b": 0.6111,
+            "mistral:7b": 0.7037
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.222,
+            "gemma3:4b": 0.311,
+            "mistral:7b": 0.289
+          },
+          "errors": [],
+          "retest_percentile": 0.6852,
+          "retest_p_top3": 0.3889
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.7778,
+          "p_top3": 0.6037,
+          "score": 6.6667,
+          "per_model": {
+            "llama3.1:8b": 0.8333,
+            "gemma3:4b": 0.7037,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.289,
+            "gemma3:4b": 0.356,
+            "mistral:7b": 0.222
+          },
+          "errors": [],
+          "retest_percentile": 0.7901,
+          "retest_p_top3": 0.6389
+        },
+        "full": {
+          "percentile": 0.8025,
+          "p_top3": 0.6402,
+          "score": 7.1852,
+          "per_model": {
+            "llama3.1:8b": 0.8704,
+            "gemma3:4b": 0.7778,
+            "mistral:7b": 0.7593
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.3,
+            "mistral:7b": 0.311
+          },
+          "errors": [],
+          "retest_percentile": 0.8025,
+          "retest_p_top3": 0.5926
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.7654,
+          "p_top3": 0.6222,
+          "score": 6.6297,
+          "per_model": {
+            "llama3.1:8b": 0.8148,
+            "gemma3:4b": 0.7407,
+            "mistral:7b": 0.7407
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.289,
+            "gemma3:4b": 0.356,
+            "mistral:7b": 0.244
+          },
+          "errors": [],
+          "retest_percentile": 0.8025,
+          "retest_p_top3": 0.6944
+        },
+        "full": {
+          "percentile": 0.7407,
+          "p_top3": 0.6402,
+          "score": 6.8148,
+          "per_model": {
+            "llama3.1:8b": 0.8518,
+            "gemma3:4b": 0.6481,
+            "mistral:7b": 0.7222
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.311,
+            "mistral:7b": 0.311
+          },
+          "errors": [],
+          "retest_percentile": 0.7346,
+          "retest_p_top3": 0.537
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.2
+        },
+        "700": {
+          "percentile": 0.7901,
+          "p_top3": 0.6222,
+          "score": 6.5927,
+          "per_model": {
+            "llama3.1:8b": 0.8333,
+            "gemma3:4b": 0.7407,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.289,
+            "gemma3:4b": 0.356,
+            "mistral:7b": 0.222
+          },
+          "errors": [],
+          "retest_percentile": 0.8086,
+          "retest_p_top3": 0.6944
+        },
+        "full": {
+          "percentile": 0.7407,
+          "p_top3": 0.6032,
+          "score": 6.6668,
+          "per_model": {
+            "llama3.1:8b": 0.7778,
+            "gemma3:4b": 0.7222,
+            "mistral:7b": 0.7222
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.189,
+            "gemma3:4b": 0.311,
+            "mistral:7b": 0.311
+          },
+          "errors": [],
+          "retest_percentile": 0.7346,
+          "retest_p_top3": 0.6111
+        }
+      }
+    },
+    "seconds": 1020
+  },
+  {
+    "item": "B07SX8KYL3",
+    "leaf": "Flat Sheets",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 1.0,
+          "p_top3": 1.0,
+          "score": 9.111,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 1.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.567,
+            "gemma3:4b": 0.433,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.963,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.8889,
+          "p_top3": 0.8333,
+          "score": 8.7777,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 1.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.633,
+            "gemma3:4b": 0.6,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.9074,
+          "retest_p_top3": 0.9167
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.8518,
+          "p_top3": 0.8333,
+          "score": 8.3333,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.8889
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.667,
+            "gemma3:4b": 0.433,
+            "mistral:7b": 0.3
+          },
+          "errors": [],
+          "retest_percentile": 0.9259,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.8148,
+          "p_top3": 0.75,
+          "score": 8.5557,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 0.8889,
+            "mistral:7b": 0.8333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.633,
+            "gemma3:4b": 0.6,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.9074,
+          "retest_p_top3": 0.9167
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.9444,
+          "p_top3": 1.0,
+          "score": 8.7777,
+          "per_model": {
+            "llama3.1:8b": 0.9444,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8889
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.633,
+            "gemma3:4b": 0.433,
+            "mistral:7b": 0.3
+          },
+          "errors": [],
+          "retest_percentile": 0.9444,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.8148,
+          "p_top3": 0.75,
+          "score": 8.5557,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 0.8889,
+            "mistral:7b": 0.8333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.633,
+            "gemma3:4b": 0.6,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.9074,
+          "retest_p_top3": 0.9167
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.8889,
+          "p_top3": 0.8333,
+          "score": 8.4443,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 1.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.667,
+            "gemma3:4b": 0.433,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.9259,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.8704,
+          "p_top3": 0.8333,
+          "score": 8.5553,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 0.8889,
+            "mistral:7b": 1.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.633,
+            "gemma3:4b": 0.6,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.8148,
+          "retest_p_top3": 0.8056
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 1.0,
+          "p_top3": 1.0,
+          "score": 9.111,
+          "per_model": {
+            "llama3.1:8b": 1.0,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 1.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.567,
+            "gemma3:4b": 0.433,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.963,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.8889,
+          "p_top3": 0.8333,
+          "score": 8.7777,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 1.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.633,
+            "gemma3:4b": 0.6,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.9074,
+          "retest_p_top3": 0.9167
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "color"
+          ],
+          "facts": 5,
+          "share": 0.2
+        },
+        "700": {
+          "percentile": 0.8704,
+          "p_top3": 0.8333,
+          "score": 8.5557,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8889
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.667,
+            "gemma3:4b": 0.433,
+            "mistral:7b": 0.3
+          },
+          "errors": [],
+          "retest_percentile": 0.9074,
+          "retest_p_top3": 1.0
+        },
+        "full": {
+          "percentile": 0.8889,
+          "p_top3": 0.8333,
+          "score": 8.7777,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 1.0
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.633,
+            "gemma3:4b": 0.6,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.8518,
+          "retest_p_top3": 0.8056
+        }
+      }
+    },
+    "seconds": 366
+  },
+  {
+    "item": "B08GL2HM1Z",
+    "leaf": "Wall Clocks",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.5926,
+          "p_top3": 0.5,
+          "score": 7.0,
+          "per_model": {
+            "llama3.1:8b": 0.5926,
+            "gemma3:4b": 0.5926,
+            "mistral:7b": 0.5926
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.489,
+            "gemma3:4b": 0.344,
+            "mistral:7b": 0.378
+          },
+          "errors": [],
+          "retest_percentile": 0.642,
+          "retest_p_top3": 0.5
+        },
+        "full": {
+          "percentile": 0.5309,
+          "p_top3": 0.3889,
+          "score": 7.037,
+          "per_model": {
+            "llama3.1:8b": 0.4444,
+            "gemma3:4b": 0.5741,
+            "mistral:7b": 0.5741
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.467,
+            "gemma3:4b": 0.367,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.5432,
+          "retest_p_top3": 0.3889
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.4815,
+          "p_top3": 0.2889,
+          "score": 6.7037,
+          "per_model": {
+            "llama3.1:8b": 0.4074,
+            "gemma3:4b": 0.4074,
+            "mistral:7b": 0.6296
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.456,
+            "gemma3:4b": 0.367,
+            "mistral:7b": 0.344
+          },
+          "errors": [],
+          "retest_percentile": 0.463,
+          "retest_p_top3": 0.2333
+        },
+        "full": {
+          "percentile": 0.6173,
+          "p_top3": 0.463,
+          "score": 7.2962,
+          "per_model": {
+            "llama3.1:8b": 0.5926,
+            "gemma3:4b": 0.6852,
+            "mistral:7b": 0.5741
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.467,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.389
+          },
+          "errors": [],
+          "retest_percentile": 0.5988,
+          "retest_p_top3": 0.4074
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.5926,
+          "p_top3": 0.3333,
+          "score": 7.4074,
+          "per_model": {
+            "llama3.1:8b": 0.5926,
+            "gemma3:4b": 0.5556,
+            "mistral:7b": 0.6296
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.489,
+            "gemma3:4b": 0.356,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.5926,
+          "retest_p_top3": 0.3444
+        },
+        "full": {
+          "percentile": 0.6728,
+          "p_top3": 0.463,
+          "score": 7.926,
+          "per_model": {
+            "llama3.1:8b": 0.8148,
+            "gemma3:4b": 0.6852,
+            "mistral:7b": 0.5185
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.456,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.411
+          },
+          "errors": [],
+          "retest_percentile": 0.5926,
+          "retest_p_top3": 0.4074
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.6728,
+          "p_top3": 0.4167,
+          "score": 7.6298,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.7222,
+            "mistral:7b": 0.6852
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.511,
+            "gemma3:4b": 0.367,
+            "mistral:7b": 0.389
+          },
+          "errors": [],
+          "retest_percentile": 0.5802,
+          "retest_p_top3": 0.3778
+        },
+        "full": {
+          "percentile": 0.6481,
+          "p_top3": 0.4074,
+          "score": 7.7408,
+          "per_model": {
+            "llama3.1:8b": 0.6296,
+            "gemma3:4b": 0.6852,
+            "mistral:7b": 0.6296
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.478,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.5926,
+          "retest_p_top3": 0.4074
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.5926,
+          "p_top3": 0.5,
+          "score": 7.0,
+          "per_model": {
+            "llama3.1:8b": 0.5926,
+            "gemma3:4b": 0.5926,
+            "mistral:7b": 0.5926
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.489,
+            "gemma3:4b": 0.344,
+            "mistral:7b": 0.378
+          },
+          "errors": [],
+          "retest_percentile": 0.642,
+          "retest_p_top3": 0.5
+        },
+        "full": {
+          "percentile": 0.5309,
+          "p_top3": 0.3889,
+          "score": 7.037,
+          "per_model": {
+            "llama3.1:8b": 0.4444,
+            "gemma3:4b": 0.5741,
+            "mistral:7b": 0.5741
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.467,
+            "gemma3:4b": 0.367,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.5432,
+          "retest_p_top3": 0.3889
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.679,
+          "p_top3": 0.5667,
+          "score": 7.5184,
+          "per_model": {
+            "llama3.1:8b": 0.7037,
+            "gemma3:4b": 0.5926,
+            "mistral:7b": 0.7407
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.489,
+            "gemma3:4b": 0.367,
+            "mistral:7b": 0.389
+          },
+          "errors": [],
+          "retest_percentile": 0.679,
+          "retest_p_top3": 0.5111
+        },
+        "full": {
+          "percentile": 0.8025,
+          "p_top3": 0.6852,
+          "score": 8.074,
+          "per_model": {
+            "llama3.1:8b": 0.8148,
+            "gemma3:4b": 0.7963,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.444,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.422
+          },
+          "errors": [],
+          "retest_percentile": 0.7469,
+          "retest_p_top3": 0.5463
+        }
+      }
+    },
+    "seconds": 888
+  },
+  {
+    "item": "B07B4WGHF2",
+    "leaf": "Area Rugs",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.8518,
+          "p_top3": 0.7667,
+          "score": 8.611,
+          "per_model": {
+            "llama3.1:8b": 0.75,
+            "gemma3:4b": 0.9166,
+            "mistral:7b": 0.8889
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.3,
+            "mistral:7b": 0.3
+          },
+          "errors": [],
+          "retest_percentile": 0.8333,
+          "retest_p_top3": 0.75
+        },
+        "full": {
+          "percentile": 0.7593,
+          "p_top3": 0.6587,
+          "score": 8.611,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.8889,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.367,
+            "gemma3:4b": 0.35,
+            "mistral:7b": 0.483
+          },
+          "errors": [],
+          "retest_percentile": 0.7407,
+          "retest_p_top3": 0.631
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.8518,
+          "p_top3": 0.7667,
+          "score": 8.5555,
+          "per_model": {
+            "llama3.1:8b": 0.75,
+            "gemma3:4b": 0.9166,
+            "mistral:7b": 0.8889
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.317,
+            "gemma3:4b": 0.3,
+            "mistral:7b": 0.3
+          },
+          "errors": [],
+          "retest_percentile": 0.8611,
+          "retest_p_top3": 0.75
+        },
+        "full": {
+          "percentile": 0.8704,
+          "p_top3": 0.7976,
+          "score": 8.8888,
+          "per_model": {
+            "llama3.1:8b": 0.8611,
+            "gemma3:4b": 0.9722,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.4,
+            "gemma3:4b": 0.35,
+            "mistral:7b": 0.483
+          },
+          "errors": [],
+          "retest_percentile": 0.8055,
+          "retest_p_top3": 0.7143
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.7778,
+          "p_top3": 0.6555,
+          "score": 8.1665,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.8334,
+            "mistral:7b": 0.8889
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.283,
+            "gemma3:4b": 0.3,
+            "mistral:7b": 0.317
+          },
+          "errors": [],
+          "retest_percentile": 0.75,
+          "retest_p_top3": 0.6389
+        },
+        "full": {
+          "percentile": 0.713,
+          "p_top3": 0.5476,
+          "score": 8.6112,
+          "per_model": {
+            "llama3.1:8b": 0.6945,
+            "gemma3:4b": 0.6666,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.35,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.483
+          },
+          "errors": [],
+          "retest_percentile": 0.6759,
+          "retest_p_top3": 0.5476
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.8889,
+          "p_top3": 0.85,
+          "score": 8.5,
+          "per_model": {
+            "llama3.1:8b": 0.8611,
+            "gemma3:4b": 0.9166,
+            "mistral:7b": 0.8889
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.317,
+            "gemma3:4b": 0.3,
+            "mistral:7b": 0.35
+          },
+          "errors": [],
+          "retest_percentile": 0.8333,
+          "retest_p_top3": 0.6667
+        },
+        "full": {
+          "percentile": 0.7685,
+          "p_top3": 0.631,
+          "score": 8.4445,
+          "per_model": {
+            "llama3.1:8b": 0.8611,
+            "gemma3:4b": 0.6666,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.367,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.533
+          },
+          "errors": [],
+          "retest_percentile": 0.6852,
+          "retest_p_top3": 0.5476
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.7685,
+          "p_top3": 0.5555,
+          "score": 8.0555,
+          "per_model": {
+            "llama3.1:8b": 0.75,
+            "gemma3:4b": 0.8334,
+            "mistral:7b": 0.7222
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.3,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.7778,
+          "retest_p_top3": 0.5555
+        },
+        "full": {
+          "percentile": 0.7685,
+          "p_top3": 0.631,
+          "score": 8.7778,
+          "per_model": {
+            "llama3.1:8b": 0.8611,
+            "gemma3:4b": 0.6666,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.367,
+            "gemma3:4b": 0.4,
+            "mistral:7b": 0.483
+          },
+          "errors": [],
+          "retest_percentile": 0.7037,
+          "retest_p_top3": 0.5476
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.8796,
+          "p_top3": 0.85,
+          "score": 8.7222,
+          "per_model": {
+            "llama3.1:8b": 0.8333,
+            "gemma3:4b": 0.9166,
+            "mistral:7b": 0.8889
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.3,
+            "mistral:7b": 0.3
+          },
+          "errors": [],
+          "retest_percentile": 0.8889,
+          "retest_p_top3": 0.8611
+        },
+        "full": {
+          "percentile": 0.8704,
+          "p_top3": 0.7976,
+          "score": 8.8888,
+          "per_model": {
+            "llama3.1:8b": 0.8611,
+            "gemma3:4b": 0.9722,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.4,
+            "gemma3:4b": 0.35,
+            "mistral:7b": 0.483
+          },
+          "errors": [],
+          "retest_percentile": 0.8611,
+          "retest_p_top3": 0.781
+        }
+      }
+    },
+    "seconds": 842
+  },
+  {
+    "item": "B07B4SC7VT",
+    "leaf": "Headboards",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.5
+        },
+        "700": {
+          "percentile": 0.9136,
+          "p_top3": 0.9278,
+          "score": 8.2963,
+          "per_model": {
+            "llama3.1:8b": 0.9259,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.8704
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.256,
+            "gemma3:4b": 0.444,
+            "mistral:7b": 0.344
+          },
+          "errors": [],
+          "retest_percentile": 0.9197,
+          "retest_p_top3": 0.9
+        },
+        "full": {
+          "percentile": 0.9074,
+          "p_top3": 0.8722,
+          "score": 8.5556,
+          "per_model": {
+            "llama3.1:8b": 0.9074,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8148
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.389,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.9197,
+          "retest_p_top3": 0.9
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [],
+          "facts": 4,
+          "share": 0.0
+        },
+        "700": {
+          "percentile": 0.8951,
+          "p_top3": 0.8889,
+          "score": 8.1111,
+          "per_model": {
+            "llama3.1:8b": 0.9074,
+            "gemma3:4b": 0.9815,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.244,
+            "gemma3:4b": 0.411,
+            "mistral:7b": 0.333
+          },
+          "errors": [],
+          "retest_percentile": 0.9259,
+          "retest_p_top3": 0.9278
+        },
+        "full": {
+          "percentile": 0.8889,
+          "p_top3": 0.8722,
+          "score": 8.4074,
+          "per_model": {
+            "llama3.1:8b": 0.8518,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8148
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.256,
+            "gemma3:4b": 0.389,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.9074,
+          "retest_p_top3": 0.9
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.75
+        },
+        "700": {
+          "percentile": 0.821,
+          "p_top3": 0.8,
+          "score": 7.7037,
+          "per_model": {
+            "llama3.1:8b": 0.9444,
+            "gemma3:4b": 0.6667,
+            "mistral:7b": 0.8519
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.444,
+            "mistral:7b": 0.322
+          },
+          "errors": [],
+          "retest_percentile": 0.821,
+          "retest_p_top3": 0.7352
+        },
+        "full": {
+          "percentile": 0.8457,
+          "p_top3": 0.7333,
+          "score": 8.1482,
+          "per_model": {
+            "llama3.1:8b": 0.9074,
+            "gemma3:4b": 0.8704,
+            "mistral:7b": 0.7593
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.422,
+            "mistral:7b": 0.422
+          },
+          "errors": [],
+          "retest_percentile": 0.8642,
+          "retest_p_top3": 0.7722
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.75
+        },
+        "700": {
+          "percentile": 0.8765,
+          "p_top3": 0.8833,
+          "score": 7.8519,
+          "per_model": {
+            "llama3.1:8b": 0.9074,
+            "gemma3:4b": 0.8704,
+            "mistral:7b": 0.8519
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.478,
+            "mistral:7b": 0.333
+          },
+          "errors": [],
+          "retest_percentile": 0.8642,
+          "retest_p_top3": 0.8556
+        },
+        "full": {
+          "percentile": 0.8518,
+          "p_top3": 0.7333,
+          "score": 8.1852,
+          "per_model": {
+            "llama3.1:8b": 0.9074,
+            "gemma3:4b": 0.8889,
+            "mistral:7b": 0.7593
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.422,
+            "mistral:7b": 0.422
+          },
+          "errors": [],
+          "retest_percentile": 0.8704,
+          "retest_p_top3": 0.7722
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.5
+        },
+        "700": {
+          "percentile": 0.9136,
+          "p_top3": 0.9278,
+          "score": 8.2963,
+          "per_model": {
+            "llama3.1:8b": 0.9259,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.8704
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.256,
+            "gemma3:4b": 0.444,
+            "mistral:7b": 0.344
+          },
+          "errors": [],
+          "retest_percentile": 0.9197,
+          "retest_p_top3": 0.9
+        },
+        "full": {
+          "percentile": 0.9074,
+          "p_top3": 0.8722,
+          "score": 8.5556,
+          "per_model": {
+            "llama3.1:8b": 0.9074,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8148
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.389,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.9197,
+          "retest_p_top3": 0.9
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [],
+          "facts": 4,
+          "share": 0.0
+        },
+        "700": {
+          "percentile": 0.8704,
+          "p_top3": 0.8722,
+          "score": 7.8519,
+          "per_model": {
+            "llama3.1:8b": 0.9074,
+            "gemma3:4b": 0.9074,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.278,
+            "gemma3:4b": 0.444,
+            "mistral:7b": 0.311
+          },
+          "errors": [],
+          "retest_percentile": 0.8272,
+          "retest_p_top3": 0.7889
+        },
+        "full": {
+          "percentile": 0.8765,
+          "p_top3": 0.8444,
+          "score": 8.037,
+          "per_model": {
+            "llama3.1:8b": 0.963,
+            "gemma3:4b": 0.8518,
+            "mistral:7b": 0.8148
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.422,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.8827,
+          "retest_p_top3": 0.8556
+        }
+      }
+    },
+    "seconds": 1016
+  },
+  {
+    "item": "B07RQMRZH6",
+    "leaf": "Wall-Mounted Mirrors",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.7469,
+          "p_top3": 0.6389,
+          "score": 7.2593,
+          "per_model": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.8333,
+            "mistral:7b": 0.9074
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.489,
+            "mistral:7b": 0.289
+          },
+          "errors": [],
+          "retest_percentile": 0.7901,
+          "retest_p_top3": 0.6463
+        },
+        "full": {
+          "percentile": 0.5864,
+          "p_top3": 0.4,
+          "score": 7.2593,
+          "per_model": {
+            "llama3.1:8b": 0.3519,
+            "gemma3:4b": 0.6296,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.411,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.511
+          },
+          "errors": [],
+          "retest_percentile": 0.6358,
+          "retest_p_top3": 0.4426
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.7531,
+          "p_top3": 0.5926,
+          "score": 7.2593,
+          "per_model": {
+            "llama3.1:8b": 0.7778,
+            "gemma3:4b": 0.6852,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.522,
+            "mistral:7b": 0.244
+          },
+          "errors": [],
+          "retest_percentile": 0.7593,
+          "retest_p_top3": 0.5259
+        },
+        "full": {
+          "percentile": 0.6666,
+          "p_top3": 0.4741,
+          "score": 7.5184,
+          "per_model": {
+            "llama3.1:8b": 0.8703,
+            "gemma3:4b": 0.5741,
+            "mistral:7b": 0.5555
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.456,
+            "gemma3:4b": 0.478,
+            "mistral:7b": 0.456
+          },
+          "errors": [],
+          "retest_percentile": 0.6358,
+          "retest_p_top3": 0.3426
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.6975,
+          "p_top3": 0.5556,
+          "score": 7.0001,
+          "per_model": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.7963,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.489,
+            "mistral:7b": 0.244
+          },
+          "errors": [],
+          "retest_percentile": 0.7469,
+          "retest_p_top3": 0.563
+        },
+        "full": {
+          "percentile": 0.5802,
+          "p_top3": 0.3722,
+          "score": 7.2593,
+          "per_model": {
+            "llama3.1:8b": 0.3519,
+            "gemma3:4b": 0.7407,
+            "mistral:7b": 0.6481
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.411,
+            "gemma3:4b": 0.433,
+            "mistral:7b": 0.478
+          },
+          "errors": [],
+          "retest_percentile": 0.6481,
+          "retest_p_top3": 0.4704
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.6975,
+          "p_top3": 0.5648,
+          "score": 6.963,
+          "per_model": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.6852,
+            "mistral:7b": 0.9074
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.522,
+            "mistral:7b": 0.278
+          },
+          "errors": [],
+          "retest_percentile": 0.7037,
+          "retest_p_top3": 0.4981
+        },
+        "full": {
+          "percentile": 0.5494,
+          "p_top3": 0.2796,
+          "score": 7.0371,
+          "per_model": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.5185,
+            "mistral:7b": 0.6296
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.411,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.467
+          },
+          "errors": [],
+          "retest_percentile": 0.5617,
+          "retest_p_top3": 0.2389
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.7469,
+          "p_top3": 0.6389,
+          "score": 7.2593,
+          "per_model": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.8333,
+            "mistral:7b": 0.9074
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.489,
+            "mistral:7b": 0.289
+          },
+          "errors": [],
+          "retest_percentile": 0.7901,
+          "retest_p_top3": 0.6463
+        },
+        "full": {
+          "percentile": 0.5864,
+          "p_top3": 0.4,
+          "score": 7.2593,
+          "per_model": {
+            "llama3.1:8b": 0.3519,
+            "gemma3:4b": 0.6296,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.411,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.511
+          },
+          "errors": [],
+          "retest_percentile": 0.6358,
+          "retest_p_top3": 0.4426
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.6605,
+          "p_top3": 0.4815,
+          "score": 6.8518,
+          "per_model": {
+            "llama3.1:8b": 0.5185,
+            "gemma3:4b": 0.6852,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.522,
+            "mistral:7b": 0.233
+          },
+          "errors": [],
+          "retest_percentile": 0.7346,
+          "retest_p_top3": 0.5259
+        },
+        "full": {
+          "percentile": 0.679,
+          "p_top3": 0.4741,
+          "score": 7.5556,
+          "per_model": {
+            "llama3.1:8b": 0.7407,
+            "gemma3:4b": 0.5185,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.444,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.511
+          },
+          "errors": [],
+          "retest_percentile": 0.6111,
+          "retest_p_top3": 0.3037
+        }
+      }
+    },
+    "seconds": 1160
+  },
+  {
+    "item": "B07FFQMLK9",
+    "leaf": "Wastebaskets",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.9074,
+          "p_top3": 0.9028,
+          "score": 8.5556,
+          "per_model": {
+            "llama3.1:8b": 0.8889,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.278,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.489
+          },
+          "errors": [],
+          "retest_percentile": 0.9197,
+          "retest_p_top3": 0.9365
+        },
+        "full": {
+          "percentile": 0.8951,
+          "p_top3": 0.8981,
+          "score": 8.7779,
+          "per_model": {
+            "llama3.1:8b": 0.9444,
+            "gemma3:4b": 0.9815,
+            "mistral:7b": 0.7593
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.578
+          },
+          "errors": [],
+          "retest_percentile": 0.9197,
+          "retest_p_top3": 0.9028
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.8765,
+          "p_top3": 0.8194,
+          "score": 8.3703,
+          "per_model": {
+            "llama3.1:8b": 0.8148,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8148
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.278,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.5
+          },
+          "errors": [],
+          "retest_percentile": 0.9197,
+          "retest_p_top3": 0.9365
+        },
+        "full": {
+          "percentile": 0.8765,
+          "p_top3": 0.8981,
+          "score": 8.5556,
+          "per_model": {
+            "llama3.1:8b": 0.9259,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.7593
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.256,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.578
+          },
+          "errors": [],
+          "retest_percentile": 0.8827,
+          "retest_p_top3": 0.875
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.8951,
+          "p_top3": 0.8194,
+          "score": 8.4073,
+          "per_model": {
+            "llama3.1:8b": 0.8519,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.489
+          },
+          "errors": [],
+          "retest_percentile": 0.9259,
+          "retest_p_top3": 0.9365
+        },
+        "full": {
+          "percentile": 0.9074,
+          "p_top3": 0.8981,
+          "score": 8.8149,
+          "per_model": {
+            "llama3.1:8b": 0.9444,
+            "gemma3:4b": 0.9815,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.567
+          },
+          "errors": [],
+          "retest_percentile": 0.9197,
+          "retest_p_top3": 0.9028
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.8951,
+          "p_top3": 0.9028,
+          "score": 8.5184,
+          "per_model": {
+            "llama3.1:8b": 0.8704,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8148
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.5
+          },
+          "errors": [],
+          "retest_percentile": 0.9259,
+          "retest_p_top3": 0.9365
+        },
+        "full": {
+          "percentile": 0.9012,
+          "p_top3": 0.8981,
+          "score": 8.7408,
+          "per_model": {
+            "llama3.1:8b": 0.9444,
+            "gemma3:4b": 0.963,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.567
+          },
+          "errors": [],
+          "retest_percentile": 0.8951,
+          "retest_p_top3": 0.875
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.9074,
+          "p_top3": 0.9028,
+          "score": 8.5556,
+          "per_model": {
+            "llama3.1:8b": 0.8889,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.278,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.489
+          },
+          "errors": [],
+          "retest_percentile": 0.9197,
+          "retest_p_top3": 0.9365
+        },
+        "full": {
+          "percentile": 0.8951,
+          "p_top3": 0.8981,
+          "score": 8.7779,
+          "per_model": {
+            "llama3.1:8b": 0.9444,
+            "gemma3:4b": 0.9815,
+            "mistral:7b": 0.7593
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.578
+          },
+          "errors": [],
+          "retest_percentile": 0.9197,
+          "retest_p_top3": 0.9028
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.8704,
+          "p_top3": 0.9028,
+          "score": 7.963,
+          "per_model": {
+            "llama3.1:8b": 0.8889,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.278,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.489
+          },
+          "errors": [],
+          "retest_percentile": 0.8889,
+          "retest_p_top3": 0.9365
+        },
+        "full": {
+          "percentile": 0.8333,
+          "p_top3": 0.8056,
+          "score": 8.2222,
+          "per_model": {
+            "llama3.1:8b": 0.8519,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.7037
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.567
+          },
+          "errors": [],
+          "retest_percentile": 0.8704,
+          "retest_p_top3": 0.875
+        }
+      }
+    },
+    "seconds": 825
+  },
+  {
+    "item": "B0719STLRW",
+    "leaf": "Area Rugs",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.5741,
+          "p_top3": 0.3333,
+          "score": 7.0557,
+          "per_model": {
+            "llama3.1:8b": 0.3333,
+            "gemma3:4b": 0.5833,
+            "mistral:7b": 0.8055
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.483,
+            "gemma3:4b": 0.3,
+            "mistral:7b": 0.417
+          },
+          "errors": [],
+          "retest_percentile": 0.5778,
+          "retest_p_top3": 0.3
+        },
+        "full": {
+          "percentile": 0.6944,
+          "p_top3": 0.4504,
+          "score": 7.7223,
+          "per_model": {
+            "llama3.1:8b": 0.5555,
+            "gemma3:4b": 0.8334,
+            "mistral:7b": 0.6945
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.433,
+            "gemma3:4b": 0.25,
+            "mistral:7b": 0.567
+          },
+          "errors": [],
+          "retest_percentile": 0.6389,
+          "retest_p_top3": 0.3809
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.4722,
+          "p_top3": 0.1667,
+          "score": 6.5,
+          "per_model": {
+            "llama3.1:8b": 0.25,
+            "gemma3:4b": 0.5555,
+            "mistral:7b": 0.6111
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.3,
+            "mistral:7b": 0.383
+          },
+          "errors": [],
+          "retest_percentile": 0.5667,
+          "retest_p_top3": 0.2
+        },
+        "full": {
+          "percentile": 0.6574,
+          "p_top3": 0.2976,
+          "score": 7.1112,
+          "per_model": {
+            "llama3.1:8b": 0.75,
+            "gemma3:4b": 0.5278,
+            "mistral:7b": 0.6945
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.45,
+            "gemma3:4b": 0.25,
+            "mistral:7b": 0.567
+          },
+          "errors": [],
+          "retest_percentile": 0.5926,
+          "retest_p_top3": 0.1726
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.6203,
+          "p_top3": 0.4167,
+          "score": 7.3333,
+          "per_model": {
+            "llama3.1:8b": 0.3333,
+            "gemma3:4b": 0.6944,
+            "mistral:7b": 0.8333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.483,
+            "gemma3:4b": 0.3,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.5555,
+          "retest_p_top3": 0.3
+        },
+        "full": {
+          "percentile": 0.6482,
+          "p_top3": 0.3393,
+          "score": 7.7223,
+          "per_model": {
+            "llama3.1:8b": 0.5555,
+            "gemma3:4b": 0.6945,
+            "mistral:7b": 0.6945
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.433,
+            "gemma3:4b": 0.25,
+            "mistral:7b": 0.567
+          },
+          "errors": [],
+          "retest_percentile": 0.6482,
+          "retest_p_top3": 0.3393
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.5278,
+          "p_top3": 0.3333,
+          "score": 7.0557,
+          "per_model": {
+            "llama3.1:8b": 0.3333,
+            "gemma3:4b": 0.6944,
+            "mistral:7b": 0.5555
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.467,
+            "gemma3:4b": 0.3,
+            "mistral:7b": 0.383
+          },
+          "errors": [],
+          "retest_percentile": 0.4444,
+          "retest_p_top3": 0.2
+        },
+        "full": {
+          "percentile": 0.5833,
+          "p_top3": 0.2917,
+          "score": 7.5,
+          "per_model": {
+            "llama3.1:8b": 0.5555,
+            "gemma3:4b": 0.6945,
+            "mistral:7b": 0.5
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.433,
+            "gemma3:4b": 0.25,
+            "mistral:7b": 0.517
+          },
+          "errors": [],
+          "retest_percentile": 0.537,
+          "retest_p_top3": 0.2917
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.5741,
+          "p_top3": 0.3333,
+          "score": 7.0557,
+          "per_model": {
+            "llama3.1:8b": 0.3333,
+            "gemma3:4b": 0.5833,
+            "mistral:7b": 0.8055
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.483,
+            "gemma3:4b": 0.3,
+            "mistral:7b": 0.417
+          },
+          "errors": [],
+          "retest_percentile": 0.5778,
+          "retest_p_top3": 0.3
+        },
+        "full": {
+          "percentile": 0.6944,
+          "p_top3": 0.4504,
+          "score": 7.7223,
+          "per_model": {
+            "llama3.1:8b": 0.5555,
+            "gemma3:4b": 0.8334,
+            "mistral:7b": 0.6945
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.433,
+            "gemma3:4b": 0.25,
+            "mistral:7b": 0.567
+          },
+          "errors": [],
+          "retest_percentile": 0.6389,
+          "retest_p_top3": 0.3809
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.3519,
+          "p_top3": 0.0,
+          "score": 5.1665,
+          "per_model": {
+            "llama3.1:8b": 0.1389,
+            "gemma3:4b": 0.5555,
+            "mistral:7b": 0.3611
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.467,
+            "gemma3:4b": 0.3,
+            "mistral:7b": 0.333
+          },
+          "errors": [],
+          "retest_percentile": 0.3444,
+          "retest_p_top3": 0.0
+        },
+        "full": {
+          "percentile": 0.3241,
+          "p_top3": 0.0,
+          "score": 5.7222,
+          "per_model": {
+            "llama3.1:8b": 0.1389,
+            "gemma3:4b": 0.5278,
+            "mistral:7b": 0.3055
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.4,
+            "gemma3:4b": 0.25,
+            "mistral:7b": 0.467
+          },
+          "errors": [],
+          "retest_percentile": 0.3796,
+          "retest_p_top3": 0.0
+        }
+      }
+    },
+    "seconds": 765
+  },
+  {
+    "item": "B07BG61THW",
+    "leaf": "Skillets",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.75
+        },
+        "700": {
+          "percentile": 0.8148,
+          "p_top3": 0.75,
+          "score": 8.0,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.8611,
+            "mistral:7b": 0.9722
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.517,
+            "gemma3:4b": 0.483,
+            "mistral:7b": 0.317
+          },
+          "errors": [],
+          "retest_percentile": 0.9444,
+          "retest_p_top3": 0.9167
+        },
+        "full": {
+          "percentile": 0.787,
+          "p_top3": 0.7167,
+          "score": 7.9445,
+          "per_model": {
+            "llama3.1:8b": 0.6945,
+            "gemma3:4b": 0.75,
+            "mistral:7b": 0.9166
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.433,
+            "gemma3:4b": 0.65,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.8333,
+          "retest_p_top3": 0.7583
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.75
+        },
+        "700": {
+          "percentile": 0.8148,
+          "p_top3": 0.75,
+          "score": 7.8333,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.8611,
+            "mistral:7b": 0.9722
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.517,
+            "gemma3:4b": 0.483,
+            "mistral:7b": 0.317
+          },
+          "errors": [],
+          "retest_percentile": 0.9444,
+          "retest_p_top3": 0.9167
+        },
+        "full": {
+          "percentile": 0.787,
+          "p_top3": 0.7167,
+          "score": 7.9445,
+          "per_model": {
+            "llama3.1:8b": 0.6945,
+            "gemma3:4b": 0.75,
+            "mistral:7b": 0.9166
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.433,
+            "gemma3:4b": 0.65,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.8704,
+          "retest_p_top3": 0.8833
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.75
+        },
+        "700": {
+          "percentile": 0.7222,
+          "p_top3": 0.5417,
+          "score": 7.389,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.7777,
+            "mistral:7b": 0.7777
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.517,
+            "gemma3:4b": 0.533,
+            "mistral:7b": 0.3
+          },
+          "errors": [],
+          "retest_percentile": 0.8796,
+          "retest_p_top3": 0.875
+        },
+        "full": {
+          "percentile": 0.787,
+          "p_top3": 0.7167,
+          "score": 8.1112,
+          "per_model": {
+            "llama3.1:8b": 0.6945,
+            "gemma3:4b": 0.75,
+            "mistral:7b": 0.9166
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.417,
+            "gemma3:4b": 0.65,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.8704,
+          "retest_p_top3": 0.8833
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.75
+        },
+        "700": {
+          "percentile": 0.8055,
+          "p_top3": 0.75,
+          "score": 7.9445,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.8611,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.517,
+            "gemma3:4b": 0.483,
+            "mistral:7b": 0.333
+          },
+          "errors": [],
+          "retest_percentile": 0.9444,
+          "retest_p_top3": 0.9167
+        },
+        "full": {
+          "percentile": 0.787,
+          "p_top3": 0.7167,
+          "score": 8.0,
+          "per_model": {
+            "llama3.1:8b": 0.6945,
+            "gemma3:4b": 0.75,
+            "mistral:7b": 0.9166
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.433,
+            "gemma3:4b": 0.65,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.8796,
+          "retest_p_top3": 0.8833
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.75
+        },
+        "700": {
+          "percentile": 0.8148,
+          "p_top3": 0.75,
+          "score": 8.0,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.8611,
+            "mistral:7b": 0.9722
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.517,
+            "gemma3:4b": 0.483,
+            "mistral:7b": 0.317
+          },
+          "errors": [],
+          "retest_percentile": 0.9444,
+          "retest_p_top3": 0.9167
+        },
+        "full": {
+          "percentile": 0.787,
+          "p_top3": 0.7167,
+          "score": 7.9445,
+          "per_model": {
+            "llama3.1:8b": 0.6945,
+            "gemma3:4b": 0.75,
+            "mistral:7b": 0.9166
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.433,
+            "gemma3:4b": 0.65,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.8333,
+          "retest_p_top3": 0.7583
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "material"
+          ],
+          "facts": 4,
+          "share": 0.25
+        },
+        "700": {
+          "percentile": 0.7778,
+          "p_top3": 0.7083,
+          "score": 7.5557,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.7777,
+            "mistral:7b": 0.9444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.533,
+            "mistral:7b": 0.333
+          },
+          "errors": [],
+          "retest_percentile": 0.8981,
+          "retest_p_top3": 0.875
+        },
+        "full": {
+          "percentile": 0.8426,
+          "p_top3": 0.7917,
+          "score": 7.889,
+          "per_model": {
+            "llama3.1:8b": 0.6945,
+            "gemma3:4b": 0.9166,
+            "mistral:7b": 0.9166
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.417,
+            "gemma3:4b": 0.65,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.9537,
+          "retest_p_top3": 0.9583
+        }
+      }
+    },
+    "seconds": 718
+  },
+  {
+    "item": "B07HPQ7HB5",
+    "leaf": "Sofas & Couches",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.6728,
+          "p_top3": 0.6111,
+          "score": 5.7407,
+          "per_model": {
+            "llama3.1:8b": 0.7407,
+            "gemma3:4b": 0.6852,
+            "mistral:7b": 0.5926
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.3
+          },
+          "errors": [],
+          "retest_percentile": 0.6605,
+          "retest_p_top3": 0.5926
+        },
+        "full": {
+          "percentile": 0.6543,
+          "p_top3": 0.5556,
+          "score": 5.5926,
+          "per_model": {
+            "llama3.1:8b": 0.6482,
+            "gemma3:4b": 0.7222,
+            "mistral:7b": 0.5926
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.367,
+            "mistral:7b": 0.244
+          },
+          "errors": [],
+          "retest_percentile": 0.6667,
+          "retest_p_top3": 0.5556
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.6914,
+          "p_top3": 0.6667,
+          "score": 5.7037,
+          "per_model": {
+            "llama3.1:8b": 0.7407,
+            "gemma3:4b": 0.6852,
+            "mistral:7b": 0.6481
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.289
+          },
+          "errors": [],
+          "retest_percentile": 0.6728,
+          "retest_p_top3": 0.5926
+        },
+        "full": {
+          "percentile": 0.7469,
+          "p_top3": 0.6667,
+          "score": 5.926,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 0.8333,
+            "mistral:7b": 0.6852
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.378,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.7407,
+          "retest_p_top3": 0.6667
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.7099,
+          "p_top3": 0.6667,
+          "score": 5.8518,
+          "per_model": {
+            "llama3.1:8b": 0.7407,
+            "gemma3:4b": 0.6852,
+            "mistral:7b": 0.7037
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.7469,
+          "retest_p_top3": 0.6667
+        },
+        "full": {
+          "percentile": 0.7716,
+          "p_top3": 0.6667,
+          "score": 6.0,
+          "per_model": {
+            "llama3.1:8b": 0.7963,
+            "gemma3:4b": 0.7407,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.367,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.7407,
+          "retest_p_top3": 0.6667
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.6852,
+          "p_top3": 0.6667,
+          "score": 5.7409,
+          "per_model": {
+            "llama3.1:8b": 0.7037,
+            "gemma3:4b": 0.6852,
+            "mistral:7b": 0.6666
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.222,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.278
+          },
+          "errors": [],
+          "retest_percentile": 0.6914,
+          "retest_p_top3": 0.6667
+        },
+        "full": {
+          "percentile": 0.7037,
+          "p_top3": 0.6111,
+          "score": 5.7408,
+          "per_model": {
+            "llama3.1:8b": 0.7592,
+            "gemma3:4b": 0.7222,
+            "mistral:7b": 0.6296
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.367,
+            "mistral:7b": 0.256
+          },
+          "errors": [],
+          "retest_percentile": 0.6914,
+          "retest_p_top3": 0.6296
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.6728,
+          "p_top3": 0.6111,
+          "score": 5.7407,
+          "per_model": {
+            "llama3.1:8b": 0.7407,
+            "gemma3:4b": 0.6852,
+            "mistral:7b": 0.5926
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.3
+          },
+          "errors": [],
+          "retest_percentile": 0.6605,
+          "retest_p_top3": 0.5926
+        },
+        "full": {
+          "percentile": 0.6543,
+          "p_top3": 0.5556,
+          "score": 5.5926,
+          "per_model": {
+            "llama3.1:8b": 0.6482,
+            "gemma3:4b": 0.7222,
+            "mistral:7b": 0.5926
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.367,
+            "mistral:7b": 0.244
+          },
+          "errors": [],
+          "retest_percentile": 0.6667,
+          "retest_p_top3": 0.5556
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.6358,
+          "p_top3": 0.5778,
+          "score": 5.4816,
+          "per_model": {
+            "llama3.1:8b": 0.7037,
+            "gemma3:4b": 0.5371,
+            "mistral:7b": 0.6666
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.6482,
+          "retest_p_top3": 0.5778
+        },
+        "full": {
+          "percentile": 0.7531,
+          "p_top3": 0.6667,
+          "score": 5.852,
+          "per_model": {
+            "llama3.1:8b": 0.7963,
+            "gemma3:4b": 0.7222,
+            "mistral:7b": 0.7407
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.367,
+            "mistral:7b": 0.267
+          },
+          "errors": [],
+          "retest_percentile": 0.7222,
+          "retest_p_top3": 0.6667
+        }
+      }
+    },
+    "seconds": 1057
+  },
+  {
+    "item": "B07HZ782JC",
+    "leaf": "Sofas & Couches",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.6358,
+          "p_top3": 0.5,
+          "score": 5.7779,
+          "per_model": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.9074,
+            "mistral:7b": 0.5
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.333
+          },
+          "errors": [],
+          "retest_percentile": 0.5679,
+          "retest_p_top3": 0.3889
+        },
+        "full": {
+          "percentile": 0.6605,
+          "p_top3": 0.4259,
+          "score": 5.8149,
+          "per_model": {
+            "llama3.1:8b": 0.5555,
+            "gemma3:4b": 0.9074,
+            "mistral:7b": 0.5185
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.422,
+            "mistral:7b": 0.311
+          },
+          "errors": [],
+          "retest_percentile": 0.6728,
+          "retest_p_top3": 0.463
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.6667,
+          "p_top3": 0.5278,
+          "score": 5.7407,
+          "per_model": {
+            "llama3.1:8b": 0.5926,
+            "gemma3:4b": 0.9074,
+            "mistral:7b": 0.5
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.322
+          },
+          "errors": [],
+          "retest_percentile": 0.6049,
+          "retest_p_top3": 0.5
+        },
+        "full": {
+          "percentile": 0.6975,
+          "p_top3": 0.537,
+          "score": 5.7779,
+          "per_model": {
+            "llama3.1:8b": 0.7037,
+            "gemma3:4b": 0.9074,
+            "mistral:7b": 0.4815
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.422,
+            "mistral:7b": 0.311
+          },
+          "errors": [],
+          "retest_percentile": 0.716,
+          "retest_p_top3": 0.5741
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.6173,
+          "p_top3": 0.5,
+          "score": 5.4444,
+          "per_model": {
+            "llama3.1:8b": 0.4445,
+            "gemma3:4b": 0.9074,
+            "mistral:7b": 0.5
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.322
+          },
+          "errors": [],
+          "retest_percentile": 0.5988,
+          "retest_p_top3": 0.4444
+        },
+        "full": {
+          "percentile": 0.6235,
+          "p_top3": 0.5,
+          "score": 5.4074,
+          "per_model": {
+            "llama3.1:8b": 0.463,
+            "gemma3:4b": 0.9074,
+            "mistral:7b": 0.5
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.422,
+            "mistral:7b": 0.322
+          },
+          "errors": [],
+          "retest_percentile": 0.6543,
+          "retest_p_top3": 0.5
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.6543,
+          "p_top3": 0.5,
+          "score": 6.0,
+          "per_model": {
+            "llama3.1:8b": 0.4259,
+            "gemma3:4b": 0.8889,
+            "mistral:7b": 0.6481
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.478,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.6605,
+          "retest_p_top3": 0.4815
+        },
+        "full": {
+          "percentile": 0.6605,
+          "p_top3": 0.3704,
+          "score": 6.3334,
+          "per_model": {
+            "llama3.1:8b": 0.5555,
+            "gemma3:4b": 0.8519,
+            "mistral:7b": 0.5741
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.411,
+            "mistral:7b": 0.311
+          },
+          "errors": [],
+          "retest_percentile": 0.6728,
+          "retest_p_top3": 0.463
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.6358,
+          "p_top3": 0.5,
+          "score": 5.7779,
+          "per_model": {
+            "llama3.1:8b": 0.5,
+            "gemma3:4b": 0.9074,
+            "mistral:7b": 0.5
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.333
+          },
+          "errors": [],
+          "retest_percentile": 0.5679,
+          "retest_p_top3": 0.3889
+        },
+        "full": {
+          "percentile": 0.6605,
+          "p_top3": 0.4259,
+          "score": 5.8149,
+          "per_model": {
+            "llama3.1:8b": 0.5555,
+            "gemma3:4b": 0.9074,
+            "mistral:7b": 0.5185
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.422,
+            "mistral:7b": 0.311
+          },
+          "errors": [],
+          "retest_percentile": 0.6728,
+          "retest_p_top3": 0.463
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.4012,
+          "p_top3": 0.0476,
+          "score": 5.4817,
+          "per_model": {
+            "llama3.1:8b": 0.4815,
+            "gemma3:4b": 0.3519,
+            "mistral:7b": 0.3704
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.556,
+            "mistral:7b": 0.344
+          },
+          "errors": [],
+          "retest_percentile": 0.3951,
+          "retest_p_top3": 0.0694
+        },
+        "full": {
+          "percentile": 0.6482,
+          "p_top3": 0.4167,
+          "score": 6.4813,
+          "per_model": {
+            "llama3.1:8b": 0.7963,
+            "gemma3:4b": 0.7407,
+            "mistral:7b": 0.4074
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.311
+          },
+          "errors": [],
+          "retest_percentile": 0.6728,
+          "retest_p_top3": 0.5247
+        }
+      }
+    },
+    "seconds": 611
+  },
+  {
+    "item": "B07B4GXZNW",
+    "leaf": "Sofas & Couches",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.75
+        },
+        "700": {
+          "percentile": 0.6481,
+          "p_top3": 0.5926,
+          "score": 6.3703,
+          "per_model": {
+            "llama3.1:8b": 0.6296,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.3704
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.356
+          },
+          "errors": [],
+          "retest_percentile": 0.6728,
+          "retest_p_top3": 0.5833
+        },
+        "full": {
+          "percentile": 0.6235,
+          "p_top3": 0.5556,
+          "score": 6.3703,
+          "per_model": {
+            "llama3.1:8b": 0.5556,
+            "gemma3:4b": 0.9815,
+            "mistral:7b": 0.3333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.222,
+            "gemma3:4b": 0.356,
+            "mistral:7b": 0.3
+          },
+          "errors": [],
+          "retest_percentile": 0.6605,
+          "retest_p_top3": 0.5556
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "dimensions"
+          ],
+          "facts": 4,
+          "share": 0.5
+        },
+        "700": {
+          "percentile": 0.7654,
+          "p_top3": 0.7381,
+          "score": 6.5926,
+          "per_model": {
+            "llama3.1:8b": 0.9074,
+            "gemma3:4b": 0.7407,
+            "mistral:7b": 0.6481
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.7346,
+          "retest_p_top3": 0.5251
+        },
+        "full": {
+          "percentile": 0.8642,
+          "p_top3": 0.8056,
+          "score": 6.8518,
+          "per_model": {
+            "llama3.1:8b": 0.9074,
+            "gemma3:4b": 0.9074,
+            "mistral:7b": 0.7778
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.222,
+            "gemma3:4b": 0.422,
+            "mistral:7b": 0.356
+          },
+          "errors": [],
+          "retest_percentile": 0.8704,
+          "retest_p_top3": 0.7778
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.75
+        },
+        "700": {
+          "percentile": 0.679,
+          "p_top3": 0.6667,
+          "score": 6.4074,
+          "per_model": {
+            "llama3.1:8b": 0.6667,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.4259
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.333
+          },
+          "errors": [],
+          "retest_percentile": 0.7099,
+          "retest_p_top3": 0.6667
+        },
+        "full": {
+          "percentile": 0.7037,
+          "p_top3": 0.6389,
+          "score": 6.4816,
+          "per_model": {
+            "llama3.1:8b": 0.6852,
+            "gemma3:4b": 0.9815,
+            "mistral:7b": 0.4444
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.356,
+            "mistral:7b": 0.322
+          },
+          "errors": [],
+          "retest_percentile": 0.716,
+          "retest_p_top3": 0.6667
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.75
+        },
+        "700": {
+          "percentile": 0.537,
+          "p_top3": 0.3307,
+          "score": 5.3333,
+          "per_model": {
+            "llama3.1:8b": 0.5556,
+            "gemma3:4b": 0.7222,
+            "mistral:7b": 0.3333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.356
+          },
+          "errors": [],
+          "retest_percentile": 0.5185,
+          "retest_p_top3": 0.2659
+        },
+        "full": {
+          "percentile": 0.5926,
+          "p_top3": 0.5,
+          "score": 5.6298,
+          "per_model": {
+            "llama3.1:8b": 0.5556,
+            "gemma3:4b": 0.9074,
+            "mistral:7b": 0.3148
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.244,
+            "gemma3:4b": 0.422,
+            "mistral:7b": 0.289
+          },
+          "errors": [],
+          "retest_percentile": 0.6111,
+          "retest_p_top3": 0.4444
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.75
+        },
+        "700": {
+          "percentile": 0.6728,
+          "p_top3": 0.6667,
+          "score": 6.4814,
+          "per_model": {
+            "llama3.1:8b": 0.6667,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.4074
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.344
+          },
+          "errors": [],
+          "retest_percentile": 0.6605,
+          "retest_p_top3": 0.5278
+        },
+        "full": {
+          "percentile": 0.642,
+          "p_top3": 0.5556,
+          "score": 6.4444,
+          "per_model": {
+            "llama3.1:8b": 0.5556,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.3704
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.222,
+            "gemma3:4b": 0.356,
+            "mistral:7b": 0.311
+          },
+          "errors": [],
+          "retest_percentile": 0.6914,
+          "retest_p_top3": 0.6667
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "color"
+          ],
+          "facts": 4,
+          "share": 0.25
+        },
+        "700": {
+          "percentile": 0.7778,
+          "p_top3": 0.6389,
+          "score": 6.6666,
+          "per_model": {
+            "llama3.1:8b": 0.7963,
+            "gemma3:4b": 0.8889,
+            "mistral:7b": 0.6481
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.211,
+            "gemma3:4b": 0.456,
+            "mistral:7b": 0.356
+          },
+          "errors": [],
+          "retest_percentile": 0.7778,
+          "retest_p_top3": 0.6389
+        },
+        "full": {
+          "percentile": 0.8333,
+          "p_top3": 0.7778,
+          "score": 7.2221,
+          "per_model": {
+            "llama3.1:8b": 0.8333,
+            "gemma3:4b": 0.9815,
+            "mistral:7b": 0.6852
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.222,
+            "gemma3:4b": 0.356,
+            "mistral:7b": 0.333
+          },
+          "errors": [],
+          "retest_percentile": 0.858,
+          "retest_p_top3": 0.7778
+        }
+      }
+    },
+    "seconds": 456
+  },
+  {
+    "item": "B07B7B21QY",
+    "leaf": "Barstools",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.7407,
+          "p_top3": 0.581,
+          "score": 8.5,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.6667
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.817,
+            "gemma3:4b": 0.567,
+            "mistral:7b": 0.75
+          },
+          "errors": [],
+          "retest_percentile": 0.7222,
+          "retest_p_top3": 0.5665
+        },
+        "full": {
+          "percentile": 0.7222,
+          "p_top3": 0.572,
+          "score": 8.5,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.9166,
+            "mistral:7b": 0.6389
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.75,
+            "gemma3:4b": 0.483,
+            "mistral:7b": 0.767
+          },
+          "errors": [],
+          "retest_percentile": 0.713,
+          "retest_p_top3": 0.5631
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.7407,
+          "p_top3": 0.581,
+          "score": 8.5,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.6667
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.817,
+            "gemma3:4b": 0.567,
+            "mistral:7b": 0.75
+          },
+          "errors": [],
+          "retest_percentile": 0.787,
+          "retest_p_top3": 0.7054
+        },
+        "full": {
+          "percentile": 0.7963,
+          "p_top3": 0.7054,
+          "score": 8.7222,
+          "per_model": {
+            "llama3.1:8b": 0.7778,
+            "gemma3:4b": 0.9722,
+            "mistral:7b": 0.6389
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.733,
+            "gemma3:4b": 0.483,
+            "mistral:7b": 0.767
+          },
+          "errors": [],
+          "retest_percentile": 0.8055,
+          "retest_p_top3": 0.6964
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.7315,
+          "p_top3": 0.581,
+          "score": 8.3333,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.9166,
+            "mistral:7b": 0.6667
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.817,
+            "gemma3:4b": 0.567,
+            "mistral:7b": 0.75
+          },
+          "errors": [],
+          "retest_percentile": 0.713,
+          "retest_p_top3": 0.5665
+        },
+        "full": {
+          "percentile": 0.75,
+          "p_top3": 0.5839,
+          "score": 8.5555,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.8333,
+            "mistral:7b": 0.8055
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.75,
+            "gemma3:4b": 0.483,
+            "mistral:7b": 0.733
+          },
+          "errors": [],
+          "retest_percentile": 0.75,
+          "retest_p_top3": 0.5839
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.787,
+          "p_top3": 0.7143,
+          "score": 8.3333,
+          "per_model": {
+            "llama3.1:8b": 0.7778,
+            "gemma3:4b": 0.9166,
+            "mistral:7b": 0.6667
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.8,
+            "gemma3:4b": 0.583,
+            "mistral:7b": 0.75
+          },
+          "errors": [],
+          "retest_percentile": 0.7963,
+          "retest_p_top3": 0.7054
+        },
+        "full": {
+          "percentile": 0.75,
+          "p_top3": 0.622,
+          "score": 8.3888,
+          "per_model": {
+            "llama3.1:8b": 0.7778,
+            "gemma3:4b": 0.8333,
+            "mistral:7b": 0.6389
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.733,
+            "gemma3:4b": 0.483,
+            "mistral:7b": 0.767
+          },
+          "errors": [],
+          "retest_percentile": 0.8241,
+          "retest_p_top3": 0.7173
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.7407,
+          "p_top3": 0.581,
+          "score": 8.5,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.6667
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.817,
+            "gemma3:4b": 0.567,
+            "mistral:7b": 0.75
+          },
+          "errors": [],
+          "retest_percentile": 0.7222,
+          "retest_p_top3": 0.5665
+        },
+        "full": {
+          "percentile": 0.7222,
+          "p_top3": 0.572,
+          "score": 8.5,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.9166,
+            "mistral:7b": 0.6389
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.75,
+            "gemma3:4b": 0.483,
+            "mistral:7b": 0.767
+          },
+          "errors": [],
+          "retest_percentile": 0.713,
+          "retest_p_top3": 0.5631
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.6111,
+          "p_top3": 0.3845,
+          "score": 8.1112,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.7222,
+            "mistral:7b": 0.5
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.817,
+            "gemma3:4b": 0.617,
+            "mistral:7b": 0.733
+          },
+          "errors": [],
+          "retest_percentile": 0.5741,
+          "retest_p_top3": 0.37
+        },
+        "full": {
+          "percentile": 0.6296,
+          "p_top3": 0.4054,
+          "score": 8.1667,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.6389,
+            "mistral:7b": 0.6389
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.75,
+            "gemma3:4b": 0.533,
+            "mistral:7b": 0.767
+          },
+          "errors": [],
+          "retest_percentile": 0.5463,
+          "retest_p_top3": 0.2625
+        }
+      }
+    },
+    "seconds": 729
+  },
+  {
+    "item": "B07DBB1NJ1",
+    "leaf": "End Tables",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [],
+          "facts": 4,
+          "share": 0.0
+        },
+        "700": {
+          "percentile": 0.6852,
+          "p_top3": 0.2,
+          "score": 6.6667,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.7778,
+            "mistral:7b": 0.6667
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.3
+          },
+          "errors": [],
+          "retest_percentile": 0.7408,
+          "retest_p_top3": 0.4222
+        },
+        "full": {
+          "percentile": 0.6111,
+          "p_top3": 0.1111,
+          "score": 6.7777,
+          "per_model": {
+            "llama3.1:8b": 0.6667,
+            "gemma3:4b": 0.6111,
+            "mistral:7b": 0.5556
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.633,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.6296,
+          "retest_p_top3": 0.1111
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.5
+        },
+        "700": {
+          "percentile": 0.8518,
+          "p_top3": 0.75,
+          "score": 7.889,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.8704,
+          "retest_p_top3": 0.8056
+        },
+        "full": {
+          "percentile": 0.8518,
+          "p_top3": 0.75,
+          "score": 8.2223,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.533,
+            "mistral:7b": 0.467
+          },
+          "errors": [],
+          "retest_percentile": 0.8704,
+          "retest_p_top3": 0.8056
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.75
+        },
+        "700": {
+          "percentile": 0.8518,
+          "p_top3": 0.75,
+          "score": 8.5557,
+          "per_model": {
+            "llama3.1:8b": 0.7222,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.8704,
+          "retest_p_top3": 0.8056
+        },
+        "full": {
+          "percentile": 0.8333,
+          "p_top3": 0.5833,
+          "score": 8.111,
+          "per_model": {
+            "llama3.1:8b": 0.6667,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.533,
+            "mistral:7b": 0.467
+          },
+          "errors": [],
+          "retest_percentile": 0.8704,
+          "retest_p_top3": 0.8056
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "dimensions",
+            "weight"
+          ],
+          "facts": 4,
+          "share": 0.5
+        },
+        "700": {
+          "percentile": 0.8333,
+          "p_top3": 0.5833,
+          "score": 8.3333,
+          "per_model": {
+            "llama3.1:8b": 0.6667,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.8148,
+          "retest_p_top3": 0.5833
+        },
+        "full": {
+          "percentile": 0.8333,
+          "p_top3": 0.5833,
+          "score": 8.111,
+          "per_model": {
+            "llama3.1:8b": 0.6667,
+            "gemma3:4b": 1.0,
+            "mistral:7b": 0.8333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.2,
+            "gemma3:4b": 0.533,
+            "mistral:7b": 0.467
+          },
+          "errors": [],
+          "retest_percentile": 0.8704,
+          "retest_p_top3": 0.8056
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [],
+          "facts": 4,
+          "share": 0.0
+        },
+        "700": {
+          "percentile": 0.6852,
+          "p_top3": 0.2,
+          "score": 6.6667,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.7778,
+            "mistral:7b": 0.6667
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.3
+          },
+          "errors": [],
+          "retest_percentile": 0.7408,
+          "retest_p_top3": 0.4222
+        },
+        "full": {
+          "percentile": 0.6111,
+          "p_top3": 0.1111,
+          "score": 6.7777,
+          "per_model": {
+            "llama3.1:8b": 0.6667,
+            "gemma3:4b": 0.6111,
+            "mistral:7b": 0.5556
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.633,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.6296,
+          "retest_p_top3": 0.1111
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [],
+          "facts": 4,
+          "share": 0.0
+        },
+        "700": {
+          "percentile": 0.6481,
+          "p_top3": 0.45,
+          "score": 6.5557,
+          "per_model": {
+            "llama3.1:8b": 0.3333,
+            "gemma3:4b": 0.7778,
+            "mistral:7b": 0.8333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.7963,
+          "retest_p_top3": 0.6722
+        },
+        "full": {
+          "percentile": 0.7592,
+          "p_top3": 0.6944,
+          "score": 7.6667,
+          "per_model": {
+            "llama3.1:8b": 0.8333,
+            "gemma3:4b": 0.6111,
+            "mistral:7b": 0.8333
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.233,
+            "gemma3:4b": 0.633,
+            "mistral:7b": 0.467
+          },
+          "errors": [],
+          "retest_percentile": 0.7407,
+          "retest_p_top3": 0.5833
+        }
+      }
+    },
+    "seconds": 349
+  },
+  {
+    "item": "B073P5124R",
+    "leaf": "Wall Art",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.6852,
+          "p_top3": 0.4259,
+          "score": 6.6297,
+          "per_model": {
+            "llama3.1:8b": 0.5926,
+            "gemma3:4b": 0.6667,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.356,
+            "mistral:7b": 0.256
+          },
+          "errors": [],
+          "retest_percentile": 0.6728,
+          "retest_p_top3": 0.437
+        },
+        "full": {
+          "percentile": 0.6296,
+          "p_top3": 0.375,
+          "score": 6.3704,
+          "per_model": {
+            "llama3.1:8b": 0.4074,
+            "gemma3:4b": 0.7222,
+            "mistral:7b": 0.7593
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.222,
+            "gemma3:4b": 0.256,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.679,
+          "retest_p_top3": 0.5476
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.6852,
+          "p_top3": 0.5,
+          "score": 6.7038,
+          "per_model": {
+            "llama3.1:8b": 0.4815,
+            "gemma3:4b": 0.7778,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.322,
+            "mistral:7b": 0.256
+          },
+          "errors": [],
+          "retest_percentile": 0.7407,
+          "retest_p_top3": 0.6222
+        },
+        "full": {
+          "percentile": 0.7778,
+          "p_top3": 0.6528,
+          "score": 7.6667,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.9629,
+            "mistral:7b": 0.7593
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.256,
+            "gemma3:4b": 0.256,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.7839,
+          "retest_p_top3": 0.7143
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.5988,
+          "p_top3": 0.3889,
+          "score": 6.1482,
+          "per_model": {
+            "llama3.1:8b": 0.4815,
+            "gemma3:4b": 0.5185,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.333,
+            "mistral:7b": 0.256
+          },
+          "errors": [],
+          "retest_percentile": 0.6728,
+          "retest_p_top3": 0.5111
+        },
+        "full": {
+          "percentile": 0.6605,
+          "p_top3": 0.4861,
+          "score": 7.1111,
+          "per_model": {
+            "llama3.1:8b": 0.4815,
+            "gemma3:4b": 0.7407,
+            "mistral:7b": 0.7593
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.267,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.7284,
+          "retest_p_top3": 0.6402
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.5988,
+          "p_top3": 0.3704,
+          "score": 6.1481,
+          "per_model": {
+            "llama3.1:8b": 0.4444,
+            "gemma3:4b": 0.6667,
+            "mistral:7b": 0.6852
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.356,
+            "mistral:7b": 0.244
+          },
+          "errors": [],
+          "retest_percentile": 0.6543,
+          "retest_p_top3": 0.4815
+        },
+        "full": {
+          "percentile": 0.679,
+          "p_top3": 0.4861,
+          "score": 7.1852,
+          "per_model": {
+            "llama3.1:8b": 0.5185,
+            "gemma3:4b": 0.7592,
+            "mistral:7b": 0.7593
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.256,
+            "gemma3:4b": 0.256,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.6358,
+          "retest_p_top3": 0.5556
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "material",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.6852,
+          "p_top3": 0.4259,
+          "score": 6.6297,
+          "per_model": {
+            "llama3.1:8b": 0.5926,
+            "gemma3:4b": 0.6667,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.356,
+            "mistral:7b": 0.256
+          },
+          "errors": [],
+          "retest_percentile": 0.6728,
+          "retest_p_top3": 0.437
+        },
+        "full": {
+          "percentile": 0.6296,
+          "p_top3": 0.375,
+          "score": 6.3704,
+          "per_model": {
+            "llama3.1:8b": 0.4074,
+            "gemma3:4b": 0.7222,
+            "mistral:7b": 0.7593
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.222,
+            "gemma3:4b": 0.256,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.679,
+          "retest_p_top3": 0.5476
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.2
+        },
+        "700": {
+          "percentile": 0.7901,
+          "p_top3": 0.6667,
+          "score": 7.4814,
+          "per_model": {
+            "llama3.1:8b": 0.6296,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.3,
+            "gemma3:4b": 0.322,
+            "mistral:7b": 0.256
+          },
+          "errors": [],
+          "retest_percentile": 0.821,
+          "retest_p_top3": 0.7889
+        },
+        "full": {
+          "percentile": 0.7407,
+          "p_top3": 0.5306,
+          "score": 7.4814,
+          "per_model": {
+            "llama3.1:8b": 0.6111,
+            "gemma3:4b": 0.8519,
+            "mistral:7b": 0.7593
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.267,
+            "gemma3:4b": 0.256,
+            "mistral:7b": 0.367
+          },
+          "errors": [],
+          "retest_percentile": 0.7716,
+          "retest_p_top3": 0.7587
+        }
+      }
+    },
+    "seconds": 638
+  },
+  {
+    "item": "B073P17SZZ",
+    "leaf": "Wall Art",
+    "versions": {
+      "base": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.7037,
+          "p_top3": 0.5556,
+          "score": 6.926,
+          "per_model": {
+            "llama3.1:8b": 0.2963,
+            "gemma3:4b": 0.9074,
+            "mistral:7b": 0.9074
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.389,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.278
+          },
+          "errors": [],
+          "retest_percentile": 0.8642,
+          "retest_p_top3": 0.7704
+        },
+        "full": {
+          "percentile": 0.6049,
+          "p_top3": 0.4722,
+          "score": 7.1482,
+          "per_model": {
+            "llama3.1:8b": 0.3704,
+            "gemma3:4b": 0.6481,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.278,
+            "gemma3:4b": 0.267,
+            "mistral:7b": 0.422
+          },
+          "errors": [],
+          "retest_percentile": 0.6543,
+          "retest_p_top3": 0.6058
+        }
+      },
+      "v0": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.6
+        },
+        "700": {
+          "percentile": 0.858,
+          "p_top3": 0.7937,
+          "score": 7.5556,
+          "per_model": {
+            "llama3.1:8b": 0.9444,
+            "gemma3:4b": 0.7222,
+            "mistral:7b": 0.9074
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.311,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.278
+          },
+          "errors": [],
+          "retest_percentile": 0.8765,
+          "retest_p_top3": 0.8048
+        },
+        "full": {
+          "percentile": 0.7531,
+          "p_top3": 0.6574,
+          "score": 7.963,
+          "per_model": {
+            "llama3.1:8b": 0.6667,
+            "gemma3:4b": 0.7778,
+            "mistral:7b": 0.8148
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.233,
+            "mistral:7b": 0.433
+          },
+          "errors": [],
+          "retest_percentile": 0.7839,
+          "retest_p_top3": 0.7169
+        }
+      },
+      "s1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.7222,
+          "p_top3": 0.6481,
+          "score": 7.0741,
+          "per_model": {
+            "llama3.1:8b": 0.4259,
+            "gemma3:4b": 0.9444,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.367,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.289
+          },
+          "errors": [],
+          "retest_percentile": 0.7654,
+          "retest_p_top3": 0.6593
+        },
+        "full": {
+          "percentile": 0.605,
+          "p_top3": 0.3796,
+          "score": 7.1852,
+          "per_model": {
+            "llama3.1:8b": 0.3889,
+            "gemma3:4b": 0.7407,
+            "mistral:7b": 0.6852
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.289,
+            "gemma3:4b": 0.267,
+            "mistral:7b": 0.4
+          },
+          "errors": [],
+          "retest_percentile": 0.6667,
+          "retest_p_top3": 0.5132
+        }
+      },
+      "s1b": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material",
+            "dimensions",
+            "weight"
+          ],
+          "facts": 5,
+          "share": 0.8
+        },
+        "700": {
+          "percentile": 0.7284,
+          "p_top3": 0.5556,
+          "score": 6.8519,
+          "per_model": {
+            "llama3.1:8b": 0.537,
+            "gemma3:4b": 0.7778,
+            "mistral:7b": 0.8704
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.356,
+            "gemma3:4b": 0.5,
+            "mistral:7b": 0.3
+          },
+          "errors": [],
+          "retest_percentile": 0.7469,
+          "retest_p_top3": 0.6593
+        },
+        "full": {
+          "percentile": 0.642,
+          "p_top3": 0.4907,
+          "score": 7.1852,
+          "per_model": {
+            "llama3.1:8b": 0.3889,
+            "gemma3:4b": 0.7407,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.278,
+            "gemma3:4b": 0.267,
+            "mistral:7b": 0.411
+          },
+          "errors": [],
+          "retest_percentile": 0.6667,
+          "retest_p_top3": 0.5873
+        }
+      },
+      "L1": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.7037,
+          "p_top3": 0.5556,
+          "score": 6.926,
+          "per_model": {
+            "llama3.1:8b": 0.2963,
+            "gemma3:4b": 0.9074,
+            "mistral:7b": 0.9074
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.389,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.278
+          },
+          "errors": [],
+          "retest_percentile": 0.8642,
+          "retest_p_top3": 0.7704
+        },
+        "full": {
+          "percentile": 0.6049,
+          "p_top3": 0.4722,
+          "score": 7.1482,
+          "per_model": {
+            "llama3.1:8b": 0.3704,
+            "gemma3:4b": 0.6481,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.278,
+            "gemma3:4b": 0.267,
+            "mistral:7b": 0.422
+          },
+          "errors": [],
+          "retest_percentile": 0.6543,
+          "retest_p_top3": 0.6058
+        }
+      },
+      "L3": {
+        "visible_v2": {
+          "seen": [
+            "color",
+            "material"
+          ],
+          "facts": 5,
+          "share": 0.4
+        },
+        "700": {
+          "percentile": 0.8827,
+          "p_top3": 0.8704,
+          "score": 7.6667,
+          "per_model": {
+            "llama3.1:8b": 0.9444,
+            "gemma3:4b": 0.9074,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.311,
+            "gemma3:4b": 0.467,
+            "mistral:7b": 0.289
+          },
+          "errors": [],
+          "retest_percentile": 0.9259,
+          "retest_p_top3": 0.9556
+        },
+        "full": {
+          "percentile": 0.8333,
+          "p_top3": 0.787,
+          "score": 8.1111,
+          "per_model": {
+            "llama3.1:8b": 0.7963,
+            "gemma3:4b": 0.9074,
+            "mistral:7b": 0.7963
+          },
+          "most_common_score_share": {
+            "llama3.1:8b": 0.333,
+            "gemma3:4b": 0.233,
+            "mistral:7b": 0.422
+          },
+          "errors": [],
+          "retest_percentile": 0.8765,
+          "retest_p_top3": 0.8836
+        }
+      }
+    },
+    "seconds": 643
+  }
+]

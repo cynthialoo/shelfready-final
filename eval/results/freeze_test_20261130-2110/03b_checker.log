@@ -1,0 +1,98 @@
+eval set: /Users/momo/Desktop/Columbia/Gen ai/Project/ShelfReady 2/shelfready-latest/data/eval/abo100/eval_set.json (78 items, split test)
+[checker] writing to /Users/momo/Desktop/Columbia/Gen ai/Project/ShelfReady 2/shelfready-latest/eval/results/checker_20261130-224719
+{
+  "products": 78,
+  "listings": 234,
+  "planted_errors": 1716,
+  "legitimate_cases": 936,
+  "overall": {
+    "precision": 1.0,
+    "recall": 0.9761072261072261,
+    "f1": 0.9879091713358891,
+    "tp": 1675,
+    "fp": 0,
+    "fn": 41
+  },
+  "per_error_type": {
+    "color_swap": {
+      "recall": 0.9487179487179487,
+      "recall_ci": [
+        0.9125159227037555,
+        0.9704246562361777
+      ],
+      "planted": 234
+    },
+    "material_swap": {
+      "recall": 1.0,
+      "recall_ci": [
+        0.9838480736759255,
+        1.0
+      ],
+      "planted": 234
+    },
+    "number_change": {
+      "recall": 0.9487179487179487,
+      "recall_ci": [
+        0.9125159227037555,
+        0.9704246562361777
+      ],
+      "planted": 234
+    },
+    "fake_claim": {
+      "recall": 0.9444444444444444,
+      "recall_ci": [
+        0.9072823083797431,
+        0.967249312665524
+      ],
+      "planted": 234
+    },
+    "banned_phrase": {
+      "recall": 1.0,
+      "recall_ci": [
+        0.9759662065444789,
+        0.9999999999999999
+      ],
+      "planted": 156
+    },
+    "too_long_title": {
+      "recall": 1.0,
+      "recall_ci": [
+        0.9838480736759255,
+        1.0
+      ],
+      "planted": 234
+    },
+    "emoji": {
+      "recall": 1.0,
+      "recall_ci": [
+        0.9759662065444789,
+        0.9999999999999999
+      ],
+      "planted": 156
+    },
+    "repeated_keyword": {
+      "recall": 0.9743589743589743,
+      "recall_ci": [
+        0.9359319615454905,
+        0.9899846959454254
+      ],
+      "planted": 156
+    },
+    "url": {
+      "recall": 1.0,
+      "recall_ci": [
+        0.9530605462258804,
+        1.0
+      ],
+      "planted": 78
+    }
+  },
+  "false_positives_by_case": {},
+  "not_applicable_by_type": {
+    "url": 156,
+    "banned_phrase": 78,
+    "emoji": 78,
+    "repeated_keyword": 78
+  },
+  "note": "Precision uses legitimate look-alike cases as negatives; extend LEGIT for a fuller estimate."
+}

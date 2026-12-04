@@ -1,0 +1,108 @@
+{
+  "products": 78,
+  "failed_products": [],
+  "platforms": [
+    "amazon",
+    "walmart",
+    "custom_shop"
+  ],
+  "note": null,
+  "zero_shot": {
+    "listings": 234,
+    "rule_pass": {
+      "rate": 0.008547008547008548,
+      "ci": [
+        0.002346986722133978,
+        0.030622855391272595
+      ]
+    },
+    "must_fix_free": {
+      "rate": 0.004273504273504274,
+      "ci": [
+        0.0007547577629937775,
+        0.023806126455746764
+      ]
+    },
+    "unsupported_rate": 0.4366626065773447,
+    "attribute_accuracy": 0.9893942964883338,
+    "score": {
+      "estimate": 50.38461538461539,
+      "low": 47.5,
+      "high": 53.034188034188034,
+      "n": 234,
+      "clusters": 78
+    },
+    "per_platform_rule_pass": {
+      "amazon": 0.01282051282051282,
+      "walmart": 0.01282051282051282,
+      "custom_shop": 0.0
+    },
+    "cross_platform_consistent": 0.9615384615384616
+  },
+  "facts_norag": {
+    "listings": 234,
+    "rule_pass": {
+      "rate": 0.9700854700854701,
+      "ci": [
+        0.9395498496104352,
+        0.985435518802828
+      ]
+    },
+    "must_fix_free": {
+      "rate": 0.7777777777777778,
+      "ci": [
+        0.7202645253894945,
+        0.8263177377637975
+      ]
+    },
+    "unsupported_rate": 0.1592442645074224,
+    "attribute_accuracy": 0.9873526875538948,
+    "score": {
+      "estimate": 90.87606837606837,
+      "low": 88.82478632478633,
+      "high": 92.75641025641026,
+      "n": 234,
+      "clusters": 78
+    },
+    "per_platform_rule_pass": {
+      "amazon": 1.0,
+      "walmart": 0.9102564102564102,
+      "custom_shop": 1.0
+    },
+    "cross_platform_consistent": 0.9871794871794872
+  },
+  "full": {
+    "listings": 234,
+    "rule_pass": {
+      "rate": 0.9700854700854701,
+      "ci": [
+        0.9395498496104352,
+        0.985435518802828
+      ]
+    },
+    "must_fix_free": {
+      "rate": 0.8675213675213675,
+      "ci": [
+        0.8180932647510479,
+        0.9050771141902307
+      ]
+    },
+    "unsupported_rate": 0.17353139770425388,
+    "attribute_accuracy": 0.9929390997352162,
+    "score": {
+      "estimate": 93.2051282051282,
+      "low": 91.96581196581197,
+      "high": 94.33760683760684,
+      "n": 234,
+      "clusters": 78
+    },
+    "per_platform_rule_pass": {
+      "amazon": 1.0,
+      "walmart": 0.9102564102564102,
+      "custom_shop": 1.0
+    },
+    "cross_platform_consistent": 1.0,
+    "mean_repair_attempts": 0.24358974358974358,
+    "needs_manual_review": 0.13247863247863248
+  }
+}

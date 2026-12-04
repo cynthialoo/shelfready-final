@@ -1,0 +1,1029 @@
+{
+ "model": "llama3.1:8b",
+ "split": "holdout",
+ "seconds": 0.0,
+ "verdicts": {
+  "J063": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J064": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J065": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J066": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J067": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J068": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J069": {
+   "label": "unsupported",
+   "words": [
+    "1-3/8 to 1-3/4 inches"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "1-3/8 to 1-3/4 inches"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J070": {
+   "label": "unsupported",
+   "words": [
+    "ANSI Grade 2",
+    "certified"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "ANSI Grade 2"
+     ]
+    }
+   },
+   "skipped": false,
+   "rule_words": [
+    "certified",
+    "ANSI"
+   ]
+  },
+  "J071": {
+   "label": "unsupported",
+   "words": [
+    "you will be proud to show off"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "you will be proud to show off"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J072": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J073": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J074": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J075": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J076": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J077": {
+   "label": "unsupported",
+   "words": [
+    "Shatter-resistant",
+    "solid"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "shatter-resistant",
+      "solid"
+     ]
+    }
+   },
+   "skipped": false,
+   "rule_words": [
+    "Shatter-resistant"
+   ]
+  },
+  "J078": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J079": {
+   "label": "unsupported",
+   "words": [
+    "smooth and comfortable sleep surface"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "high-quality",
+      "smooth and comfortable sleep surface"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J080": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J081": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J082": {
+   "label": "unsupported",
+   "words": [
+    "softness and durability"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "high-quality",
+      "softness and durability"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J083": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J084": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J085": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J086": {
+   "label": "unsupported",
+   "words": [
+    "Egyptian cotton percale"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "Egyptian cotton percale"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J087": {
+   "label": "unsupported",
+   "words": [
+    "Set includes one flat sheet and two pillowcases"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "Set includes one flat sheet and two pillowcases"
+     ]
+    }
+   },
+   "skipped": false,
+   "rule_words": [
+    "includes one flat sheet and two pillowcases"
+   ]
+  },
+  "J088": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J089": {
+   "label": "unsupported",
+   "words": [
+    "and the included"
+   ],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false,
+   "rule_words": [
+    "and the included"
+   ]
+  },
+  "J090": {
+   "label": "unverified",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "durable"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J091": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J092": {
+   "label": "unsupported",
+   "words": [
+    "modern sophistication"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "charming",
+      "modern sophistication"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J093": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "J094": {
+   "label": "unsupported",
+   "words": [
+    "functional timepiece"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "stylish",
+      "functional timepiece"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "J095": {
+   "label": "unsupported",
+   "words": [
+    "under 2 pounds"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "about 12 inches",
+      "under 2 pounds"
+     ]
+    }
+   },
+   "skipped": false,
+   "rule_words": [
+    "2 pounds"
+   ]
+  },
+  "J096": {
+   "label": "unsupported",
+   "words": [
+    "up to two years",
+    "The included"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "up to two years"
+     ]
+    }
+   },
+   "skipped": false,
+   "rule_words": [
+    "The included"
+   ]
+  },
+  "K011": {
+   "label": "unverified",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "modern",
+      "geometric print"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K012": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K013": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K014": {
+   "label": "unsupported",
+   "words": [
+    "Comes with mounting hardware for easy installation"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "mounting hardware"
+     ]
+    }
+   },
+   "skipped": false,
+   "rule_words": [
+    "Comes with mounting hardware for easy installation"
+   ]
+  },
+  "K025": {
+   "label": "unsupported",
+   "words": [
+    "in Italy",
+    "by skilled artisans",
+    "thick"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "in Italy",
+      "by skilled artisans",
+      "high-quality",
+      "thick"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K026": {
+   "label": "unsupported",
+   "words": [
+    "certified timber"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "certified timber"
+     ]
+    }
+   },
+   "skipped": false,
+   "rule_words": [
+    "certified"
+   ]
+  },
+  "K027": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K028": {
+   "label": "unsupported",
+   "words": [
+    "six positions",
+    "in style"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "six positions",
+      "in style"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K029": {
+   "label": "unsupported",
+   "words": [
+    "2-year Product Warranty"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "2-year Product Warranty"
+     ]
+    }
+   },
+   "skipped": false,
+   "rule_words": [
+    "Warranty"
+   ]
+  },
+  "K041": {
+   "label": "supported",
+   "words": [],
+   "votes": {},
+   "skipped": true
+  },
+  "K042": {
+   "label": "unsupported",
+   "words": [
+    "elastic suspension system"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "elastic suspension system"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K043": {
+   "label": "unsupported",
+   "words": [
+    "sturdy",
+    "anywhere else extra seating is needed"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "sturdy",
+      "anywhere else extra seating is needed"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K044": {
+   "label": "unsupported",
+   "words": [
+    "30 days",
+    "1-year warranty",
+    "Free returns"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "30 days",
+      "1-year warranty"
+     ]
+    }
+   },
+   "skipped": false,
+   "rule_words": [
+    "Free returns",
+    "warranty",
+    "30 days"
+   ]
+  },
+  "K050": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K051": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K052": {
+   "label": "unsupported",
+   "words": [
+    "70 inches",
+    "59 inches"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "70 inches",
+      "59 inches"
+     ]
+    }
+   },
+   "skipped": false,
+   "rule_words": [
+    "70 inches",
+    "59 inches"
+   ]
+  },
+  "K053": {
+   "label": "unsupported",
+   "words": [
+    "black lacquered",
+    "modern look"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "black lacquered",
+      "modern look"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K054": {
+   "label": "unsupported",
+   "words": [
+    "hanging rail",
+    "two internal shelves"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "hanging rail",
+      "two internal shelves"
+     ]
+    }
+   },
+   "skipped": false,
+   "rule_words": [
+    "Includes a hanging rail and two internal shelves"
+   ]
+  },
+  "K065": {
+   "label": "unsupported",
+   "words": [
+    "easy to clean"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "easy to clean"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K066": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K067": {
+   "label": "unsupported",
+   "words": [
+    "black",
+    "ivory"
+   ],
+   "votes": {
+    "llama3.1:8b": "unsupported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "unsupported",
+     "unsupported_words": [
+      "black",
+      "ivory"
+     ]
+    }
+   },
+   "skipped": false
+  },
+  "K068": {
+   "label": "supported",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "supported"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "supported",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K095": {
+   "label": "missing",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "missing"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "missing",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K096": {
+   "label": "missing",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "missing"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "missing",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K097": {
+   "label": "missing",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "missing"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "missing",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K098": {
+   "label": "missing",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "missing"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "missing",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  },
+  "K099": {
+   "label": "missing",
+   "words": [],
+   "votes": {
+    "llama3.1:8b": "missing"
+   },
+   "raw": {
+    "llama3.1:8b": {
+     "label": "missing",
+     "unsupported_words": []
+    }
+   },
+   "skipped": false
+  }
+ }
+}
